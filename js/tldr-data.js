@@ -56,6 +56,200 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-11-30': {
+    "date": "2026-11-30",
+    "weekday": "MON · 周一",
+    "issueNo": "VOL. 2026.11.30",
+    "headline_zh": "Gemini 账户被封禁🛑、Nvidia Auto-ontology 🧠、Claude 破坏谣言🥷",
+    "headline_en": "Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "d1.3-超",
+            "title_en": "d1.3-ultra",
+            "read_time": "2 MIN READ",
+            "url": "https://x.com/liquidai/status/2126374995399975380?utm_source=tldrai",
+            "domain": "x.com",
+            "highlight_kw": "x.com",
+            "summary_zh": "d1.3-ultra 是一种决策模型，根据真实扫描文档、收据、表格和长报告以及本地格式的日期进行训练。它可以对选项进行排名、提取数据并记录音频中的时间跨度。该模型现已在 Liquid 控制台中提供。",
+            "summary_en": "d1.3-ultra is a decision model that is trained on real scanned documents, receipts, tables and long reports, and dates in local formats. It can rank options, extract data, and note time spans in audio. The model is available now in Liquid console."
+          },
+          {
+            "title_zh": "谷歌反重力和双子座霓虹灯：什么会导致帐户被禁止（以及如何保持安全）",
+            "title_en": "Google Antigravity and Gemini Neon: what gets accounts banned (and how to stay safe)",
+            "read_time": "17 MIN READ",
+            "url": "https://flaviocopes.com/google-ai-account-bans/?utm_source=tldrai",
+            "domain": "flaviocopes.com",
+            "highlight_kw": "Google Antigravity",
+            "summary_zh": "一名用户最近在 X 上发帖称，他们的 Google 帐户已完全禁用，在使用 Gemini 订阅后将考虑删除。不过，后来的更新显示，账户被封并不是反重力造成的。该用户有一段时间没有登录该谷歌帐户，并且他们激活了该帐户的天赋试用期，这种组合触发了谷歌的自动欺诈信号。虽然该禁令不是由正常的反重力使用引起的，但它凸显了将编码订阅与主要谷歌帐户绑定的风险。",
+            "summary_en": "A user recently posted on X that their Google account was fully disabled and would be considered for deletion after they used their Gemini subscription. However, an update later revealed that the account ban was not caused by Antigravity. The user had not logged into that Google account for a while, and they had activated a gifted trial period on it, and that combination tripped Google's automated fraud signals. While the ban was not caused by normal Antigravity usage, it highlights the risk of tying a coding subscription to a primary Google account."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "任务框架会改变克劳德代码的工作方式吗？",
+            "title_en": "Does Task Framing Change How Claude Code Works?",
+            "read_time": "9 MIN READ",
+            "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html?utm_source=tldrai",
+            "domain": "xinyadu.github.io",
+            "highlight_kw": "Does Task",
+            "summary_zh": "初步实验告诉 Claude Code，其输出将成为人工智能训练数据，模型和任务保持不变。它的 GPU 代码质量首先下降了 25%，但在更大规模的重新运行中，差距缩小到了不确定的 7%。",
+            "summary_en": "A preliminary experiment told Claude Code its output would become AI training data, with the model and tasks unchanged. Its GPU code quality first fell 25%, but the gap shrank to an inconclusive 7% in a larger rerun."
+          },
+          {
+            "title_zh": "人工智能评估现状：模型、代理、产品和物理人工智能",
+            "title_en": "The State of AI Evaluation: Models, Agents, Products, and Physical AI",
+            "read_time": "27 MIN READ",
+            "url": "https://pengandy.com/blog/2026/evals/?utm_source=tldrai",
+            "domain": "pengandy.com",
+            "highlight_kw": "The State",
+            "summary_zh": "企业应该根据基准选择模型，但交付产品的是他们自己的私人评估。他们需要从实际工作中构建自己的私人套件，并测试他们的测试。成本和工作量应与质量放在同一轴上考虑。对于物理人工智能，预算要考虑现实。",
+            "summary_en": "Business should choose models based on benchmarks, but it is their own private evals that ship products. They need to build their own private suites from real work, and test their tests. Cost and effort should be considered on the same axis as quality. For physical AI, budget for reality."
+          },
+          {
+            "title_zh": "对 Anthropic 策略的评论",
+            "title_en": "Comments on Anthropic's Strategy",
+            "read_time": "67 MIN READ",
+            "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "Comments",
+            "summary_zh": "Anthropic 的策略很可能是尽可能快地与它认为可以控制的最有能力的人工智能竞赛，暂停以燃烧其在联盟研究上的领先地位，然后完成智能爆炸以押注于关键行动。该策略存在严重缺陷。在挥舞这把剑之前，你有责任在绝望中尝试寻找更好的选择。距离阻止人工智能消灭人类及其可能创造的所有未来价值只剩下几个月的时间了。 Anthropic需要重新考虑其策略是否最优。",
+            "summary_en": "Anthropic's strategy is likely to race as fast as possible to the most capable AI it thinks it can control, pause to burn its lead on alignment research, then finish the intelligence explosion to gamble on a pivotal act. The strategy is deeply flawed. Before wielding the sword, you have a responsibility to try in desperation to find a better alternative. There are only a few months left to prevent AI from extinguishing humanity and all of the future value it could create. Anthropic needs to reconsider whether its strategy is optimal."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "NVIDIA 发布 Nemotron 30B 图像生成器",
+            "title_en": "NVIDIA Releases Nemotron's 30B Image Generator",
+            "read_time": "8 MIN READ",
+            "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "NVIDIA Releases",
+            "summary_zh": "Nemotron-Labs-Image 一次生成一个视觉标记的图像，每一步激活 300 亿个参数中的 30 亿个。 NVIDIA 发布了模型权重、视觉分词器和推理代码。其用于创建可编辑网页、幻灯片和图表的更广泛框架正在等待法律许可。",
+            "summary_en": "Nemotron-Labs-Image generates images one visual token at a time, activating 3 billion of its 30 billion parameters per step. NVIDIA released the model weights, visual tokenizer, and inference code. Its broader framework for creating editable webpages, slides, and figures awaits legal clearance."
+          },
+          {
+            "title_zh": "成为 TLDR 社区的创始成员",
+            "title_en": "Become a founding member of TLDR's community",
+            "read_time": "2 MIN FORM",
+            "url": "https://danni763618.typeform.com/to/H1tYViME?utm_source=tldrai",
+            "domain": "danni763618.typeform.com",
+            "highlight_kw": "Become",
+            "summary_zh": "TLDR 正在为人工智能构建者推出一个精心策划的社区，以讨论最佳实践和最新的人工智能新闻。最好的链接和评论将出现在 TLDR 中。在此申请加入。",
+            "summary_en": "TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. Apply here to join."
+          },
+          {
+            "title_zh": "Sophon-实时 v1",
+            "title_en": "Sophon-Realtime v1",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/adventists-ai/sophon-realtime?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Sophon-Realtime",
+            "summary_zh": "Sophon-Realtime v1 是一个开放式全双工语音模型系列。该模型会在用户说话时倾听，听听他们如何说话，并在需要时以笑声、叹息和呼吸的声音进行回答。 4B 型号在一个 24 GB GPU 或一台 16 GB Mac 上运行。 Sophon-Realtime可以随时切换中英文。提供现场演示。",
+            "summary_en": "Sophon-Realtime v1 is an open full-duplex voice model family. The model listens while users talk, hears how they say things, and answers with a voice that laughs, sighs, and breathes when the moment calls for it. The 4B model runs on one 24 GB GPU or a 16 GB Mac. Sophon-Realtime can switch between English and Chinese at any time. Live demos are available."
+          },
+          {
+            "title_zh": "自动本体",
+            "title_en": "Auto Ontology",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/NVIDIA/auto-ontology?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Auto Ontology",
+            "summary_zh": "Auto Ontology 是一个开放库，可根据企业元数据自动构建上下文、协调跨系统的定义，并通过 MCP、CLI 和 API 将其公开给任何代理工具。上下文包含每个业务概念的含义、它存在的位置、它如何连接、如何计算它、它来自哪里以及是否信任它。 Auto Ontology 使开发人员能够发现、基础、验证、公开和学习上下文。它在 BIRD-Interact 和 BEAVER 基准测试中处于领先地位，这两个基准测试在用户输入不明确的交互流中以及大规模、混乱的数据库中测试文本到 SQL 分析问题回答的准确性。",
+            "summary_en": "Auto Ontology is an open library that builds context automatically from enterprise metadata, reconciles definitions across systems, and exposes it to any agent harness through MCP, CLI, and API. The context contains what each business concept means, where it lives, how it connects, how to calculate it, where it comes from, and whether to trust it. Auto Ontology enables developers to discover, ground, validate, expose, and learn context. It leads on the BIRD-Interact and BEAVER benchmarks, which test the accuracy of text-to-SQL analytics question answering in interactive flows with ambiguous user inputs and on large-scale, messy databases."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "代码驱动的插图比图像模型更有用",
+            "title_en": "Code-Driven Illustrations Are More Useful Than Image Models",
+            "read_time": "4 MIN READ",
+            "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/?utm_source=tldrai",
+            "domain": "simonwillison.net",
+            "highlight_kw": "Code-Driven Illustrations",
+            "summary_zh": "前沿法学硕士在设计方面已经足够出色，他们以代码形式编写的图像（如 SVG 海报）通常比专用图像模型的输出更有用。基于代码的图像可以直接编辑，保持文本一致，并避免像素图像故障。专用图像模型仍然更适合照片写实主义。",
+            "summary_en": "Frontier LLMs have become good enough at design that images they write as code, like SVG posters, are often more useful than dedicated image models' output. Code-based images can be edited directly, keep text consistent, and avoid pixel-image glitches. Dedicated image models remain the better fit for photorealism."
+          },
+          {
+            "title_zh": "来自正式方法黑客马拉松 Vibecheck 的思考",
+            "title_en": "Reflections from Vibecheck, the formal methods hackathon",
+            "read_time": "29 MIN READ",
+            "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "Reflections",
+            "summary_zh": "几十年来，专家们一直在针对最关键的软件和硬件目标部署正式方法。现在，非专家可以轻松地将它们应用于不太重要的目标。社会运行在各种“不重要”的目标上，而这些目标现在很容易被黑客攻击。目前对此的最佳防御措施是资助形式化方法的扩散，并使它们能够被能够接触编码代理的完全新手轻松有效地使用。 Vibecheck 是 11 月第一个周末举办的一场正式方法黑客马拉松，专家们齐聚一堂，衡量人工智能的提升在多大程度上（如果有的话）使通用工程师可以轻松进行验证。简短的回答是：还不够。",
+            "summary_en": "Formal methods have been deployed by experts against the most critical software and hardware targets for decades. They have now become easily applicable by non-experts to less important targets. Society runs on all sorts of 'unimportant' targets, and these are now quite easy to hack. The current best defense against this is to fund the proliferation of formal methods and make them easily and effectively usable by complete novices with access to coding agents. Vibecheck was a formal methods hackathon run during the first weekend of November that brought together experts to measure to what degree, if at all, AI uplift has made verification approachable for generic engineers. The short answer is: not enough."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "谷歌开发反重力捆绑包和代理创建",
+            "title_en": "Google develops Bundles and Agent creation for Antigravity",
+            "read_time": "1 MIN READ",
+            "url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/?utm_source=tldrai",
+            "domain": "testingcatalog.com",
+            "highlight_kw": "Google",
+            "summary_zh": "谷歌正在构建捆绑包、针对常见角色的精选插件集，以及用于在反重力中创建自定义代理的屏幕。",
+            "summary_en": "Google is building Bundles, curated plugin sets for common roles, plus a screen for creating custom agents in Antigravity."
+          },
+          {
+            "title_zh": "为人工智能设计功能与为人类设计功能不同",
+            "title_en": "Designing functions for AI isn't the same as designing them for humans",
+            "read_time": "20 MIN READ",
+            "url": "https://www.nijho.lt/post/designing-functions-for-ai/?utm_source=tldrai",
+            "domain": "nijho.lt",
+            "highlight_kw": "Designing",
+            "summary_zh": "重新设计 MindRoom 的工具设计导致必要功能和令牌使用量的大幅减少。",
+            "summary_en": "Reworking MindRoom's tool design led to a dramatic reduction in necessary functions and token usage."
+          },
+          {
+            "title_zh": "研发计算在很大程度上解释了 Anthropic 的加速",
+            "title_en": "R&D compute explains much of Anthropic's acceleration",
+            "read_time": "1 MIN READ",
+            "url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "Anthropic",
+            "summary_zh": "Anthropic 的研发加速既来自于研发计算的扩展，也来自于人工智能生产力的提高。",
+            "summary_en": "Anthropic's R&D acceleration comes as much from scaling R&D compute as from AI productivity gains."
+          },
+          {
+            "title_zh": "已验证的垃圾：一个实验性的正​​式验证的密码学库",
+            "title_en": "Verified Garbage: An Experimental Formally Verified Cryptography Library",
+            "read_time": "4 MIN READ",
+            "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/?utm_source=tldrai",
+            "domain": "verified-garbage.dev",
+            "highlight_kw": "Verified Garbage",
+            "summary_zh": "Verified Garbage 是一个完全由法学硕士编写的实验性密码学库。",
+            "summary_en": "Verified Garbage is an experimental cryptography library written entirely by LLMs."
+          },
+          {
+            "title_zh": "代码模式解释：为什么人工智能代理编写代码而不是工具调用",
+            "title_en": "Code Mode Explained: Why AI Agents Write Code Instead of Tool Calls",
+            "read_time": "1 MIN READ",
+            "url": "https://saybackend.com/blog/code-mode-explained/?utm_source=tldrai",
+            "domain": "saybackend.com",
+            "highlight_kw": "Code Mode",
+            "summary_zh": "AI代理直接编写代码，而不是进行工具调用，以提高效率和灵活性。",
+            "summary_en": "AI agents write code directly instead of making tool calls to enhance efficiency and flexibility."
+          }
+        ]
+      }
+    ]
+  },
   '2026-11-27': {
     "date": "2026-11-27",
     "weekday": "FRI · 周五",
