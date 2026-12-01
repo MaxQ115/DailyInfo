@@ -56,6 +56,230 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-01': {
+    "date": "2026-12-01",
+    "weekday": "TUE · 周二",
+    "issueNo": "VOL. 2026.12.01",
+    "headline_zh": "OpenAI 的宣言 📜、Anthropic 延迟预训练 ⏳、Google 翻转 Anthropic 📈",
+    "headline_en": "OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "达里奥·阿莫代呼吁加快边境步伐",
+            "title_en": "Dario Amodei Calls to Pace the Frontier",
+            "read_time": "14 MIN READ",
+            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2?utm_source=tldrai",
+            "domain": "darioamodei.com",
+            "highlight_kw": "Dario Amodei",
+            "summary_zh": "Anthropic 将其下一个模型的预训练从 11 月推迟到 1 月，主要是为了提高安全性和一致性。首席执行官达里奥·阿莫迪 (Dario Amodei) 还提出了前沿人工智能法律，例如等待大约 60 到 90 天，然后才能获得更强大的模型来帮助改进未来的模型。",
+            "summary_en": "Anthropic delayed pretraining of its next model from November to January, mainly to improve security and alignment. CEO Dario Amodei also proposed frontier AI laws, such as a wait of perhaps 60 to 90 days before a much more capable model can help improve future models."
+          },
+          {
+            "title_zh": "昨天，OpenRouter 用户在 Google 模型上的花费在 2026 年首次超过了 Anthropic",
+            "title_en": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026",
+            "read_time": "1 MIN READ",
+            "url": "https://x.com/OpenRouter/status/2127441848339988867?utm_source=tldrai",
+            "domain": "x.com",
+            "highlight_kw": "Yesterday",
+            "summary_zh": "按整个平台的总支出计算，谷歌也是最大的模型制造商。 Gemini Neon 4 现已在 OpenRouter 上提供。图表显示了自 10 月 1 日以来在 OpenRouter 上每天在 Google 和 Anthropic 的模型上花费的美元份额。",
+            "summary_en": "Google was also the top model maker by total spend across the platform. Gemini Neon 4 is now available on OpenRouter. A chart showing the share of dollars spent on models from Google and Anthropic daily on OpenRouter since October 1 is available."
+          },
+          {
+            "title_zh": "人们必须保持对未来的控制",
+            "title_en": "People must remain in control of the future",
+            "read_time": "4 MIN READ",
+            "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "People",
+            "summary_zh": "OpenAI 认为人工智能应该最大限度地赋予人类权力，并确保人们仍然掌控未来。该公司认为，它需要继续构建更智能的人工智能，但它必须保留个人能动性、自由和人类对自己未来的控制力。它提出了关于智能超级智能如何与人类相关的不断变化的限制，以及需要证明足够保障措施的能力阈值。 OpenAI 致力于随着时间的推移发布其困惑度进展，以帮助建立人工智能进展的共享衡量标准。",
+            "summary_en": "OpenAI believes that AI should maximize human empowerment and ensure that people remain in control of the future. The company believes it needs to continue building smarter AI, but it must preserve individual agency, freedom, and humanity's control over its own future. It has proposed evolving limits on how smart superintelligence becomes relative to people, and capability thresholds where sufficient safeguards will need to be demonstrated. OpenAI has committed to publishing its perplexity progress over time to help establish a shared measure of AI progress."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "GitHub Copilot 代码审查内部",
+            "title_en": "Inside GitHub Copilot Code Review",
+            "read_time": "14 MIN READ",
+            "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/?utm_source=tldrai",
+            "domain": "github.blog",
+            "highlight_kw": "Inside GitHub",
+            "summary_zh": "GitHub 重建了 Copilot 代码审查，在不同的模型上运行多个独立的 AI 审查员，然后将他们的发现合并到一项审查中。",
+            "summary_en": "GitHub rebuilt Copilot code review to run several independent AI reviewers on different models, then merge their findings into one review."
+          },
+          {
+            "title_zh": "LLM 可以编写为代码的初始权重",
+            "title_en": "Initial Weights an LLM Can Write as Code",
+            "read_time": "3 MIN READ",
+            "url": "https://weights-as-code.pages.dev/?utm_source=tldrai",
+            "domain": "weights-as-code.pages.dev",
+            "highlight_kw": "Initial Weights",
+            "summary_zh": "Gemini 4 Neon 编写的程序可以根据文本统计构建 97% 以上的小型语言模型，只需要训练一个小型网络。结果在保留文本上击败了相同大小的标准模型，并且无需重新训练即可学习新事实。",
+            "summary_en": "A program written by Gemini 4 Neon can build over 97% of a small language model from text statistics, with only a small network left to train. The result beats a same-size standard model on held-out text and can learn new facts without retraining."
+          },
+          {
+            "title_zh": "目前，基于安全案例的节奏是减缓前沿人工智能发展的错误方式",
+            "title_en": "Safety-case-based pacing is the wrong way to slow frontier AI right now",
+            "read_time": "9 MIN READ",
+            "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the?utm_source=tldrai",
+            "domain": "blog.aifutures.org",
+            "highlight_kw": "Safety-case-based",
+            "summary_zh": "在每次前沿部署之前要求安全案例会错过诸如模型权重被盗之类的风险，而今天的评估无法可靠地表明有能力的模型是安全的。这种混合可能会产生安全清洗，因此作者希望采取权宜之计的限制，例如六个月禁止使用新模型进行人工智能研发。",
+            "summary_en": "Requiring a safety case before each frontier deployment would miss risks like stolen model weights, and today's evaluations cannot reliably show a capable model is safe. That mix is likely to produce safetywashing, so the authors want stopgap limits instead, such as a six-month ban on using new models for AI R&D."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "Belfort 的 Bel-0 从未看到提示",
+            "title_en": "Belfort's Bel-0 Never Sees the Prompt",
+            "read_time": "3 MIN READ",
+            "url": "https://belfortlabs.com/blog/bel-0?utm_source=tldrai",
+            "domain": "belfortlabs.com",
+            "highlight_kw": "Belfort",
+            "summary_zh": "Bel-0 是一个研究预览版，完全在加密数据上运行 Llama 3.1 8B，因此提供商永远不会看到提示或答案。",
+            "summary_en": "Bel-0 is a research preview that runs Llama 3.1 8B entirely on encrypted data, so the provider never sees the prompt or the answer."
+          },
+          {
+            "title_zh": "项目 C2：新的 AWS 技术发现了最先进模型错过的罕见错误",
+            "title_en": "Project C2: new AWS technique spots the rare bugs the most advanced models miss",
+            "read_time": "6 MIN READ",
+            "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss?utm_source=tldrai",
+            "domain": "aboutamazon.com",
+            "highlight_kw": "Project C2",
+            "summary_zh": "亚马逊的项目代码置信度（项目 C2）将大型语言模型与自动推理相结合，以发现难以发现的错误。 AWS 使用它在 22 个流行的开源项目中发现了 800 个错误。修复程序已与维护人员共享。 AWS 正在向特定客户开放 Project C2，并计划随着时间的推移扩大访问范围。",
+            "summary_en": "Amazon's Project Code Confidence (Project C2) combines large language models with automated reasoning to find hard-to-find bugs. AWS used it to find 800 bugs across 22 popular open source projects. Fixes have been shared with maintainers. AWS is opening Project C2 to select customers and plans to expand access over time."
+          },
+          {
+            "title_zh": "循环模型是快速的多标记预测器",
+            "title_en": "Looped Models are Fast Multi-Token Predictors",
+            "read_time": "1 MIN READ",
+            "url": "https://arxiv.org/abs/2611.33896?utm_source=tldrai",
+            "domain": "arxiv.org",
+            "highlight_kw": "Looped Models",
+            "summary_zh": "浅循环可以预测几个未来的代币。这可以用来大大加速循环语言模型的推理。 “Floodgates”是一种简单的自推测解码方法，它附加一个掩码令牌块作为后缀，并通过低秩自适应学习来并行起草这些令牌。在大多数情况下，它是最快的无损解码方法，可实现高达 7.5 倍的加速。这种加速是通过循环模型的全面深度训练实现的。",
+            "summary_en": "Shallow loops can be predictive of several future tokens. This can be leveraged to drastically accelerate the inference of looped language models. 'Floodgates' is a simple self-speculative decoding method that appends a block of mask tokens as a suffix and learns via low-rank adaptation to draft these tokens in parallel. It is the fastest lossless decoding method in most cases, attaining up to 7.5x acceleration. This speedup is enabled by all-depth training of looped models."
+          },
+          {
+            "title_zh": "成为 TLDR 社区的创始成员",
+            "title_en": "Become a founding member of TLDR's community",
+            "read_time": "2 MIN FORM",
+            "url": "https://danni763618.typeform.com/to/H1tYViME?utm_source=tldrai",
+            "domain": "danni763618.typeform.com",
+            "highlight_kw": "Become",
+            "summary_zh": "TLDR 正在为人工智能构建者推出一个精心策划的社区，以讨论最佳实践和最新的人工智能新闻。最好的链接和评论将出现在 TLDR 中。在此申请加入。",
+            "summary_en": "TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. Apply here to join."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "OpenAI 将困惑度作为智力的衡量标准",
+            "title_en": "OpenAI Shares Perplexity As Measure of Intelligence",
+            "read_time": "14 MIN READ",
+            "url": "https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/?utm_source=tldrai",
+            "domain": "thezvi.wordpress.com",
+            "highlight_kw": "OpenAI Shares",
+            "summary_zh": "由首席科学家 Jakub Pachocki 领导的 OpenAI 提倡使用困惑度或预训练损失作为评估 AI 模型并在整个行业建立共享安全标准的标准化指标。这一举措可以提高透明度，并有助于有效跟踪人工智能的发展和能力。挑战确实存在，例如标记器和训练方案之间的差异，但此举旨在促进 Anthropic 和 Google 等实验室之间的合作方法，以负责任地管理人工智能进展。",
+            "summary_en": "OpenAI, led by Chief Scientist Jakub Pachocki, advocates using perplexity, or pretraining loss, as a standardized metric to evaluate AI models and establish shared safety standards across the industry. This initiative could enhance transparency and help track the development and capabilities of AI effectively. Challenges exist, such as variability across tokenizers and training regimens, but the move seeks to foster a cooperative approach among labs like Anthropic and Google to manage AI progress responsibly."
+          },
+          {
+            "title_zh": "Cursor 已正式 Grok 化",
+            "title_en": "Cursor has been officially Grok-ified",
+            "read_time": "2 MIN READ",
+            "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/?utm_source=tldrai",
+            "domain": "engadget.com",
+            "highlight_kw": "Cursor",
+            "summary_zh": "Cursor 现在是 Grok Build。对于现有的 Cursor 用户来说，该应用程序现在有了一个新名称，但它保留了许多最初使其流行的功能。 SpaceX 的终端工具仍然具有相同的界面，但它现在运行在 Cursor 的软件上以协调编码代理。从 12 月 7 日开始，用户将需要在 Slack 和 GitHub 等应用程序中标记 @Build，而不是 @Cursor。",
+            "summary_en": "Cursor is now Grok Build. For existing Cursor users, the app now has a new name, but it retains many of the features that made it popular in the first place. SpaceX's terminal tool still has the same interface, but it now runs on Cursor's software to coordinate coding agents. Users will need to tag @Build instead of @Cursor in apps like Slack and GitHub starting on December 7."
+          },
+          {
+            "title_zh": "您拥有本地人工智能硬件吗？你用它做什么，值得吗？",
+            "title_en": "Do you own local AI hardware? What do you use it for, and was it worth it?",
+            "read_time": "TLDR COMMUNITY",
+            "url": "https://tldr.tech/community/t/do-you-own-local-ai-hardware-what-do-you-use-it-for-and-was-it-worth-i?utm_source=tldrai",
+            "domain": "tldr.tech",
+            "highlight_kw": "Do",
+            "summary_zh": "读者在一台屏幕破损的笔记本电脑上构建了一个家庭语音助手，制作了一个与 3,500 美元的 Mac 相匹配的 900 美元工作站，并购买了两台 DGX Spark，因为客户资助了这些模型而得到了回报。人们怀疑本地硬件在云端无法完成的工作之外是否具有成本效益。你的设置是什么？ →",
+            "summary_en": "Readers built a family voice assistant on a laptop with a broken screen, made a $900 workstation that matched a $3,500 Mac, and bought two DGX Sparks that paid off because clients funded the models. One doubts local hardware will ever be cost efficient outside work that can't be done in the cloud. What's your setup? →"
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "Olmicro：高效的混合模型",
+            "title_en": "Olmicro: Efficient Hybrid Models",
+            "read_time": "7 MIN READ",
+            "url": "https://allenai.org/blog/olmicro?utm_source=tldrai",
+            "domain": "allenai.org",
+            "highlight_kw": "Olmicro",
+            "summary_zh": "Olmicro 是一个完全开放的小语言模型系列，专为在普通硬件上进行研究而构建。",
+            "summary_en": "Olmicro is a family of fully open small language models built for research on modest hardware."
+          },
+          {
+            "title_zh": "米斯特拉尔多式联运嵌入",
+            "title_en": "Mistral Multimodal Embed",
+            "read_time": "5 MIN READ",
+            "url": "https://mistral.ai/news/mistral-multimodal-embed/?utm_source=tldrai",
+            "domain": "mistral.ai",
+            "highlight_kw": "Mistral Multimodal",
+            "summary_zh": "Mistral Multimodal Embed 是一种开放权重 1.2B 参数模型，可将图像、视频和文本映射到一个共享空间以进行搜索和分类。",
+            "summary_en": "Mistral Multimodal Embed is an open-weight 1.2B-parameter model that maps images, videos, and text into one shared space for search and classification."
+          },
+          {
+            "title_zh": "人工智能现在比乔治·霍茨更聪明",
+            "title_en": "AI Is Now Smarter Than George Hotz",
+            "read_time": "3 MIN READ",
+            "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html?utm_source=tldrai",
+            "domain": "geohot.github.io",
+            "highlight_kw": "AI Is",
+            "summary_zh": "George Hotz 表示，GPT-6.2 Astra 现在编写小代码块的能力比他更好，而 Gemini 4 Neon 在 GPU 内核方面击败了他。",
+            "summary_en": "George Hotz says GPT-6.2 Astra now writes small blocks of code better than he does, and Gemini 4 Neon beats him at GPU kernels."
+          },
+          {
+            "title_zh": "Claude 项目现在处于团队和企业计划测试阶段",
+            "title_en": "Claude projects now in beta on Team and Enterprise plans",
+            "read_time": "4 MIN READ",
+            "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise?utm_source=tldrai",
+            "domain": "claude.com",
+            "highlight_kw": "Claude",
+            "summary_zh": "Claude 项目目前处于团队和企业计划测试阶段，使用户能够在单个简化的对话中管理工作。",
+            "summary_en": "Claude projects are now in beta on Team and Enterprise plans, enabling users to manage work in a single streamlined conversation."
+          },
+          {
+            "title_zh": "谷歌为搜索历史添加人工智能培训选择退出",
+            "title_en": "Google Adds an AI Training Opt-Out for Search History",
+            "read_time": "1 MIN READ",
+            "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Google Adds",
+            "summary_zh": "谷歌将允许用户保留搜索服务历史记录，同时选择退出有关其未来搜索、地图和购物活动的生成式人工智能培训。",
+            "summary_en": "Google will let users keep Search Services History on while opting out of generative AI training on their future activity across Search, Maps, and Shopping."
+          },
+          {
+            "title_zh": "AWS Quick 的全新 AI 原生生产力工具",
+            "title_en": "AWS Quick's New AI-Native Productivity Tools",
+            "read_time": "10 MIN READ",
+            "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work?utm_source=tldrai",
+            "domain": "aboutamazon.com",
+            "highlight_kw": "AWS Quick",
+            "summary_zh": "AWS 在其 AI 工作区 AWS Quick 中添加了 Quick Docs、Quick Sheets 和 Quick Slides，以便人员和代理可以一起编辑相同的文件。",
+            "summary_en": "AWS added Quick Docs, Quick Sheets, and Quick Slides to AWS Quick, its AI workspace, so people and agents can edit the same files together."
+          }
+        ]
+      }
+    ]
+  },
   '2026-11-30': {
     "date": "2026-11-30",
     "weekday": "MON · 周一",
