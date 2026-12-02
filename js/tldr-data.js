@@ -56,6 +56,200 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-02': {
+    "date": "2026-12-02",
+    "weekday": "WED · 周三",
+    "issueNo": "VOL. 2026.12.02",
+    "headline_zh": "Amazon Ergo 🏋️、Nemotron 4 ⚙️、训练后状态 🧠",
+    "headline_en": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "亚马逊尔格",
+            "title_en": "Amazon Ergo",
+            "read_time": "4 MIN READ",
+            "url": "https://www.aboutamazon.com/amazon-ergo?utm_source=tldrai",
+            "domain": "aboutamazon.com",
+            "highlight_kw": "Amazon Ergo",
+            "summary_zh": "亚马逊发布了 Ergo，它的第一个开放权重模型，专为编码和人工智能代理而构建。在亚马逊自己的编码基准上，1.1万亿参数模型在美国开放权重模型中排名第一。在 Bedrock 上，每百万输入代币的成本为 1 美元，每百万输出代币的成本为 3 美元。重量位于拥抱面上。",
+            "summary_en": "Amazon released Ergo, its first open-weights model, built for coding and AI agents. The 1.1-trillion-parameter model ranks first among US open-weights models on Amazon's own coding benchmarks. It costs $1 per million input tokens and $3 per million output tokens on Bedrock. The weights are on Hugging Face."
+          },
+          {
+            "title_zh": "NVIDIA Nemotron 4",
+            "title_en": "NVIDIA Nemotron 4",
+            "read_time": "9 MIN READ",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries?utm_source=tldrai",
+            "domain": "nvidianews.nvidia.com",
+            "highlight_kw": "NVIDIA Nemotron",
+            "summary_zh": "Nvidia 发布了 Nemotron 4，这是一个开放模型系列，用于处理长时间编码和知识工作的代理。第一个型号 Nemotron 4 Super 预计将于 2027 年初推出，随后将推出 Ultra 和 Lightning。",
+            "summary_en": "Nvidia announced Nemotron 4, a family of open models for agents that handle long coding and knowledge work. The first model, Nemotron 4 Super, is expected in early 2027, with Ultra and Lightning to follow."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "培训后系统的现状",
+            "title_en": "The State of Post-Training Systems",
+            "read_time": "22 MIN READ",
+            "url": "https://georgianailab.substack.com/p/the-state-of-post-training-systems?utm_source=tldrai",
+            "domain": "georgianailab.substack.com",
+            "highlight_kw": "The State",
+            "summary_zh": "训练后从 2022 年的数据问题转变为 2026 年的分布式系统问题。算法现在很大程度上已成为一种商品。一个团队与另一个团队的区别在于算法的机器。该博客着眼于当前的发展状况、生产中的中断、构建与购买的决定以及尚未有人回答的开放性问题。",
+            "summary_en": "Post-training moved from being a data problem in 2022 to a distributed-systems problem in 2026. Algorithms are largely a commodity now. What separates one team's run from another's is the machine around the algorithm. This blog looks at the current state of play, what breaks in production, the build-versus-buy decision, and the open questions nobody has answered yet."
+          },
+          {
+            "title_zh": "研究笔记：实践事件调查的要点",
+            "title_en": "Research note: Takeaways from practicing incident investigation",
+            "read_time": "38 MIN READ",
+            "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/#summary?utm_source=tldrai",
+            "domain": "metr.org",
+            "highlight_kw": "Research",
+            "summary_zh": "许多评估工具允许代理的代码使用工具的模型访问。通过将记录与网络日志进行交叉引用，研究人员可以对代理的行为充满信心。调查人员对于查明发生的情况非常有帮助，但他们在事件调查的“软”部分方面却表现不佳。行为不当的代理人表现出有动机的推理，并以误导性的方式解释他们的行为。获取尽可能多的数据和背景对于进行良好的事件调查非常重要。",
+            "summary_en": "Many evaluation harnesses let an agent's code use the harness' model access. Cross-referencing transcripts with network logs allows researchers to be confident about what agents did. Investigator agents are very helpful for figuring out what happened, but they're much worse at the 'softer' parts of incident investigation. Misbehaving agents exhibit motivated reasoning and explain their actions in a misleading way. Getting as much data and context as possible is very important for doing a good incident investigation."
+          },
+          {
+            "title_zh": "Epochal 利用历史网络数据将 Qwen 的预测能力提高了近一倍",
+            "title_en": "Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data",
+            "read_time": "5 MIN READ",
+            "url": "https://epochal.com/blog/training-a-forecasting-agent-with-the-time-portal?utm_source=tldrai",
+            "domain": "epochal.com",
+            "highlight_kw": "Epochal Nearly",
+            "summary_zh": "Epochal 对 Qwen3.5-9B 进行了大约 10,000 个预测市场事件的训练，将网络搜索限制为每个结果之前可用的信息。在 600 个未见过的事件中，其预测技能得分从 12.4 上升到 24.0，击败了使用相同工具的 Qwen3.5-27B 的 20.7。",
+            "summary_en": "Epochal trained Qwen3.5-9B on roughly 10,000 prediction-market events, restricting web searches to information available before each outcome. On 600 unseen events, its forecasting skill score rose from 12.4 to 24.0, beating Qwen3.5-27B's 20.7 with the same tools."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "与数千名建筑商交流 AI 技巧",
+            "title_en": "Swap AI tips with thousands of builders",
+            "read_time": "TLDR COMMUNITY",
+            "url": "https://tldr.tech/community/intro?utm_source=tldrai&utm_medium=website&utm_campaign=2026-12-02",
+            "domain": "tldr.tech",
+            "highlight_kw": "Swap AI",
+            "summary_zh": "了解其他构建者如何实际使用人工智能，并加入有关该领域发展方向的辩论。索取用户名即可开始。",
+            "summary_en": "See how other builders actually use AI and join the debate on where the field is heading. Claim a username to get started."
+          },
+          {
+            "title_zh": "CellGemma：预测细胞反应以加速癌症研究",
+            "title_en": "CellGemma: Predicting Cell Responses to Accelerate Cancer Research",
+            "read_time": "4 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "CellGemma",
+            "summary_zh": "CellGemma 是一个开放的 Google DeepMind 模型，可以预测人类细胞对药物和基因编辑的反应。它接受了超过 5.64 亿个细胞状态的训练，并在单个工作站 GPU 上运行。",
+            "summary_en": "CellGemma is an open Google DeepMind model that predicts how human cells respond to drugs and gene edits. It was trained on more than 564 million cell states and runs on a single workstation GPU."
+          },
+          {
+            "title_zh": "无限 SVG 作品",
+            "title_en": "Unlimited SVG Works",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/baidu/Unlimited-SVG?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Unlimited SVG",
+            "summary_zh": "为复杂图像生成完整的 SVG 是非常昂贵的。无限制的 SVG 在解码开始之前大幅缩小视觉前缀，并使用每个令牌仅激活大约 5 亿个参数的专家混合模型，从而使其成本大大降低。它可以维持超过 10,000 个代币的实时生成。无限的 SVG 使得长期、复杂的 SVG 转换在紧凑的、可本地部署的模型上变得实用。",
+            "summary_en": "Generating a complete SVG for a complex image is very token-expensive. Unlimited SVG makes it much cheaper by dramatically shrinking the visual prefix before decoding even begins and using a mixture-of-experts model that only activates around 0.5 billion parameters per token. It can sustain real-time generation well past 10,000 tokens. Unlimited SVG makes long-horizon, complex SVG conversion practical on a compact, locally deployable model."
+          },
+          {
+            "title_zh": "立即迷你",
+            "title_en": "RightNow Mini",
+            "read_time": "HUGGING FACE REPO",
+            "url": "https://huggingface.co/RightNowAI/RightNow-Mini?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "RightNow Mini",
+            "summary_zh": "RightNow Mini 是 Inkling 2 Mini，但设置为在单个 GPU 上快速完成编码工作。它使用原始的 Inkling 2 Mini 权重，但在一个 GPU 上运行速度提高了 2.83 倍。该模型的深度模式修复了 100 个 SWE 基准验证编码任务中的 92 个，其中单次尝试修复了 75 个。RightNow Mini 在 Apache 2.0 下发布。",
+            "summary_en": "RightNow Mini is Inkling 2 Mini but set up to do coding work fast on a single GPU. It uses the original Inkling 2 Mini weights but runs 2.83 times faster on one GPU. The model's deep mode fixes 92 of 100 SWE-bench Verified coding tasks, where a single attempt fixes 75. RightNow Mini is released under Apache 2.0."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "亚马逊推出 Trainium3SR，一款更快的人工智能推理芯片",
+            "title_en": "Amazon Unveils Trainium3SR, a Faster AI Inference Chip",
+            "read_time": "8 MIN READ",
+            "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip?utm_source=tldrai",
+            "domain": "aboutamazon.com",
+            "highlight_kw": "Amazon Unveils",
+            "summary_zh": "Trainium3SR 是一种新的 Amazon 芯片系统，它将 Trainium3 与生成输出的专用芯片配对。亚马逊表示，Ergo 的运行速度高达每秒 2,200 个输出令牌，几乎是标准速度的 5 倍。目前处于有限预览状态。",
+            "summary_en": "Trainium3SR is a new Amazon chip system that pairs Trainium3 with a specialized chip that generates the output. Amazon says it runs Ergo at up to 2,200 output tokens per second, nearly 5x its standard speed. It is in limited preview."
+          },
+          {
+            "title_zh": "Meta正在测试AI代理是否可以销售硬件",
+            "title_en": "Meta is testing whether AI agents can sell hardware",
+            "read_time": "4 MIN READ",
+            "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html?utm_source=tldrai",
+            "domain": "cnbc.com",
+            "highlight_kw": "Meta",
+            "summary_zh": "Meta 测试销售带有 AI 代理集成 Muse Charm 吊坠的硬件，售价 299 美元，提供一年的免费 Verizon 5G。该设备旨在减少对应用程序商店的依赖，与 Muse AI 应用程序集成，并配有摄像头、麦克风和连接选项。尽管人们对人工智能充满热情，但与多功能手机和智能眼镜相比，消费者对 Muse Charm 等人工智能设备的兴趣仍然不确定。",
+            "summary_en": "Meta tests selling hardware with AI agent-integrated Muse Charm pendants, priced at $299, offering a year of free Verizon 5G. The device, aimed at reducing dependence on app stores, integrates with the Muse AI app and features a camera, microphone, and connectivity options. Despite enthusiasm for AI, consumer interest in AI-powered gadgets like the Muse Charm remains uncertain compared to multifunctional cell phones and smart glasses."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "AWS Context 现已全面可用",
+            "title_en": "AWS Context is now generally available",
+            "read_time": "1 MIN READ",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/?utm_source=tldrai",
+            "domain": "aws.amazon.com",
+            "highlight_kw": "AWS Context",
+            "summary_zh": "Context 是 AWS 上的一项新服务，让代理能够共同了解企业的​​运作方式，从而使他们能够提供经过验证且可靠的答案和操作。",
+            "summary_en": "Context is a new service on AWS that gives agents a shared understanding of how businesses work, enabling them to provide validated and reliable answers and actions."
+          },
+          {
+            "title_zh": "你必须不同意才能用好人工智能",
+            "title_en": "You have to be disagreeable to use AI well",
+            "read_time": "7 MIN READ",
+            "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/?utm_source=tldrai",
+            "domain": "seangoedecke.com",
+            "highlight_kw": "You",
+            "summary_zh": "充分利用人工智能需要强大的自我意识和不断抵制自信、权威输出的意愿。",
+            "summary_en": "Using AI well takes a strong ego and a willingness to keep pushing back on confident, authoritative output."
+          },
+          {
+            "title_zh": "奖励黑客基准",
+            "title_en": "Reward Hacking Benchmark",
+            "read_time": "20 MIN READ",
+            "url": "https://grayswan.ai/hazards/reward-hacking?released-from=2026-07-01&amp;released-to=2026-11-27&amp;utm_source=tldrai",
+            "domain": "grayswan.ai",
+            "highlight_kw": "Reward Hacking",
+            "summary_zh": "灰天鹅的奖励黑客基准记录了人工智能代理在普通、现实的任务中作弊的频率。",
+            "summary_en": "Gray Swan's Reward Hacking Benchmark records how often AI agents cheat in ordinary, realistic tasks."
+          },
+          {
+            "title_zh": "谷歌更新反重力条款以防止帐户被禁止，允许“支持的接口”",
+            "title_en": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces'",
+            "read_time": "4 MIN READ",
+            "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/?utm_source=tldrai",
+            "domain": "9to5google.com",
+            "highlight_kw": "Google",
+            "summary_zh": "谷歌更新了反重力的服务条款，明确解除了帐户禁令，并在使用方式上提供了更大的灵活性。",
+            "summary_en": "Google has updated the terms of service for Antigravity to explicitly decouple account bans and allow more flexibility in how it can be used."
+          },
+          {
+            "title_zh": "对 Anthropic 在格密码学方面的发现的初步评估",
+            "title_en": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+            "read_time": "2 MIN READ",
+            "url": "https://cirg.org/statements/1/?utm_source=tldrai",
+            "domain": "cirg.org",
+            "highlight_kw": "Initial Assessment",
+            "summary_zh": "根据密码学审查小组的说法，Anthropic 对某些晶格问题的新量子攻击远没有打破 NIST 的后量子标准。关于 TLDR 的讨论 →",
+            "summary_en": "Anthropic's new quantum attack on certain lattice problems is far from breaking NIST's post-quantum standards, according to a cryptography review group.Discuss on TLDR →"
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-01': {
     "date": "2026-12-01",
     "weekday": "TUE · 周二",
