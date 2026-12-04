@@ -56,6 +56,155 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-03': {
+    "date": "2026-12-03",
+    "weekday": "THU · 周四",
+    "issueNo": "VOL. 2026.12.03",
+    "headline_zh": "Gemini 4 Live 🎙️、Jeff Dean 的 1.2B 美元融资💰、MCP 文件系统 🌐",
+    "headline_en": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+    "sections": [
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "Gemini 4 Live 和 Gemini 4 Live Translate",
+            "title_en": "Gemini 4 Live and Gemini 4 Live Translate",
+            "read_time": "7 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Gemini",
+            "summary_zh": "谷歌发布了实时语音模型 Gemini 4 Live 和用于实时语音翻译的 Gemini 4 Live Translate。 Gemini 4 Live 在 0.39 秒内开始响应，比 Gemini 3.8 Live 快三倍以上。",
+            "summary_en": "Google released Gemini 4 Live, a real-time voice model, and Gemini 4 Live Translate for live speech translation. Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than Gemini 3.8 Live."
+          },
+          {
+            "title_zh": "Jeff Dean 的新创业公司 Discovery Loop 筹集了高达 1.2B 美元的种子资金",
+            "title_en": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+            "read_time": "5 MIN READ",
+            "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/?utm_source=tldrai",
+            "domain": "techcrunch.com",
+            "highlight_kw": "Jeff Dean",
+            "summary_zh": "Discovery Loop 已筹集 12 亿美元种子轮融资，由 Radical Ventures 和 Khosla Ventures 领投。该初创公司计划使用人工智能进行研究实验，结果可能最终会转化为产品。到目前为止，它已经构建了一个可扩展的版本控制系统、一个分布式文件系统、一个集群调度系统以及一个围绕协作组织的编码工具。构建自己的内部工具可以让初创公司更好地控制它可以运行的实验，并允许它根据结果观察自动改进其系统。",
+            "summary_en": "Discovery Loop has raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures. The startup plans to use AI to conduct research experiments, with the results presumably eventually being turned into products. It has so far built a scalable version control system, a distributed file system, a cluster scheduling system, and a coding harness organized around collaboration. Building its own in-house tools gives the startup more control over the experiments it can run and allows it to automatically improve its systems based on the resulting observations."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "加入 TLDR 社区的 4,700 名构建者",
+            "title_en": "Join 4,700 builders in TLDR Community",
+            "read_time": "&LT;1 MIN",
+            "url": "https://tldr.tech/community/intro?utm_source=tldrai&utm_medium=website&utm_campaign=2026-12-03",
+            "domain": "tldr.tech",
+            "highlight_kw": "Join",
+            "summary_zh": "人工智能让你工作的哪一部分变得更加困难？您每月在人工智能上花费多少钱？创始人、工程师和其他建设者给出了坦诚的答案，积极的审核确保社区保持高信号。索取您的用户名即可开始。",
+            "summary_en": "What part of your job has AI made harder? How much do you spend on AI per month? Founders, engineers, and other builders give candid answers, and active moderation ensures the community stays high signal. Claim your username to get started."
+          },
+          {
+            "title_zh": "蒸馏套件",
+            "title_en": "DistillKit",
+            "read_time": "1 MIN READ",
+            "url": "https://www.arcee.ai/tools/distillkit?utm_source=tldrai",
+            "domain": "arcee.ai",
+            "highlight_kw": "DistillKit",
+            "summary_zh": "DistillKit 提供了易于使用的工具来研究、探索和采用开源 LLM 蒸馏方法。它支持基于 logit 的蒸馏和基于隐藏状态的蒸馏。计划支持监督微调、DPO 和 CPT。 DistillKit 可用于在线和离线蒸馏工作流程。",
+            "summary_en": "DistillKit provides easy-to-use tools to research, explore, and adopt open-source LLM distillation methods. It supports logit-based distillation and hidden states-based distillation. Support for Supervised Fine-tuning, DPO, and CPT is planned. DistillKit can be used with both online and offline distillation workflows."
+          },
+          {
+            "title_zh": "RSI Bench 简介：衡量 AI 代理是否可以自我改进",
+            "title_en": "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves",
+            "read_time": "8 MIN READ",
+            "url": "https://labs.scale.com/blog/rsi-bench?utm_source=tldrai",
+            "domain": "labs.scale.com",
+            "highlight_kw": "Introducing RSI",
+            "summary_zh": "RSI Bench 是在 60 名人工智能研究人员的帮助下开发的，他们贡献了 45 项任务，涵盖人工智能研究和开发的 10 个领域。该基准要求代理人选择实验、解释结果并进行独立评估的改进。为了实现递归自我改进，人工智能代理至少需要精通这些任务。初步测试发现递归自我改进尚未实现。",
+            "summary_en": "RSI Bench was developed with the help of 60 AI researchers, who contributed 45 tasks that span 10 areas of AI research and development. The benchmark asks agents to choose experiments, interpret results, and produce improvements that hold up under independent evaluation. To achieve recursive self-improvement, AI agents need to be at least proficient at these tasks. Initial tests found that recursive self-improvement isn't here yet."
+          },
+          {
+            "title_zh": "OpenAI 的 mcpfs",
+            "title_en": "OpenAI's mcpfs",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/openai/mcpfs?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "OpenAI",
+            "summary_zh": "OpenAI 的 mcpfs 将 MCP 服务器转变为只读文件系统，可以安装在本地或 Linux 虚拟机内。每个资源成为一个文件，每个技能成为一个目录，每个工具成为一个从 shell 运行的脚本。",
+            "summary_en": "OpenAI's mcpfs turns MCP servers into a read-only filesystem that can be mounted locally or inside a Linux virtual machine. Each resource becomes a file, each skill a directory, and each tool a script that runs from the shell."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "对前沿情报的需求",
+            "title_en": "The demand for frontier intelligence",
+            "read_time": "2 MIN READ",
+            "url": "https://openai.com/index/the-demand-for-frontier-intelligence/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "The",
+            "summary_zh": "从 4 月到 11 月底，每个活跃业务用户对 OpenAI 顶级推理模型的每周请求增长了 3.5 倍。同期每个用户的总体请求增长了 1.4 倍。",
+            "summary_en": "Weekly requests to OpenAI's top reasoning models grew 3.5-fold per active business user between April and late November. Overall requests per user grew 1.4-fold over the same period."
+          },
+          {
+            "title_zh": "Quadrillion 的 Qualia 并行运行研究实验",
+            "title_en": "Quadrillion's Qualia Runs Research Experiments in Parallel",
+            "read_time": "3 MIN READ",
+            "url": "https://quadrillion.ai/qualia?utm_source=tldrai",
+            "domain": "quadrillion.ai",
+            "highlight_kw": "Quadrillion",
+            "summary_zh": "Qualia 是一位自主人工智能研究员，通过运行实验、解释结果和提出新方向来简化机器学习研究流程。它允许使用可扩展的工作流程和数据预处理在 WikiText-103 上训练 Transformer 并测试改进。借助协作云功能，Qualia 在共享知识图中提供可追踪的发现，并提供可供发布的文章。",
+            "summary_en": "Qualia, an autonomous AI researcher, streamlines the ML research process by running experiments, interpreting results, and suggesting new directions. It allows for training transformers and testing improvements on WikiText-103 using scalable workflows and data preprocessing. With collaborative cloud capabilities, Qualia offers traceable findings in a shared knowledge graph and delivers publication-ready writeups."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "训练和拥有自己的人工智能模型的案例",
+            "title_en": "The Case for Training and Owning Your Own AI Models",
+            "read_time": "49 MIN VIDEO",
+            "url": "https://x.com/ycombinator/status/2128185788890591552?utm_source=tldrai",
+            "domain": "x.com",
+            "highlight_kw": "The Case",
+            "summary_zh": "开放式重量型号的运行成本比前沿型号便宜 1,000 倍。",
+            "summary_en": "Open-weight models can run up to 1,000 times cheaper than frontier models."
+          },
+          {
+            "title_zh": "删除论文，击败作者：FrontierCS 2",
+            "title_en": "Delete the Paper, Beat the Authors: FrontierCS 2",
+            "read_time": "9 MIN READ",
+            "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/?utm_source=tldrai",
+            "domain": "bair.berkeley.edu",
+            "highlight_kw": "Delete",
+            "summary_zh": "FrontierCS 2 是通过从已发表论文的存储库中删除核心代码而构建的 48 个任务的基准测试。",
+            "summary_en": "FrontierCS 2 is a benchmark of 48 tasks built by deleting the core code from a published paper's repository."
+          },
+          {
+            "title_zh": "Devin 获得 GPU",
+            "title_en": "Devin Gets a GPU",
+            "read_time": "8 MIN READ",
+            "url": "https://devin.ai/blog/devin-gets-a-gpu?utm_source=tldrai",
+            "domain": "devin.ai",
+            "highlight_kw": "Devin Gets",
+            "summary_zh": "Cognition 为 Devin 的云机器推出了 GPU 支持，为每个 GPU 会话提供了自己的 Nvidia T4。",
+            "summary_en": "Cognition launched GPU support for Devin's cloud machines, giving each GPU session its own Nvidia T4."
+          },
+          {
+            "title_zh": "DeepSeek 将华为 Ascend 950DT 的速度提高了 2.75 倍，达到约 6,800 个令牌/秒，同时仅以 17% 的 FLOPS 创造了 NVIDIA Blackwell 约 40% 的每小时收入",
+            "title_en": "DeepSeek Speeds Up Huawei's Ascend 950DT By 2.75x To ~6,800 Tokens/Sec While Generating ~40% of NVIDIA Blackwell's Hourly Revenue With Only 17% Of Its FLOPS",
+            "read_time": "7 MIN READ",
+            "url": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/?utm_source=tldrai",
+            "domain": "wccftech.com",
+            "highlight_kw": "DeepSeek Speeds",
+            "summary_zh": "Ascend 950DT 目前贡献了 Blackwell 每小时推理收入的近 40%。",
+            "summary_en": "The Ascend 950DT is now pulling in nearly 40 percent of Blackwell's hourly inference revenue."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-02': {
     "date": "2026-12-02",
     "weekday": "WED · 周三",

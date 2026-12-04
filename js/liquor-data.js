@@ -4,7 +4,7 @@
  */
 window.PRESET_LIQUOR_LIST = [
   {
-    "id": 4892,
+    "id": 4904,
     "liquor_id": 1,
     "name": "贵州茅台酒（飞天）",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-1.png",
@@ -19,15 +19,15 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 1,
     "search_keywords": "茅台、飞天、涨",
     "symbols": "",
-    "price": 1750,
-    "price_change": 0,
-    "change_type": 0,
-    "change_text": "持平",
-    "price_date": "2026-12-03",
+    "price": 1751,
+    "price_change": 1,
+    "change_type": 1,
+    "change_text": "昨日涨价 1 元",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4893,
+    "id": 4905,
     "liquor_id": 10,
     "name": "贵州茅台酒（精品）",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-1.png",
@@ -40,14 +40,14 @@ window.PRESET_LIQUOR_LIST = [
     "search_keywords": "飞天、茅台、涨",
     "symbols": "",
     "price": 2369,
-    "price_change": -1,
-    "change_type": 2,
-    "change_text": "昨日降价 -1 元",
-    "price_date": "2026-12-03",
+    "price_change": 0,
+    "change_type": 0,
+    "change_text": "持平",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4894,
+    "id": 4906,
     "liquor_id": 11,
     "name": "茅台1935 ",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-1.png",
@@ -59,15 +59,15 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 3,
     "search_keywords": "茅台1935",
     "symbols": "",
-    "price": 680,
+    "price": 681,
     "price_change": 1,
     "change_type": 1,
     "change_text": "昨日涨价 1 元",
-    "price_date": "2026-12-03",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4895,
+    "id": 4907,
     "liquor_id": 2,
     "name": "五粮液普五八代",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-2.png",
@@ -82,15 +82,15 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 4,
     "search_keywords": "五粮液",
     "symbols": "SZ000858",
-    "price": 780,
-    "price_change": 0,
-    "change_type": 0,
-    "change_text": "持平",
-    "price_date": "2026-12-03",
+    "price": 775,
+    "price_change": -5,
+    "change_type": 2,
+    "change_text": "昨日降价 -5 元",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4896,
+    "id": 4908,
     "liquor_id": 12,
     "name": "五粮液1618",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-2.png",
@@ -102,15 +102,15 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 5,
     "search_keywords": "五粮液1618",
     "symbols": "",
-    "price": 817,
-    "price_change": 2,
-    "change_type": 1,
-    "change_text": "昨日涨价 2 元",
-    "price_date": "2026-12-03",
+    "price": 811,
+    "price_change": -6,
+    "change_type": 2,
+    "change_text": "昨日降价 -6 元",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4897,
+    "id": 4909,
     "liquor_id": 7,
     "name": "青花汾20",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-7.png",
@@ -125,15 +125,15 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 6,
     "search_keywords": "汾酒",
     "symbols": "",
-    "price": 374,
-    "price_change": -5,
-    "change_type": 2,
-    "change_text": "昨日降价 -5 元",
-    "price_date": "2026-12-03",
+    "price": 378,
+    "price_change": 4,
+    "change_type": 1,
+    "change_text": "昨日涨价 4 元",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4898,
+    "id": 4910,
     "liquor_id": 3,
     "name": "国窖1573",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-3.png",
@@ -148,15 +148,15 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 7,
     "search_keywords": "泸州老窖",
     "symbols": "SZ000568",
-    "price": 866,
-    "price_change": 1,
-    "change_type": 1,
-    "change_text": "昨日涨价 1 元",
-    "price_date": "2026-12-03",
+    "price": 858,
+    "price_change": -8,
+    "change_type": 2,
+    "change_text": "昨日降价 -8 元",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4899,
+    "id": 4911,
     "liquor_id": 4,
     "name": "洋河梦之蓝M6+",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-4.png",
@@ -171,15 +171,15 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 8,
     "search_keywords": "洋河股份",
     "symbols": "SZ002304",
-    "price": 594,
-    "price_change": 2,
+    "price": 599,
+    "price_change": 5,
     "change_type": 1,
-    "change_text": "昨日涨价 2 元",
-    "price_date": "2026-12-03",
+    "change_text": "昨日涨价 5 元",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4900,
+    "id": 4912,
     "liquor_id": 9,
     "name": "古井贡古20",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-9.png",
@@ -194,15 +194,15 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 9,
     "search_keywords": "古井贡",
     "symbols": "SZ000596",
-    "price": 515,
-    "price_change": 0,
-    "change_type": 0,
-    "change_text": "持平",
-    "price_date": "2026-12-03",
+    "price": 521,
+    "price_change": 6,
+    "change_type": 1,
+    "change_text": "昨日涨价 6 元",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4901,
+    "id": 4913,
     "liquor_id": 6,
     "name": "习酒君品",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-6.png",
@@ -217,15 +217,15 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 10,
     "search_keywords": "习酒",
     "symbols": "",
-    "price": 617,
-    "price_change": 2,
+    "price": 622,
+    "price_change": 5,
     "change_type": 1,
-    "change_text": "昨日涨价 2 元",
-    "price_date": "2026-12-03",
+    "change_text": "昨日涨价 5 元",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4902,
+    "id": 4914,
     "liquor_id": 8,
     "name": "青花郎",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-8.png",
@@ -240,15 +240,15 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 11,
     "search_keywords": "郎酒",
     "symbols": "",
-    "price": 669,
-    "price_change": 7,
-    "change_type": 1,
-    "change_text": "昨日涨价 7 元",
-    "price_date": "2026-12-03",
+    "price": 662,
+    "price_change": -7,
+    "change_type": 2,
+    "change_text": "昨日降价 -7 元",
+    "price_date": "2026-12-04",
     "status": 1
   },
   {
-    "id": 4903,
+    "id": 4915,
     "liquor_id": 5,
     "name": "水晶剑南春",
     "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-5.png",
@@ -263,11 +263,11 @@ window.PRESET_LIQUOR_LIST = [
     "sort": 12,
     "search_keywords": "剑南春",
     "symbols": "",
-    "price": 403,
-    "price_change": 0,
-    "change_type": 0,
-    "change_text": "持平",
-    "price_date": "2026-12-03",
+    "price": 402,
+    "price_change": -1,
+    "change_type": 2,
+    "change_text": "昨日降价 -1 元",
+    "price_date": "2026-12-04",
     "status": 1
   }
 ];
@@ -275,7 +275,7 @@ window.PRESET_LIQUOR_LIST = [
 window.PRESET_LIQUOR_DETAILS = {
   "1": {
     "detail": {
-      "id": 4892,
+      "id": 4904,
       "liquor_id": 1,
       "name": "贵州茅台酒（飞天）",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-1.png",
@@ -290,14 +290,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 1,
       "search_keywords": "茅台、飞天、涨",
       "symbols": "",
-      "price": 1750,
-      "price_change": 0,
-      "change_type": 0,
-      "change_text": "持平",
-      "price_date": "2026-12-03",
+      "price": 1751,
+      "price_change": 1,
+      "change_type": 1,
+      "change_text": "昨日涨价 1 元",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 1751,
+        "price_change": 1,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 1750,
@@ -614,7 +620,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "10": {
     "detail": {
-      "id": 4893,
+      "id": 4905,
       "liquor_id": 10,
       "name": "贵州茅台酒（精品）",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-1.png",
@@ -627,13 +633,19 @@ window.PRESET_LIQUOR_DETAILS = {
       "search_keywords": "飞天、茅台、涨",
       "symbols": "",
       "price": 2369,
-      "price_change": -1,
-      "change_type": 2,
-      "change_text": "昨日降价 -1 元",
-      "price_date": "2026-12-03",
+      "price_change": 0,
+      "change_type": 0,
+      "change_text": "持平",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 2369,
+        "price_change": 0,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 2369,
@@ -950,7 +962,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "11": {
     "detail": {
-      "id": 4894,
+      "id": 4906,
       "liquor_id": 11,
       "name": "茅台1935 ",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-1.png",
@@ -962,14 +974,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 3,
       "search_keywords": "茅台1935",
       "symbols": "",
-      "price": 680,
+      "price": 681,
       "price_change": 1,
       "change_type": 1,
       "change_text": "昨日涨价 1 元",
-      "price_date": "2026-12-03",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 681,
+        "price_change": 1,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 680,
@@ -1286,7 +1304,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "2": {
     "detail": {
-      "id": 4895,
+      "id": 4907,
       "liquor_id": 2,
       "name": "五粮液普五八代",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-2.png",
@@ -1301,14 +1319,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 4,
       "search_keywords": "五粮液",
       "symbols": "SZ000858",
-      "price": 780,
-      "price_change": 0,
-      "change_type": 0,
-      "change_text": "持平",
-      "price_date": "2026-12-03",
+      "price": 775,
+      "price_change": -5,
+      "change_type": 2,
+      "change_text": "昨日降价 -5 元",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 775,
+        "price_change": -5,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 780,
@@ -1625,7 +1649,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "12": {
     "detail": {
-      "id": 4896,
+      "id": 4908,
       "liquor_id": 12,
       "name": "五粮液1618",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-2.png",
@@ -1637,14 +1661,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 5,
       "search_keywords": "五粮液1618",
       "symbols": "",
-      "price": 817,
-      "price_change": 2,
-      "change_type": 1,
-      "change_text": "昨日涨价 2 元",
-      "price_date": "2026-12-03",
+      "price": 811,
+      "price_change": -6,
+      "change_type": 2,
+      "change_text": "昨日降价 -6 元",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 811,
+        "price_change": -6,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 817,
@@ -1961,7 +1991,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "7": {
     "detail": {
-      "id": 4897,
+      "id": 4909,
       "liquor_id": 7,
       "name": "青花汾20",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-7.png",
@@ -1976,14 +2006,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 6,
       "search_keywords": "汾酒",
       "symbols": "",
-      "price": 374,
-      "price_change": -5,
-      "change_type": 2,
-      "change_text": "昨日降价 -5 元",
-      "price_date": "2026-12-03",
+      "price": 378,
+      "price_change": 4,
+      "change_type": 1,
+      "change_text": "昨日涨价 4 元",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 378,
+        "price_change": 4,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 374,
@@ -2300,7 +2336,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "3": {
     "detail": {
-      "id": 4898,
+      "id": 4910,
       "liquor_id": 3,
       "name": "国窖1573",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-3.png",
@@ -2315,14 +2351,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 7,
       "search_keywords": "泸州老窖",
       "symbols": "SZ000568",
-      "price": 866,
-      "price_change": 1,
-      "change_type": 1,
-      "change_text": "昨日涨价 1 元",
-      "price_date": "2026-12-03",
+      "price": 858,
+      "price_change": -8,
+      "change_type": 2,
+      "change_text": "昨日降价 -8 元",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 858,
+        "price_change": -8,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 866,
@@ -2639,7 +2681,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "4": {
     "detail": {
-      "id": 4899,
+      "id": 4911,
       "liquor_id": 4,
       "name": "洋河梦之蓝M6+",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-4.png",
@@ -2654,14 +2696,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 8,
       "search_keywords": "洋河股份",
       "symbols": "SZ002304",
-      "price": 594,
-      "price_change": 2,
+      "price": 599,
+      "price_change": 5,
       "change_type": 1,
-      "change_text": "昨日涨价 2 元",
-      "price_date": "2026-12-03",
+      "change_text": "昨日涨价 5 元",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 599,
+        "price_change": 5,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 594,
@@ -2978,7 +3026,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "9": {
     "detail": {
-      "id": 4900,
+      "id": 4912,
       "liquor_id": 9,
       "name": "古井贡古20",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-9.png",
@@ -2993,14 +3041,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 9,
       "search_keywords": "古井贡",
       "symbols": "SZ000596",
-      "price": 515,
-      "price_change": 0,
-      "change_type": 0,
-      "change_text": "持平",
-      "price_date": "2026-12-03",
+      "price": 521,
+      "price_change": 6,
+      "change_type": 1,
+      "change_text": "昨日涨价 6 元",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 521,
+        "price_change": 6,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 515,
@@ -3317,7 +3371,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "6": {
     "detail": {
-      "id": 4901,
+      "id": 4913,
       "liquor_id": 6,
       "name": "习酒君品",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-6.png",
@@ -3332,14 +3386,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 10,
       "search_keywords": "习酒",
       "symbols": "",
-      "price": 617,
-      "price_change": 2,
+      "price": 622,
+      "price_change": 5,
       "change_type": 1,
-      "change_text": "昨日涨价 2 元",
-      "price_date": "2026-12-03",
+      "change_text": "昨日涨价 5 元",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 622,
+        "price_change": 5,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 617,
@@ -3656,7 +3716,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "8": {
     "detail": {
-      "id": 4902,
+      "id": 4914,
       "liquor_id": 8,
       "name": "青花郎",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-8.png",
@@ -3671,14 +3731,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 11,
       "search_keywords": "郎酒",
       "symbols": "",
-      "price": 669,
-      "price_change": 7,
-      "change_type": 1,
-      "change_text": "昨日涨价 7 元",
-      "price_date": "2026-12-03",
+      "price": 662,
+      "price_change": -7,
+      "change_type": 2,
+      "change_text": "昨日降价 -7 元",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 662,
+        "price_change": -7,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 669,
@@ -3995,7 +4061,7 @@ window.PRESET_LIQUOR_DETAILS = {
   },
   "5": {
     "detail": {
-      "id": 4903,
+      "id": 4915,
       "liquor_id": 5,
       "name": "水晶剑南春",
       "pic": "https://n.sinaimg.cn/finance/liquor/2025/logo-5.png",
@@ -4010,14 +4076,20 @@ window.PRESET_LIQUOR_DETAILS = {
       "sort": 12,
       "search_keywords": "剑南春",
       "symbols": "",
-      "price": 403,
-      "price_change": 0,
-      "change_type": 0,
-      "change_text": "持平",
-      "price_date": "2026-12-03",
+      "price": 402,
+      "price_change": -1,
+      "change_type": 2,
+      "change_text": "昨日降价 -1 元",
+      "price_date": "2026-12-04",
       "status": 1
     },
     "history": [
+      {
+        "date": "2026-12-04",
+        "price": 402,
+        "price_change": -1,
+        "unit": "元/瓶"
+      },
       {
         "date": "2026-12-03",
         "price": 403,
