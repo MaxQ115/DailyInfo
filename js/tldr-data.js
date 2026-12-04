@@ -56,6 +56,190 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-04': {
+    "date": "2026-12-04",
+    "weekday": "FRI · 周五",
+    "issueNo": "VOL. 2026.12.04",
+    "headline_zh": "Qwen 4 🤖，Cognition 达到 $78B 💰，Anthropic 的蜜币🍯",
+    "headline_en": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "Cognition 估值在达到 $48B 后仅 3 个月就达到 $78B",
+            "title_en": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+            "read_time": "1 MIN READ",
+            "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/?utm_source=tldrai",
+            "domain": "techcrunch.com",
+            "highlight_kw": "Cognition",
+            "summary_zh": "Cognition 已筹集超过 30 亿美元的新资金，估值达 780 亿美元。三个月前，这家人工智能编码初创公司以 480 亿美元的估值筹集了 20 亿美元。估值的大幅跃升是通过公司的年化收入运行率来证明的，年化收入运行率从 9 月份的近 9 亿美元增长到今天的超过 14 亿美元。该公司5月份以260亿美元的估值筹集了10亿美元，因此在半年内估值增加了两倍。",
+            "summary_en": "Cognition has raised over $3 billion in fresh funding at a $78 billion valuation. The AI coding startup raised $2 billion at a $48 billion valuation just three months ago. The massive leap in valuation was justified through the company's annualized revenue run rate, which grew from nearly $900 million in September to more than $1.4 billion today. The company raised $1 billion at a $26 billion valuation in May, so it has tripled its valuation in about half a year."
+          },
+          {
+            "title_zh": "欢迎Qwen 4：尖端智能设备",
+            "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+            "read_time": "14 MIN READ",
+            "url": "https://huggingface.co/blog/qwen4?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "Welcome Qwen",
+            "summary_zh": "Qwen4-35B-A3B 是一个多模式专家混合模型，具有 256 个路由专家。它有大约 350 亿个参数，每个令牌有 3.8 个活动参数，以及一个包含 100 万个令牌的上下文窗口。该模型支持文本、图像和视频输入和文本输出。这篇文章介绍了该架构的显着特征、如何运行模型以及如何对其进行微调。",
+            "summary_en": "Qwen4-35B-A3B is a multimodal mixture-of-experts model with 256 routed experts. It has around 35 billion parameters, with 3.8 active parameters per token, and a 1-million-token context window. The model supports text, image, and video inputs and text output. This post walks through the salient features of the architecture, how to run the model, and how to fine-tune it."
+          },
+          {
+            "title_zh": "迷你最大M4",
+            "title_en": "MiniMax M4",
+            "read_time": "10 MIN READ",
+            "url": "https://minimax.io/blog/m4?utm_source=tldrai",
+            "domain": "minimax.io",
+            "highlight_kw": "MiniMax M4",
+            "summary_zh": "MiniMax 发布了 M4，这是一个具有 2.74 万亿个参数和 100 万个令牌上下文窗口的多模态模型。它以每百万输入代币 0.80 美元的价格在 MiniMax 的 API 和 MiniMax 代码中上线。",
+            "summary_en": "MiniMax released M4, a multimodal model with 2.74 trillion parameters and a 1-million-token context window. It is live in MiniMax's API and MiniMax Code at $0.80 per million input tokens."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "可解释性团队优先事项更新",
+            "title_en": "Interpretability team priorities update",
+            "read_time": "12 MIN READ",
+            "url": "https://transformer-circuits.pub/2026/priorities-update/index.html?utm_source=tldrai",
+            "domain": "transformer-circuits.pub",
+            "highlight_kw": "Interpretability",
+            "summary_zh": "Anthropic 的可解释性团队的优先事项在过去一年中发生了重大变化。它现在更多地关注可能立即或中期影响人工智能安全工作的研究，以及在不同抽象层次上表征模型认知的研究方向。这篇文章解释了团队目前正在开展的工作及其这样做的原因。该团队的优先事项将在未来一年继续快速发展，以应对不断变化的模型功能和安全问题。",
+            "summary_en": "Anthropic's interpretability team's priorities have shifted substantially over the past year. It is now focusing more on research that is likely to impact AI safety work either immediately or in the medium term, as well as on research directions that characterize model cognition at different levels of abstraction. This post explains the work the team is currently pursuing and its reasons for doing so. The team's priorities will continue evolving rapidly over the coming year in response to the changing landscape of model capabilities and safety concerns."
+          },
+          {
+            "title_zh": "AWS 的新研究表明，人工智能系统是威胁行为者增长最快的目标",
+            "title_en": "New AWS research shows that AI systems are the fastest-growing target for threat actors",
+            "read_time": "9 MIN READ",
+            "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence?utm_source=tldrai",
+            "domain": "aboutamazon.com",
+            "highlight_kw": "New AWS",
+            "summary_zh": "2026 年第一季度至第三季度，AWS 的 MadPot 蜜罐网络针对 AI 系统已知漏洞的利用尝试增长了约 800%，而其他技术的增幅约为 80%。攻击到达新人工智能传感器的中位时间从 2024 年的 19.5 小时下降到 107 分钟，一名人工智能代理在 13 分钟内尝试自主入侵。推理服务器、模型网关和MCP服务器是主要目标。",
+            "summary_en": "AWS' MadPot honeypot network recorded about 800% growth in exploit attempts against known vulnerabilities in AI systems between Q1 and Q3 2026, versus about 80% for other technologies. The median time for an exploit to reach a new AI sensor fell from 19.5 hours in 2024 to 107 minutes, and one AI agent attempted an autonomous intrusion in under 13 minutes. Inference servers, model gateways, and MCP servers are the main targets."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "Prelude 9B：OpenEuroLLM 的第一个开放模型",
+            "title_en": "Prelude 9B: the first open model from OpenEuroLLM",
+            "read_time": "3 MIN READ",
+            "url": "https://openeurollm.eu/blog/prelude-announcement?utm_source=tldrai",
+            "domain": "openeurollm.eu",
+            "highlight_kw": "Prelude 9B",
+            "summary_zh": "Prelude 9B 是来自 OpenEuroLLM 联盟的密集、纯文本基础模型。它紧密遵循 Qwen 3 架构，并在欧洲超级计算机 Leonardo 上进行训练。它尚未经过指令调整、对齐或安全过滤。该模型执行下一个令牌预测，没有拒绝行为或对话能力，因此不应该在没有进一步微调的情况下将其部署为聊天机器人。",
+            "summary_en": "Prelude 9B is a dense, text-only base model from the OpenEuroLLM consortium. It closely follows the Qwen 3 architecture and was trained on the European supercomputer, Leonardo. It has not been instruction-tuned, aligned, or safety-filtered. The model performs next-token prediction with no refusal behavior or conversational ability, so it should not be deployed as a chatbot without further fine-tuning."
+          },
+          {
+            "title_zh": "包含带有蜜币的人工智能代理",
+            "title_en": "Containing AI agents with honeytokens",
+            "read_time": "8 MIN READ",
+            "url": "https://www.anthropic.com/research/honeytokens?utm_source=tldrai",
+            "domain": "anthropic.com",
+            "highlight_kw": "Containing AI",
+            "summary_zh": "蜜币是小块数据，旨在吸引潜在攻击者与其进行交互。它们可以与推理查找相结合，以检测和阻止试图扩大其范围或逃离沙箱的代理。随着人工智能模型变得越来越智能并集成到基本操作中，将人工智能模型保持在指定任务的范围内将变得更加困难和重要。针对人工智能行为不当的最强有力的防御措施是将多层保护和后备措施结合起来。",
+            "summary_en": "Honeytokens are small pieces of data designed to entice potential attackers to interact with them. They can be combined with inference looks to both detect and stop agents that try to expand their scope or escape sandboxes. Keeping AI models within the bounds of their assigned tasks will become more difficult and more important as AI models become increasingly intelligent and integrated into essential operations. The strongest defense against misbehaving AI is to combine layers of protections and fallbacks."
+          },
+          {
+            "title_zh": "MedGemma 2 简介",
+            "title_en": "Introducing MedGemma 2",
+            "read_time": "1 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Introducing MedGemma",
+            "summary_zh": "Google 推出了 MedGemma 2，这是一种专为医疗保健设计的先进开放模型。该模型提高了诊断准确性并有效简化了医疗数据分析。它增强了医疗保健专业人员提供更好的患者治疗结果的能力。",
+            "summary_en": "Google introduces MedGemma 2, an advanced open model designed for healthcare. This model improves diagnosis accuracy and streamlines medical data analysis efficiently. It enhances healthcare professionals' ability to provide better patient outcomes."
+          },
+          {
+            "title_zh": "加入 TLDR 社区的 5,000 名构建者",
+            "title_en": "Join 5,000 builders in TLDR Community",
+            "read_time": "&LT;1 MIN",
+            "url": "https://tldr.tech/community/intro?utm_source=tldrai&utm_medium=website&utm_campaign=2026-12-04",
+            "domain": "tldr.tech",
+            "highlight_kw": "Join",
+            "summary_zh": "人工智能让你工作的哪一部分变得更加困难？您每月在人工智能上花费多少钱？创始人、工程师和其他建设者给出了坦诚的答案，积极的审核确保社区保持高信号。索取您的用户名即可开始。",
+            "summary_en": "What part of your job has AI made harder? How much do you spend on AI per month? Founders, engineers, and other builders give candid answers, and active moderation ensures the community stays high signal. Claim your username to get started."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "使用 Google 实验室的 Pillowfort 创建 2D 和 3D 游戏",
+            "title_en": "Create 2D and 3D games with Google Labs' Pillowfort",
+            "read_time": "3 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Create 2D",
+            "summary_zh": "Google 实验室推出了 Pillowfort，这是一种实验性网络画布，用于使用 Gemini 4 构建、重新混合和导出可玩的 2D 和 3D 游戏。您可以从一个想法、草图或其他游戏开始。谷歌还在封闭测试版中将 Unity 的运行时引入其 Playground 平台。",
+            "summary_en": "Google Labs introduced Pillowfort, an experimental web canvas for building, remixing, and exporting playable 2D and 3D games with Gemini 4. You can start from an idea, a sketch, or another game. Google is also bringing Unity's runtime to its Playground platform in a closed beta."
+          },
+          {
+            "title_zh": "DeepSeek 可能会以网络攻击为由限制其最强大的模型",
+            "title_en": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+            "read_time": "2 MIN READ",
+            "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?st=TREZ5G&amp;reflink=desktopwebshare_permalink&amp;utm_source=tldrai",
+            "domain": "wsj.com",
+            "highlight_kw": "DeepSeek Could",
+            "summary_zh": "DeepSeek 表示，如果其最强大模型的风险达到或超过领先的前沿人工智能模型的风险，它可能不会继续进行开放权重版本。该公司仍然致力于发布其模型的权重，以提高透明度、改善本地数据治理并加速创新和研究。",
+            "summary_en": "DeepSeek says that it may not proceed with open-weight releases if the risks of its most powerful models meet or exceed those of leading frontier AI models. The company remains committed to releasing the weights of its models as it boosts transparency, improves local data governance, and accelerates innovation and research."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "每月价值超过 10,000 美元的 Ultra 计划",
+            "title_en": "Ultra Plans Worth More Than $10,000 a Month",
+            "read_time": "1 MIN READ",
+            "url": "https://x.com/SemiAnalysis_/status/2128294227326926985?utm_source=tldrai",
+            "domain": "x.com",
+            "highlight_kw": "Ultra Plans",
+            "summary_zh": "一项分析发现，Anthropic 和 Google 的 200 美元 Ultra 计划中包含的使用量按 API 价格计算每月价值超过 10,000 美元。",
+            "summary_en": "An analysis found that the usage included in Anthropic's and Google's $200 Ultra plans is worth more than $10,000 a month at API prices."
+          },
+          {
+            "title_zh": "在 Gemini API 中引入对话中指令",
+            "title_en": "Introducing mid-conversation instructions in the Gemini API",
+            "read_time": "5 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Introducing",
+            "summary_zh": "Gemini API 开发人员现在可以在对话中更改系统指令或工具，而无需使提示缓存失效。",
+            "summary_en": "Gemini API developers can now change system instructions or tools mid-conversation without invalidating the prompt cache."
+          },
+          {
+            "title_zh": "MAI Transcribe 2.5：语音识别的新领域",
+            "title_en": "MAI Transcribe 2.5: The new frontier of speech recognition",
+            "read_time": "3 MIN READ",
+            "url": "https://microsoft.ai/news/mai-transcribe-2-5/?utm_source=tldrai",
+            "domain": "microsoft.ai",
+            "highlight_kw": "MAI Transcribe",
+            "summary_zh": "在之前支持的 60 种语言中，Microsoft 的 MAI Transcribe 2.5 与 MAI Transcribe 2 相比，单词错误率降低了 23%。",
+            "summary_en": "Microsoft's MAI Transcribe 2.5 cuts word error rate by 23% versus MAI Transcribe 2 across the 60 previously supported languages."
+          },
+          {
+            "title_zh": "推出 Arcus，一种用于客户对话的新前沿模型和遵守基准",
+            "title_en": "Introducing Arcus, a new frontier model for customer conversations, and adherence-bench",
+            "read_time": "7 MIN READ",
+            "url": "https://decagon.ai/blog/arcus-and-adherence-bench?utm_source=tldrai",
+            "domain": "decagon.ai",
+            "highlight_kw": "Introducing Arcus",
+            "summary_zh": "Decagon 的 Arcus 与 GPT-6.2 Sol 和 Claude Opus 5.5 一样可靠地遵循业务流程，同时响应速度提高 2 到 3 倍。",
+            "summary_en": "Decagon's Arcus follows business procedures as reliably as GPT-6.2 Sol and Claude Opus 5.5 at high effort while responding 2 to 3 times faster."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-03': {
     "date": "2026-12-03",
     "weekday": "THU · 周四",
