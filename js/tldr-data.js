@@ -56,6 +56,190 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-07': {
+    "date": "2026-12-07",
+    "weekday": "MON · 周一",
+    "issueNo": "VOL. 2026.12.07",
+    "headline_zh": "双子座的成长📈，人择OpenAI密码学🔒，利用惨痛的教训👨‍💻",
+    "headline_en": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "OpenAI 和 Anthropic 关于密码学的联合声明",
+            "title_en": "OpenAI and Anthropic Joint Statement on Cryptography",
+            "read_time": "2 MIN READ",
+            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "OpenAI",
+            "summary_zh": "OpenAI 和 Anthropic 在测试未发布的模型时分别发现了一些互联网密码学的弱点。两家公司表示，这些缺陷不会立即构成公共威胁，也不会影响 NIST 的后量子标准。",
+            "summary_en": "OpenAI and Anthropic separately found weaknesses in some internet cryptography while testing unreleased models. The companies say the flaws pose no immediate public threat and don't affect NIST's post-quantum standards."
+          },
+          {
+            "title_zh": "Sundar Pichai 表示，Gemini 4 Neon 将使用率推向“历史新高”",
+            "title_en": "Gemini 4 Neon pushes usage to ‘all-time highs,' Sundar Pichai says",
+            "read_time": "1 MIN READ",
+            "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/?utm_source=tldrai",
+            "domain": "9to5google.com",
+            "highlight_kw": "Gemini",
+            "summary_zh": "谷歌首席执行官 Sundar Pichai 在 X 上发帖称，Gemini 4 Neon 发布后，Gemini 应用程序的使用率达到历史最高水平。 Neon 相对便宜、速度极快、非常智能并且不受影响。迄今为止，谷歌在 Neon 上已累计处理了超过 100 万亿个代币，Neon 于上个月推出。每月支付 100 美元的 Google AI Ultra 订阅者数量增加了一倍多。",
+            "summary_en": "Google CEO Sundar Pichai posted on X that Gemini app usage is at all-time highs following the release of Gemini 4 Neon. Neon is relatively affordable, extremely fast, remarkably intelligent, and free of affect. Google has processed over 100 trillion cumulative tokens so far on Neon, which launched last month. Google AI Ultra subscribers, who pay $100 per month, have more than doubled."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "基准测试",
+            "title_en": "Benchmarking the benchmarks",
+            "read_time": "37 MIN READ",
+            "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/?utm_source=tldrai",
+            "domain": "fidian.ai",
+            "highlight_kw": "Benchmarking",
+            "summary_zh": "官方基准验证者无法准确评估解决方案，未批准近 30% 的有效解决方案，不适当地通过了 21% 的错误解决方案。这种不准确性会影响模型排名，偏向较弱的模型，惩罚较强的模型，正如 Terminal-Bench 和 Harvey LAB 等多个基准测试中所见。尝试修补这些评分问题会导致未解决的差异并引入新的错误，突出了静态验证在处理复杂的开放式任务时的结构限制。",
+            "summary_en": "Official benchmark verifiers inaccurately assess solutions, failing to approve nearly 30% of valid ones and inappropriately passing 21% of faulty ones. This inaccuracy skews model rankings, favoring weaker models and penalizing stronger ones, as seen in several benchmarks like Terminal-Bench and Harvey LAB. Attempts to patch these grading issues result in unresolved discrepancies and introduce new errors, highlighting the structural limits of static verification in handling complex, open-ended tasks."
+          },
+          {
+            "title_zh": "推理路由",
+            "title_en": "Inference Routing",
+            "read_time": "30 MIN READ",
+            "url": "https://ss.ekzhang.com/p/inference-routing?utm_source=tldrai",
+            "domain": "ss.ekzhang.com",
+            "highlight_kw": "Inference Routing",
+            "summary_zh": "推理路由是关于池化计算以服务 LLM 推理。路由请求和扩展计算的系统需要支持新的硬件和并行策略，并具有创造性的经济性来平滑负载。我们仍然缺乏对推理性能的真正理解。这篇文章概述了该领域，涵盖推理性能模型、本地路由和 KV 缓存系统、全局路由、模型路由、安全性等等。",
+            "summary_en": "Inference routing is about pooling compute to serve LLM inference. Systems that route requests and scale compute need to support new hardware and parallelism strategies, and have creative economics to smooth out load. We are still missing a true understanding of inference performance. This post provides an overview of the field that covers the inference performance model, local routing and KV cache systems, global routing, model routing, security, and much more."
+          },
+          {
+            "title_zh": "衡量模型能力以适应前沿发展",
+            "title_en": "Measuring model capabilities for pacing the frontier",
+            "read_time": "17 MIN READ",
+            "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier?utm_source=tldrai",
+            "domain": "anthropic.com",
+            "highlight_kw": "Measuring",
+            "summary_zh": "实验室应考虑使用预训练损失作为衡量人工智能开发速度的指标。尽管有好处，但损失并不能解释强化学习 (RL) 的进展，并且可以被操纵，从而激励更多的 RL 使用，这可能会带来更多风险。将损失与能力指数等其他指标相结合并加强透明度可以为人工智能的进步创建平衡的节奏策略。",
+            "summary_en": "Labs should consider using pretraining loss as a metric to pace AI development. Despite its benefits, loss doesn't account for reinforcement learning (RL) progress and can be manipulated, incentivizing more RL use, which might pose more risks. Combining loss with other metrics like capability indexes and enforcing transparency could create a balanced pacing strategy for AI advancements."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "Google DeepMind 的正式论文",
+            "title_en": "Google DeepMind's Formal Papers",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/google-deepmind/formal-papers?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Google DeepMind",
+            "summary_zh": "Formal Papers 是 Google DeepMind 开放的数学和计算机科学论文集，用 Lean 重写，Lean 是一种计算机可以检查证明的语言。人工智能系统利用可重用定义和定理的共享库自主编写精益版本。",
+            "summary_en": "Formal Papers is Google DeepMind's open collection of math and computer science papers rewritten in Lean, a language whose proofs a computer can check. AI systems wrote the Lean versions autonomously, drawing on a shared library of reusable definitions and theorems."
+          },
+          {
+            "title_zh": "写意：特工安全带的惨痛教训",
+            "title_en": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+            "read_time": "12 MIN READ",
+            "url": "https://microsoft.github.io/FreeHand/?utm_source=tldrai",
+            "domain": "microsoft.github.io",
+            "highlight_kw": "Freehand",
+            "summary_zh": "Freehand 是一种通用用途的工具，它为模型提供了外壳、自己的内存和仪表，并让模型决定其他一切。它同时使模型变得更好、更便宜、更快。 Freehand 在测试中超越了每个型号的第一方线束，并且平均运行速度最快。",
+            "summary_en": "Freehand is a general-purpose harness that gives models a shell, their own memory, and a meter, and lets the model decide everything else. It makes models better, cheaper, and faster at the same time. Freehand outscores the first-party harnesses of every model in tests and runs fastest on average."
+          },
+          {
+            "title_zh": "OpenAI 预印本声称要反驳平滑的庞加莱猜想",
+            "title_en": "OpenAI Preprint Claims to Disprove Smooth Poincaré Conjecture",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "OpenAI Preprint",
+            "summary_zh": "OpenAI 发布了一份人工智能编写的预印本，声称要反驳光滑的四维庞加莱猜想。它构建了奇异的四球体，塑造了猜想中不可能存在的形状。 OpenAI 警告称，其数学存储库中未经正式验证的结果可能存在错误。",
+            "summary_en": "OpenAI posted an AI-written preprint claiming to disprove the smooth four-dimensional Poincaré conjecture. It constructs exotic four-spheres, shapes the conjecture says cannot exist. OpenAI cautions that results in its math repository that aren't formally verified could have errors."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "Apollo 表示 OpenAI 正在限制独立评估者",
+            "title_en": "OpenAI Is Restricting Independent Evaluators, Apollo Says",
+            "read_time": "4 MIN READ",
+            "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/?utm_source=tldrai",
+            "domain": "techcrunch.com",
+            "highlight_kw": "OpenAI Is",
+            "summary_zh": "一位 Apollo 高管表示，OpenAI 将 Apollo Research 的安全评估限制在一个模型训练的一小部分范围内。 OpenAI 称这是一种错误的描述，并表示评估人员可以访问迄今为止最大规模的强化学习运行。",
+            "summary_en": "OpenAI has limited Apollo Research's safety evaluation to a narrow slice of one model's training, an Apollo executive says. OpenAI called that a mischaracterization, saying evaluators can access its largest reinforcement learning run to date."
+          },
+          {
+            "title_zh": "汁",
+            "title_en": "Juice",
+            "read_time": "WEBSITE",
+            "url": "https://tryjuice.ai/manifesto?utm_source=tldrai",
+            "domain": "tryjuice.ai",
+            "highlight_kw": "Juice",
+            "summary_zh": "Juice 是一种新型法学硕士，接受过作为设计师的行为和推理训练。它被训练成当设计师需要品味帮助时的顾问。该模型目前可作为研究预览应用程序使用。用户可以复制代码并使用社区设计作为他们下一个想法的灵感和参考。",
+            "summary_en": "Juice is a new kind of LLM trained to behave and reason as a designer. It is trained to be an advisor for when designers need help with taste. The model is currently available as a research preview app. Users can copy code and use community designs as inspiration and references for their next idea."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "训练没有注释原理的推理模型",
+            "title_en": "Training reasoning models without annotated rationales",
+            "read_time": "7 MIN READ",
+            "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/?utm_source=tldrai",
+            "domain": "research.google",
+            "highlight_kw": "Training",
+            "summary_zh": "承诺调整是 Google 的一种方法，仅使用问题及其最终答案来训练推理模型。",
+            "summary_en": "Commitment tuning is a Google method that trains reasoning models using only questions and their final answers."
+          },
+          {
+            "title_zh": "Higgs Realtime 1.5：更智能、更快、更便宜",
+            "title_en": "Higgs Realtime 1.5: smarter, faster, cheaper",
+            "read_time": "9 MIN READ",
+            "url": "https://www.boson.ai/blog/higgs-realtime-1-5?utm_source=tldrai",
+            "domain": "boson.ai",
+            "highlight_kw": "Higgs Realtime",
+            "summary_zh": "Higgs Realtime 允许开发人员通过 WebSocket 构建实时语音助手，包括流式音频、文本、转弯检测和工具调用。",
+            "summary_en": "Higgs Realtime allows developers to build realtime voice assistants over WebSocket with streaming audio, text, turn detection, and tool calling."
+          },
+          {
+            "title_zh": "巨像2",
+            "title_en": "Colossus 2",
+            "read_time": "1 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2129507934644396418.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "Colossus",
+            "summary_zh": "埃隆·马斯克 (Elon Musk) 表示，Colossus 2 将在大约 30 天内将其 1,246 MW 的 IT 电力增加一倍。",
+            "summary_en": "Elon Musk says Colossus 2 will double its 1,246 MW of IT power within around 30 days."
+          },
+          {
+            "title_zh": "情报作为资源",
+            "title_en": "Intelligence as a Resource",
+            "read_time": "1 MIN READ",
+            "url": "https://arxiv.org/abs/2612.04545?utm_source=tldrai",
+            "domain": "arxiv.org",
+            "highlight_kw": "Intelligence",
+            "summary_zh": "以工程和机构为中心的本体论可以更好地捕捉前沿人工智能的运作方式，并在本质上保留比其他替代方案更大的人类治理机构。",
+            "summary_en": "An engineering- and institution-centered ontology better captures how frontier AIs operate and inherently preserves far greater human agency over their governance than alternatives."
+          },
+          {
+            "title_zh": "人工智能系统工程案例",
+            "title_en": "The Case for AI Systems Engineering",
+            "read_time": "8 MIN READ",
+            "url": "https://latent.space/p/aisys/?utm_source=tldrai",
+            "domain": "latent.space",
+            "highlight_kw": "The Case",
+            "summary_zh": "人工智能系统工程应采用系统思维方法来解决人工智能实施的限制。",
+            "summary_en": "AI Systems Engineering should adopt a systems thinking approach to address the constraints of AI implementation."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-04': {
     "date": "2026-12-04",
     "weekday": "FRI · 周五",
