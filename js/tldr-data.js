@@ -56,6 +56,180 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-08': {
+    "date": "2026-12-08",
+    "weekday": "TUE · 周二",
+    "issueNo": "VOL. 2026.12.08",
+    "headline_zh": "Stealth GPT 6.3 🤫、Grok Bot 多人游戏 🤝、Cohere Transcribe 2 🎙️",
+    "headline_en": "Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "OpenAI 将一些 Codex 用户路由到 GPT 6.3 Astra",
+            "title_en": "OpenAI routes some Codex users to GPT 6.3 Astra",
+            "read_time": "3 MIN READ",
+            "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/?utm_source=tldrai",
+            "domain": "testingcatalog.com",
+            "highlight_kw": "OpenAI",
+            "summary_zh": "OpenAI 正在将一些 Codex 用户引导至一个未宣布的模型，称为“Astra Next”，该模型比 GPT-6.2 Astra 更快、更高效。测试显示 Astra Next 完成任务的速度提高了 30-50%，这主要归功于代币效率。",
+            "summary_en": "OpenAI is routing some Codex users to an unannounced model, referred to as \"Astra Next,\" which is faster and more token-efficient than GPT-6.2 Astra. Testing shows Astra Next completes tasks 30-50% faster, attributed mainly to token efficiency."
+          },
+          {
+            "title_zh": "连贯转录 2",
+            "title_en": "Cohere Transcribe 2",
+            "read_time": "6 MIN READ",
+            "url": "https://cohere.com/blog/transcribe-2?utm_source=tldrai",
+            "domain": "cohere.com",
+            "highlight_kw": "Cohere Transcribe",
+            "summary_zh": "Cohere 发布了 Transcribe 2 和 Transcribe 2 Nano，这是 Apache 2.0 下的两个开放权重语音识别模型。据 Cohere 称，截至 12 月，Transcribe 2 的英语单词错误率是所有开放权重模型中最低的。",
+            "summary_en": "Cohere released Transcribe 2 and Transcribe 2 Nano, two open-weight speech recognition models under Apache 2.0. Transcribe 2 has the lowest English word error rate of any open-weight model as of December, according to Cohere."
+          },
+          {
+            "title_zh": "Grok Build 推出多人游戏代理",
+            "title_en": "Grok Build Launches Multiplayer Agents",
+            "read_time": "2 MIN READ",
+            "url": "https://cursor.com/changelog/multiplayer-slack?utm_source=tldrai",
+            "domain": "cursor.com",
+            "highlight_kw": "Grok Build",
+            "summary_zh": "Grok Build（以前称为 Cursor）默认提供 Cloud Agents 多人游戏。任何人都可以在 Slack、GitHub 和 Jira 等工具中提及 @Build，并且团队成员可以在代理工作时添加上下文或引导代理。",
+            "summary_en": "Grok Build, formerly Cursor, made its Cloud Agents multiplayer by default. Anyone can mention @Build in tools such as Slack, GitHub, and Jira, and teammates can add context or steer the agent while it works."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "“无法验证”的任务不会阻止人工智能的进步",
+            "title_en": "“Unverifiable” tasks won't stop AI progress",
+            "read_time": "26 MIN READ",
+            "url": "https://benjamintodd.org/p/verifiable-tasks?utm_source=tldrai",
+            "domain": "benjamintodd.org",
+            "highlight_kw": "Unverifiable",
+            "summary_zh": "人们认为无法验证的许多任务都取得了全面的快速进展。某些任务的改进速度可能比其他任务慢，但可能仍然很快。可验证性只是程度问题 - 标准技术仍然有效，只是需要更长的时间。再过四年的现有趋势可能会在许多难以验证的任务中创造出超人的人工智能，并且随着更有效的学习算法的发现，这可能会更快地发生。",
+            "summary_en": "There is rapid progress across the board in many tasks people think of as unverifiable. A few kinds of tasks may be improving more slowly than others, but probably still fast. Verifiability is just a matter of degree - the standard techniques still work, they just take longer. Four more years of existing trends would likely create superhuman AI at many difficult-to-verify tasks, and that could happen a lot faster with the discovery of more efficient learning algorithms."
+          },
+          {
+            "title_zh": "Qwen4 在一台租用的 GPU 上做了九件奇怪的事情",
+            "title_en": "Nine strange things Qwen4 did on one rented GPU",
+            "read_time": "14 MIN READ",
+            "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did?utm_source=tldrai",
+            "domain": "siddhantkhare.com",
+            "highlight_kw": "Nine",
+            "summary_zh": "尽管在温度 0 下使用相同的输入，Qwen4 仍表现出 LLM 运行中的不一致和计数问题，特别是无法提供一致的摘要或准确的文章计数。由于浮点加法错误影响专家路径，从令牌 2,052 开始的稀疏注意力和块顺序变化导致不同的模型响应。尽管通过量化进行了内存优化，但中文输出显示出更显着的差异，并且修复确定性的努力仅部分成功，特别是在涉及前缀缓存时。",
+            "summary_en": "Qwen4 demonstrates inconsistency and counting issues in LLM runs despite using the same input at temperature 0, notably failing to provide consistent summaries or accurate article counts. Sparse attention and block order changes starting from token 2,052 lead to different model responses due to floating-point addition errors affecting expert paths. Despite memory optimizations with quantization, Chinese language outputs show more significant variances, and efforts to fix determinism only partially succeeded, particularly when prefix caching is involved."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "Copilot Fusion：编码代理中排名第一",
+            "title_en": "Copilot Fusion: #1 Among Coding Agents",
+            "read_time": "9 MIN READ",
+            "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/?utm_source=tldrai",
+            "domain": "blog.github.com",
+            "highlight_kw": "Copilot Fusion",
+            "summary_zh": "GitHub 的 Copilot Fusion 会为编码任务的每一步选择模型、工作流程和推理工作。其 Max 设置在人工分析编码代理指数中排名第一，约为 Opus 5.5 的 Claude Code 每任务成本的三分之一。",
+            "summary_en": "GitHub's Copilot Fusion picks the models, workflow, and reasoning effort for every turn of a coding task. Its Max setting ranks first on the Artificial Analysis Coding Agent Index, at about a third of the cost per task of Claude Code with Opus 5.5."
+          },
+          {
+            "title_zh": "Meta 的迷你前沿实验室",
+            "title_en": "Meta's Mini-Frontier-Lab",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/facebookresearch/Mini-Frontier-Lab?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Meta",
+            "summary_zh": "Mini-Frontier-Lab 是一个 Meta 基准测试，用于测试 AI 代理是否可以完成训练语言模型的工作。它有 29 项任务，涵盖模型构建，从训练到服务。",
+            "summary_en": "Mini-Frontier-Lab is a Meta benchmark that tests whether AI agents can do the work of training language models. It has 29 tasks that cover building a model, from training to serving."
+          },
+          {
+            "title_zh": "vLLM 睡眠现在为训练者提供整个 GPU，仅留下 3 MiB",
+            "title_en": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+            "read_time": "19 MIN READ",
+            "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu?utm_source=tldrai",
+            "domain": "vllm.ai",
+            "highlight_kw": "LLM Sleep",
+            "summary_zh": "vLLM 与 NVIDIA 和阿里云合作，通过将睡眠期间保留的内存从 16,730 MiB 减少到 3 MiB，优化 GPU 内存使用。这一改进使培训师能够充分利用 GPU 资源进行培训，与重新启动相比，显着加快了唤醒时间。",
+            "summary_en": "vLLM, in partnership with NVIDIA and Alibaba Cloud, optimizes GPU memory usage by reducing the retained memory during sleep from 16,730 MiB to 3 MiB. This improvement allows trainers to fully utilize GPU resources for training, significantly speeding up wake times compared to restarts."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "可互操作的上下文",
+            "title_en": "Interoperable Context",
+            "read_time": "4 MIN READ",
+            "url": "https://interoperable-context.org/letter?utm_source=tldrai",
+            "domain": "interoperable-context.org",
+            "highlight_kw": "Interoperable Context",
+            "summary_zh": "可互操作的上下文使客户可以自由地在他们选择的人工智能工具上共享信息。它使每个人受益，并促进整个人工智能生态系统有更多选择。可以通过通用格式和协议向不同代理提供可互操作的上下文。 MCP、AGENTS.md、代理技能和代理插件等标准的日益普及表明，可互操作的上下文是可能且有用的。关于 TLDR 的讨论 →",
+            "summary_en": "Interoperable context gives customers the freedom to share their information across the AI tools they choose. It benefits everyone and promotes greater choice across the AI ecosystem. Interoperable context can be made available to different agents through common formats and protocols. The growing adoption of standards such as MCP, AGENTS.md, Agent Skills, and Agent Plugins suggests that interoperable context is both possible and useful.Discuss on TLDR →"
+          },
+          {
+            "title_zh": "为什么我担心超人人工智能的说服力",
+            "title_en": "Why I worry about superhuman AI persuasion",
+            "read_time": "28 MIN READ",
+            "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion?utm_source=tldrai",
+            "domain": "newsletter.forethought.org",
+            "highlight_kw": "Why",
+            "summary_zh": "在不久的将来，人工智能的操纵和社会影响力很可能会大大超过人类的峰值水平。超人的人工智能操控是许多最早、最有可能的人工智能接管途径中的关键能力。由于许多其他原因，它也可能很糟糕。例如，它可能会导致人们相信错误的事情。我们应该采取更多行动来减少、减轻和抵消超人人工智能操纵的影响。",
+            "summary_en": "AI manipulation and social influence are reasonably likely to significantly exceed peak human levels in the near future. Superhuman AI manipulation is a key capability in many of the earliest and most probable routes to an AI takeover. It could also be bad for many other reasons. For example, it could lead people to believe false things. We should take significantly more actions to reduce, mitigate, and counteract the effects of superhuman AI manipulation."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "Grok 4.8 预告片暗示 12 月 9 日发布",
+            "title_en": "Grok 4.8 teaser hints at December 9 release date",
+            "read_time": "4 MIN READ",
+            "url": "https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/?utm_source=tldrai",
+            "domain": "testingcatalog.com",
+            "highlight_kw": "Grok 4.8",
+            "summary_zh": "Elon Musk 将 Grok 4.8 描述为使用新的 C++ 软件堆栈构建的 2.5T 模型，这表明它比 Grok 4.7 有了实质性改进。",
+            "summary_en": "Elon Musk described Grok 4.8 as a 2.5T model built with a new C++ software stack, indicating substantial improvements over Grok 4.7."
+          },
+          {
+            "title_zh": "实时模仿：机器人在几分钟内学习",
+            "title_en": "Live Imitation: Robot Learning in Minutes",
+            "read_time": "12 MIN READ",
+            "url": "https://aneeshers.github.io/live-imitation/?utm_source=tldrai",
+            "domain": "aneeshers.github.io",
+            "highlight_kw": "Live Imitation",
+            "summary_zh": "现场模仿从头开始学习，没有离线阶段，并且可以从干预中快速学习。",
+            "summary_en": "Live imitation learns from scratch, with no offline stages, and can quickly learn from interventions."
+          },
+          {
+            "title_zh": "正式验证的 ZDR AI 推理",
+            "title_en": "Formally Verified ZDR AI Inference",
+            "read_time": "18 MIN READ",
+            "url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference?utm_source=tldrai",
+            "domain": "ddkang.substack.com",
+            "highlight_kw": "Formally Verified",
+            "summary_zh": "OpenAI、Anthropic、Fireworks AI 和 MiniMax 等提供商提供“零数据保留”，但用户仍然没有证据表明处理其请求的软件强制执行了该策略。",
+            "summary_en": "Providers such as OpenAI, Anthropic, Fireworks AI, and MiniMax offer 'zero data retention', but users still have no evidence that the software handling their requests enforces the policy."
+          },
+          {
+            "title_zh": "快乐湾",
+            "title_en": "HappyWan",
+            "read_time": "WEBSITE",
+            "url": "https://www.happywan.com/?utm_source=tldrai",
+            "domain": "happywan.com",
+            "highlight_kw": "HappyWan",
+            "summary_zh": "HappyWan 是一款视频生成器，可创建 21:9 的 45 秒、1080p 视频。",
+            "summary_en": "HappyWan is a video generator that creates 45-second, 1080p videos in 21:9."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-07': {
     "date": "2026-12-07",
     "weekday": "MON · 周一",
