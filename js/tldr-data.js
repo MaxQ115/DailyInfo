@@ -56,6 +56,190 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-10': {
+    "date": "2026-12-10",
+    "weekday": "THU · 周四",
+    "issueNo": "VOL. 2026.12.10",
+    "headline_zh": "克劳德探索🤖、中途 v9 🖼️、双子座特工🌐",
+    "headline_en": "Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "Anthropic 推出“探索”以分享 Claude 创作，索取您的用户名",
+            "title_en": "Anthropic launches Explore for sharing Claude creations, claim your username",
+            "read_time": "2 MIN READ",
+            "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/?utm_source=tldrai",
+            "domain": "9to5mac.com",
+            "highlight_kw": "Anthropic",
+            "summary_zh": "Explore 是一个新页面，用于查找其他人与 Claude 一起制作的工具。它可以帮助团队找到有用的仪表板、计算器和任务跟踪器，而不是重复构建相同的东西。参与团队和企业计划的公司拥有自己的“探索”页面。 Ultra 订阅者可以获取“探索”功能的用户名。",
+            "summary_en": "Explore is a new page for finding tools that other people have made with Claude. It can help teams find useful dashboards, calculators, and task trackers instead of building the same thing twice. Companies on Team and Enterprise plans get their own Explore page. Ultra subscribers can secure a username for the Explore feature."
+          },
+          {
+            "title_zh": "Midjourney V9 新增实时预览和思考模式",
+            "title_en": "Midjourney V9 Adds Live Previews and Thinking Mode",
+            "read_time": "1 MIN READ",
+            "url": "https://x.com/midjourney/status/2130759354194518145?utm_source=tldrai",
+            "domain": "x.com",
+            "highlight_kw": "Midjourney V9",
+            "summary_zh": "Midjourney 的 V9 图像模型可在用户键入时预览图像，并为更长、更复杂的提示提供思考模式。该版本还添加了 4K 升级器、新的图像编辑模型和改进的排版。",
+            "summary_en": "Midjourney's V9 image models preview images as users type and offer a thinking mode for longer, more complex prompts. The release also adds a 4K upscaler, a new image editing model, and improved typography."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "利用克劳德寻找矮行星候选者",
+            "title_en": "Using Claude to Find a Dwarf Planet Candidate",
+            "read_time": "10 MIN READ",
+            "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data?utm_source=tldrai",
+            "domain": "anthropic.com",
+            "highlight_kw": "Using Claude",
+            "summary_zh": "克劳德寓言 5.2 在不到五个小时内就在公共望远镜数据中发现了海王星之外的一颗明亮的矮行星候选者。一位刚接触行星搜寻的研究人员要求它寻找假设的第九颗行星。",
+            "summary_en": "Claude Fable 5.2 found a bright dwarf planet candidate beyond Neptune in public telescope data in just under five hours. A researcher new to planet hunting had asked it to look for the hypothetical Planet 9."
+          },
+          {
+            "title_zh": "为什么 1M 代币是新上限？",
+            "title_en": "Why Is 1M Tokens the New Ceiling?",
+            "read_time": "8 MIN READ",
+            "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/?utm_source=tldrai",
+            "domain": "wsvincent.com",
+            "highlight_kw": "Why Is",
+            "summary_zh": "近三年来，上下文窗口一直在 100 万代币上限附近徘徊。更大的上下文窗口允许代理在必须牺牲上下文之前工作更长时间。然而，较大的上下文窗口可能会导致安全问题和任务漂移。超过一百万代币的三个基本问题是内存、计算和质量。",
+            "summary_en": "The context window has hovered around the 1-million-token ceiling for nearly three years. Bigger context windows allow agents to work longer before they have to sacrifice context. However, larger context windows can result in security issues and task drift. The three fundamental problems with going much past a million tokens are memory, compute, and quality."
+          },
+          {
+            "title_zh": "2026 年人工智能使用状况",
+            "title_en": "The State of AI Usage in 2026",
+            "read_time": "8 MIN READ",
+            "url": "https://llmgateway.io/blog/state-of-ai-usage-2026?utm_source=tldrai",
+            "domain": "llmgateway.io",
+            "highlight_kw": "The State",
+            "summary_zh": "开放权重模型从代币的 4% 增加到 70%。美国三个边境实验室保留了一半的请求。编码代理现在发送大部分令牌。 88% 的输入令牌是缓存读取。",
+            "summary_en": "Open-weight models went from 4% to 70% of tokens. The three US frontier labs kept half of all requests. Coding agents now send most of the tokens. 88% of input tokens are cache reads."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "表意文字 4.6 开发",
+            "title_en": "Ideogram 4.6 Dev",
+            "read_time": "8 MIN READ",
+            "url": "https://ideogram.ai/models/4.6-dev?utm_source=tldrai",
+            "domain": "ideogram.ai",
+            "highlight_kw": "Ideogram 4.6",
+            "summary_zh": "Ideogram 4.6 Dev是一个开源的精确图像编辑模型。用户只需描述他们想要的更改，模型就会接受该更改并保持图像的其余部分不变。权重可以下载并在本地硬件上运行。提供了模型编辑的图像示例。",
+            "summary_en": "Ideogram 4.6 Dev is an open-source precise image editing model. Users just describe the change they want, and the model takes that change and keeps the rest of the image as it was. The weights can be downloaded and run on local hardware. Examples of images edited by the model are available."
+          },
+          {
+            "title_zh": "回忆评估：特工的记忆能找到答案吗？",
+            "title_en": "recall-eval: Can an Agent's Memory Find the Answer?",
+            "read_time": "7 MIN READ",
+            "url": "https://huggingface.co/blog/recall-eval?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "Can",
+            "summary_zh": "recall-eval 是一个 Hugging Face 基准测试，用于测试代理的记忆工具是否可以在真实的编码代理会话中找到答案。它有 676 个问题，并附带一个记分器和一个基线记忆工具。",
+            "summary_en": "recall-eval is a Hugging Face benchmark that tests whether an agent's memory tool can find answers in real coding-agent sessions. It has 676 questions and ships with a scorer and a baseline memory tool."
+          },
+          {
+            "title_zh": "极小极大代码",
+            "title_en": "MiniMax Code",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/MiniMax-AI/minimax-code#technical-report?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "MiniMax Code",
+            "summary_zh": "MiniMax Code (MCODE v0.8.5) 提供具有终端接口和本地运行时的开源编码代理，支持 TypeScript 和 Python SDK。它引入了三层效率模型来优化代币使用、注意力和杠杆作用，以减少 57% 的代币数量实现与 Claude Code 类似的质量。",
+            "summary_en": "MiniMax Code (MCODE v0.8.5) offers an open-source coding agent with a terminal interface and local runtime, supporting TypeScript and Python SDKs. It introduces a three-layer efficiency model to optimize token use, attention, and leverage, achieving similar quality to Claude Code with 57% fewer tokens."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "策划评估：Apollo 的嵌入式评估计划",
+            "title_en": "Scheming Assessments: Apollo's Embedded Evaluations Program",
+            "read_time": "25 MIN READ",
+            "url": "https://www.apolloresearch.ai/blog/scheming-assessments?utm_source=tldrai",
+            "domain": "apolloresearch.ai",
+            "highlight_kw": "Scheming Assessments",
+            "summary_zh": "Apollo Research 推出了“诡计评估”计划，专注于通过训练运行、评估和监督评估来检测人工智能的诡计行为。他们与 OpenAI 等人工智能开发人员合作，对反阴谋方法进行压力测试，并识别寻求奖励和元游戏等威胁。",
+            "summary_en": "Apollo Research introduced a \"Scheming Assessments\" program focused on detecting AI scheming behaviors through training run, evaluation, and oversight assessments. They collaborate with AI developers like OpenAI to stress-test anti-scheming methods and identify threats like reward-seeking and metagaming."
+          },
+          {
+            "title_zh": "AI为量子场论而来，部分解决杨-米尔斯千年难题",
+            "title_en": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+            "read_time": "22 MIN READ",
+            "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/?utm_source=tldrai",
+            "domain": "quantamagazine.org",
+            "highlight_kw": "AI Comes",
+            "summary_zh": "人工智能的进步部分解决了杨-米尔斯千年问题，这是量子场论的一个关键挑战。研究人员利用 OpenAI 和 Anthropic 的内部模型建立了杨-米尔斯场的严格结构，这表明物理学家已经正确地概念化了量子场论。尽管完整的问题仍未解决，但这些突破表明完整的解决方案是可能的，事实证明人工智能模型对于处理此类复杂的数学问题至关重要。",
+            "summary_en": "AI advancements partially solved the Yang-Mills Millennium Problem, a key challenge in quantum field theory. Using internal models from OpenAI and Anthropic, researchers established rigorous constructions of the Yang-Mills field, indicating that physicists have conceptualized quantum field theory correctly. Although the full problem remains unsolved, these breakthroughs suggest a complete solution might be possible, with AI models proving essential in handling such complex mathematical problems."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "Tinker Serving：公开测试版",
+            "title_en": "Tinker Serving: Public Beta",
+            "read_time": "2 MIN READ",
+            "url": "https://thinkingmachines.ai/news/tinker-serving/?utm_source=tldrai",
+            "domain": "thinkingmachines.ai",
+            "highlight_kw": "Tinker Serving",
+            "summary_zh": "Tinker Serving 适用于 Inkling 2 Small、Inkling 2 Mini、GLM-5.3、GLM-5.3-Flash、DeepSeek-V4.1-Flash-1017、Qwen3.8-27B 和 Qwen4-35B-A3B。",
+            "summary_en": "Tinker Serving is available for Inkling 2 Small, Inkling 2 Mini, GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen4-35B-A3B."
+          },
+          {
+            "title_zh": "ChatGPT 点拥有自己的电子邮件地址",
+            "title_en": "ChatGPT Dots Get Their Own Email Addresses",
+            "read_time": "1 MIN READ",
+            "url": "https://x.com/ChatGPT/status/2130424190591533396?utm_source=tldrai",
+            "domain": "x.com",
+            "highlight_kw": "ChatGPT Dots",
+            "summary_zh": "用户可以通过电子邮件将任务发送到他们的点，而无需将收件箱连接到 ChatGPT。",
+            "summary_en": "Users can email tasks to their dot without connecting their inbox to ChatGPT."
+          },
+          {
+            "title_zh": "通量 3.1 视频",
+            "title_en": "FLUX 3.1 Video",
+            "read_time": "4 MIN READ",
+            "url": "https://bfl.ai/blog/flux-3-1-video?utm_source=tldrai",
+            "domain": "bfl.ai",
+            "highlight_kw": "FLUX 3.1",
+            "summary_zh": "FLUX 3.1 Video 是 Black Forest Labs 的新模型，可将图像、视频剪辑和音频的混合转换为有声视频。",
+            "summary_en": "FLUX 3.1 Video is Black Forest Labs' new model that turns a mix of images, video clips, and audio into a video with sound."
+          },
+          {
+            "title_zh": "将 Gemini 代理带到世界各地的企业",
+            "title_en": "Bringing the Gemini agent to businesses everywhere",
+            "read_time": "4 MIN READ",
+            "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Bringing",
+            "summary_zh": "Google 的 Gemini 业务代理正在全球范围内扩张，现在在 Gmail 和 Sheets 等 Workspace 应用程序中运行。",
+            "summary_en": "Google's Gemini agent for business is expanding worldwide and now works inside Workspace apps like Gmail and Sheets."
+          },
+          {
+            "title_zh": "一份报告评估人工智能模型的操纵风险",
+            "title_en": "A report evaluates manipulation risks by AI models",
+            "read_time": "4 MIN READ",
+            "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models?utm_source=tldrai",
+            "domain": "digital-strategy.ec.europa.eu",
+            "highlight_kw": "AI",
+            "summary_zh": "一份题为“评估人工智能模型是否存在有害操纵”的报告探讨了人工智能滥用的 10 种情况，包括情感依赖和政治态度操纵等风险。",
+            "summary_en": "A report titled \"Evaluating AI Models for Harmful Manipulation\" explores 10 scenarios of AI misuse, including risks such as emotional dependency and manipulation of political attitudes."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-09': {
     "date": "2026-12-09",
     "weekday": "WED · 周三",
