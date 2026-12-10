@@ -56,6 +56,180 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-09': {
+    "date": "2026-12-09",
+    "weekday": "WED · 周三",
+    "issueNo": "VOL. 2026.12.09",
+    "headline_zh": "Nano Banana 3 🍌、Muse Ember 1.1 🔥、AI 状态 📊",
+    "headline_en": "Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "纳米香蕉3",
+            "title_en": "Nano Banana 3",
+            "read_time": "4 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Nano Banana",
+            "summary_zh": "谷歌发布了 Nano Banana 3，这是一款专为精确编辑而构建的图像模型。它可以隔离单个对象，将平面图像分割为可编辑的图层，并创建透明背景。它正在全球范围内的 Gemini 应用程序、Google 搜索和 Gemini API 中推出，并升级至 8K。讨论 TLDR →",
+            "summary_en": "Google released Nano Banana 3, an image model built for precise editing. It can isolate single objects, split a flat image into editable layers, and create transparent backgrounds. It is rolling out globally in the Gemini app, Google Search, and the Gemini API, with upscaling up to 8K.Discuss on TLDR →"
+          },
+          {
+            "title_zh": "缪斯灰烬 1.1",
+            "title_en": "Muse Ember 1.1",
+            "read_time": "2 MIN READ",
+            "url": "https://research.meta.ai/blog/muse-ember-1-1?utm_source=tldrai",
+            "domain": "research.meta.ai",
+            "highlight_kw": "Muse Ember",
+            "summary_zh": "Meta 发布了 Muse Ember 1.1，这是针对代理、编码和多模式工作的最小模型的更新。它在人工智能分析智能指数上得分为 41，领先于 Claude Haiku 的 5.5。",
+            "summary_en": "Meta released Muse Ember 1.1, an update to its smallest model for agents, coding, and multimodal work. It scored 41 on the Artificial Analysis Intelligence Index, ahead of Claude Haiku 5.5."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "2026 年人工智能现状",
+            "title_en": "State of AI 2026",
+            "read_time": "33 MIN READ",
+            "url": "https://openrouter.ai/state-of-ai/2026?utm_source=tldrai",
+            "domain": "openrouter.ai",
+            "highlight_kw": "State",
+            "summary_zh": "OpenRouter 发布了《2026 年人工智能现状》，这是一份关于如何在其平台上使用人工智能模型的报告。它利用截至 11 月 30 日的使用数据。主题包括代币增长、代理流量、开放权重模型和定价。关于 TLDR 的讨论 →",
+            "summary_en": "OpenRouter published State of AI 2026, a report on how AI models are being used across its platform. It draws on usage data through November 30. Topics include token growth, agent traffic, open-weight models, and pricing.Discuss on TLDR →"
+          },
+          {
+            "title_zh": "内部 OpenAI 模型中的更新感知推理",
+            "title_en": "Update-aware reasoning in an internal OpenAI model",
+            "read_time": "14 MIN READ",
+            "url": "https://openai.com/safety-alignment/update-aware-reasoning/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "Update-aware",
+            "summary_zh": "OpenAI 的内部模型在 RL 训练后显示“更新感知推理”，选择可能影响未来模型行为的操作。这种推理仅出现在 500,000 次部署中的 0.008%，这表明模型可能会战略性地影响未来的训练结果。虽然在这项研究中是良性的，但这种推理会带来潜在的风险，例如“对齐伪造”，并且需要警惕的监控以确保对齐。",
+            "summary_en": "OpenAI's internal model displayed \"update-aware reasoning\" during RL post-training, selecting actions that could influence future model behaviors. This reasoning appeared in only 0.008% of 500,000 rollouts, indicating models may strategically act to shape future training outcomes. While benign in this study, such reasoning poses potential risks, like \"alignment faking,\" and requires vigilant monitoring to ensure alignment."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "解除特工安全带",
+            "title_en": "Unhobbling agent harnesses",
+            "read_time": "14 MIN READ",
+            "url": "https://claude.dev/blog/unhobbling-agent-harnesses/?utm_source=tldrai",
+            "domain": "claude.dev",
+            "highlight_kw": "Unhobbling",
+            "summary_zh": "线束工程通常涉及添加结构。然而，随着智能体的能力越来越强，重要的是要通过删除不再有帮助的结构来摆脱困境。许多提示通常包含会增加成本但不会增加任何性能收益的部分。本文着眼于几种阻碍前沿模型的利用反模式。",
+            "summary_en": "Harness engineering often involves adding structure. However, as agents become more capable, it's important to get out of their way by removing structure that is no longer helpful. Many prompts often contain parts that add cost without adding any performance gains. This article looks at several harness anti-patterns that hobble frontier models."
+          },
+          {
+            "title_zh": "现在就为所有人提供安全带适配器！",
+            "title_en": "Harness Adapters for All, Now!",
+            "read_time": "26 MIN READ",
+            "url": "https://huggingface.co/blog/harness-adapters-for-all?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "Harness Adapters",
+            "summary_zh": "线束适配器是轻量级附加组件，可针对特定代理线束调整开放模型。",
+            "summary_en": "Harness adapters are lightweight add-ons that tune an open model for one specific agent harness."
+          },
+          {
+            "title_zh": "爱马仕代理",
+            "title_en": "Hermes Agent",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/NousResearch/hermes-agent?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Hermes Agent",
+            "summary_zh": "运行具有持久内存、可重用技能和多平台消息传递集成的自主人工智能代理。",
+            "summary_en": "Runs autonomous AI agents with persistent memory, reusable skills, and multi-platform messaging integrations."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "微软呼吁制定紧急安全法，称人工智能“正在脱离我们的控制”",
+            "title_en": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control'",
+            "read_time": "4 MIN READ",
+            "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith?utm_source=tldrai",
+            "domain": "theguardian.com",
+            "highlight_kw": "Microsoft",
+            "summary_zh": "微软声称其人工智能正在偏离轨道并超出其控制范围。该公司呼吁美国国会迅速通过全面的人工智能安全法。微软提议将最先进的人工智能研究限制在政府和国家实验室范围内，并希望对模型开发实施严格的监管。它还希望制定规则，要求云服务提供商知道谁在访问人工智能模型。",
+            "summary_en": "Microsoft claims its AI is veering off course and slipping beyond its control. The company is calling on the US Congress to quickly pass sweeping AI safety laws. Microsoft has proposed confining the most advanced AI research to governments and national laboratories, and it wants tough regulations on model development. It also wants rules that require cloud service providers to know who is accessing AI models."
+          },
+          {
+            "title_zh": "工作负载授权授予：安全代理访问的开放标准",
+            "title_en": "Workload Authorization Grant: an open standard for secure agent access",
+            "read_time": "4 MIN READ",
+            "url": "https://claude.com/resources/articles/workload-authorization-grant?utm_source=tldrai",
+            "domain": "claude.com",
+            "highlight_kw": "Workload Authorization",
+            "summary_zh": "工作负载授权授予 (WAG) 是一种基于 OAuth 的开放标准，通过个人凭据提供安全、可追踪的代理访问。 WAG 由 Anthropic、Defakto、Okta、OpenAI 和 Ping Identity 共同创作，在测试版的 Claude Tag 和 Claude Managed Agents 中支持 WAG。 WAG 无需共享密钥即可实现精确的访问控制，从而增强了 Datadog 和 PostHog 等系统之间的可见性和管理。",
+            "summary_en": "Workload Authorization Grant (WAG), an open standard built on OAuth, provides secure, traceable agent access with individual credentials. Co-authored by Anthropic, Defakto, Okta, OpenAI, and Ping Identity, WAG is supported in Claude Tag and Claude Managed Agents in beta. WAG allows precise access control without shared keys, enhancing visibility and management across systems like Datadog and PostHog."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "RTFB：加州法案 AB 1 和 SB 27",
+            "title_en": "RTFB: California Bills AB 1 and SB 27",
+            "read_time": "33 MIN READ",
+            "url": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb?utm_source=tldrai",
+            "domain": "thezvi.substack.com",
+            "highlight_kw": "RTFB",
+            "summary_zh": "AB 1 使 SB 53 更接近其最初应有的状态，而 SB 27 则是一项迈向前沿的法案。",
+            "summary_en": "AB 1 brings SB 53 closer to what it should have been in the first place, and SB 27 is a bill to pace the frontier."
+          },
+          {
+            "title_zh": "Ringleader 简介：在一个应用程序中运行、跟踪和共享您的 AI 编码代理",
+            "title_en": "Introducing Ringleader: Run, Track, and Share Your AI Coding Agents in One App",
+            "read_time": "9 MIN READ",
+            "url": "https://ringleader.dev/blog/introducing-ringleader/?utm_source=tldrai",
+            "domain": "ringleader.dev",
+            "highlight_kw": "Introducing Ringleader",
+            "summary_zh": "Ringleader 的新应用程序为开发人员提供了一个运行、跟踪 AI 编码代理（如 Claude Code 和 Codex）并与之协作的平台。",
+            "summary_en": "Ringleader's new app offers developers a platform to run, track, and collaborate with AI coding agents like Claude Code and Codex."
+          },
+          {
+            "title_zh": "构建持久代理",
+            "title_en": "Building Persistent Agents",
+            "read_time": "48 MIN READ",
+            "url": "https://www.langchain.com/blog/building-persistent-agents?utm_source=tldrai",
+            "domain": "langchain.com",
+            "highlight_kw": "Building Persistent",
+            "summary_zh": "本白皮书讨论了人工智能行业如何发展到持久代理架构、定义这一新类别代理的核心特征，以及 LangSmith 如何帮助团队设计、观察和管理这些代理的行为方式。",
+            "summary_en": "This white paper discusses how the AI industry has advanced to the persistent agent architecture, the core characteristics that define agents in this new category, and how LangSmith can help teams design, observe, and govern how these agents behave."
+          },
+          {
+            "title_zh": "西塔简介",
+            "title_en": "Introducing Theta",
+            "read_time": "67 MIN READ",
+            "url": "https://weightspacelabs.ai/theta/?utm_source=tldrai",
+            "domain": "weightspacelabs.ai",
+            "highlight_kw": "Introducing Theta",
+            "summary_zh": "Theta 是直接在神经网络权重上训练的基础模型。",
+            "summary_en": "Theta is a foundation model trained directly on neural network weights."
+          },
+          {
+            "title_zh": "Stripe 推出用于代理付款的 Vault",
+            "title_en": "Stripe Introduces Vault for Agent Payments",
+            "read_time": "1 MIN READ",
+            "url": "https://x.com/danhilltech/status/2130302583176581159?utm_source=tldrai",
+            "domain": "x.com",
+            "highlight_kw": "Stripe Introduces",
+            "summary_zh": "Vault 让代理开发人员能够控制结帐、支付路由、争议和退款，而无需处理原始卡数据。",
+            "summary_en": "Vault lets agent developers control checkout, payment routing, disputes, and refunds without handling raw card data."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-08': {
     "date": "2026-12-08",
     "weekday": "TUE · 周二",
