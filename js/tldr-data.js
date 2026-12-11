@@ -56,6 +56,190 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-11': {
+    "date": "2026-12-11",
+    "weekday": "FRI · 周五",
+    "issueNo": "VOL. 2026.12.11",
+    "headline_zh": "SpaceX Colossus 3 💻、Anthropic 研发加速📈、Gemini Transcribe 1 🎙️",
+    "headline_en": "SpaceX Colossus 3 💻, Anthropic R&D accelerates 📈, Gemini Transcribe 1 🎙️",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "SpaceX 在亚利桑那州投资 500 亿美元、6 吉瓦 Colossus 3 人工智能数据中心赢得争议",
+            "title_en": "SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona",
+            "read_time": "2 MIN READ",
+            "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife?utm_source=tldrai",
+            "domain": "tomshardware.com",
+            "highlight_kw": "SpaceX",
+            "summary_zh": "尽管公众对该计划持敌意，但 SpaceX 仍获得了分区批准，开始在亚利桑那州建造一座耗资 500 亿美元的新数据中心。经过近 10 个小时的激烈公开会议后，科奇斯县规划和分区委员会以 7 比 2 的投票结果批准了该园区的建设。结果遭到当地居民的嘘声。",
+            "summary_en": "SpaceX secured zoning approval to begin building a new $50 billion data center in Arizona despite public hostility to plans. The campus was approved by a 7-2 vote by Cochise County's Planning and Zoning Commission following a heated public meeting that lasted for almost 10 hours. The result was booed by local residents."
+          },
+          {
+            "title_zh": "Gemini 转录 1 和转录直播 1",
+            "title_en": "Gemini Transcribe 1 and Transcribe Live 1",
+            "read_time": "4 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Gemini Transcribe",
+            "summary_zh": "谷歌发布了两种语音转文本模型：用于实时语音代理的 Gemini Transcribe Live 1 和用于长达八小时录音的 Gemini Transcribe 1。 Live 1 在 Voice Arena 上的直播准确性排名第一。",
+            "summary_en": "Google released two speech-to-text models: Gemini Transcribe Live 1 for real-time voice agents and Gemini Transcribe 1 for recordings up to eight hours. Live 1 ranks first for streaming accuracy on Voice Arena."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "二阶惨痛教训：Gemini 4 Neon 和 RSI 的暗示",
+            "title_en": "On a Second-Order Bitter Lesson, Gemini 4 Neon, and the Inklings of RSI",
+            "read_time": "6 MIN READ",
+            "url": "https://divagr.com/blog/on-a-second-order-bitter-lesson-gemini-4-neon-and-the-inklings-of-rsi?utm_source=tldrai",
+            "domain": "divagr.com",
+            "highlight_kw": "On",
+            "summary_zh": "Gemini 4 Neon 开始表现出 RSI 的特征。该模型可以智能、高效地分配工作量，识别其能力差距，决定学习什么和放弃什么，并通过实践学会变得更好。 “学习变得更好”和“改进驱动其智能的机制”的持续发展将导致系统递归地更好地引发进一步的改进。",
+            "summary_en": "Gemini 4 Neon is starting to show traits of RSI. The model can allocate effort intelligently and efficiently, identify where the gaps in its capabilities are, decide what to learn from and what to discard, and learn to get better with practice. Continual development in 'learning to get better' and 'improving the mechanisms driving its intelligence' will lead to systems that are then recursively better at eliciting further improvements."
+          },
+          {
+            "title_zh": "AI 研发风险更新：2026 年 12 月",
+            "title_en": "AI R&D Risk Update: December 2026",
+            "read_time": "90 MIN READ",
+            "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf?utm_source=tldrai",
+            "domain": "assets.claude.com",
+            "highlight_kw": "AI",
+            "summary_zh": "Anthropic 并不相信其模型能够完全自动化人工智能研发。然而，它的模型能够显着加速进展。当前趋势的持续可能会导致更大的加速，这将大大增加风险。 8月份，该公司表示其内部模型的灾难性风险较低，但该公司现已将其状态更改为“不确定”。",
+            "summary_en": "Anthropic doesn't believe its models are capable of fully automating AI R&D yet. However, its models are capable of accelerating progress significantly. The continuation of current trends will likely lead to greater acceleration, which would greatly increase risks. In August, the company said that catastrophic risks from its internal model were low, but the company has now changed its status to 'uncertain'."
+          },
+          {
+            "title_zh": "如果人工智能收入增长不放缓会发生什么？",
+            "title_en": "What happens if AI revenue growth doesn't slow?",
+            "read_time": "12 MIN READ",
+            "url": "https://epochai.substack.com/p/what-happens-if-ai-revenue-growth?utm_source=tldrai",
+            "domain": "epochai.substack.com",
+            "highlight_kw": "What",
+            "summary_zh": "If revenue continues growing ~10% monthly, Anthropic and OpenAI's combined annualized revenue will reach roughly $500 billion by December 2027. A few months of faster adoption could double that. There's no obvious compute constraint that would prevent this growth rate through 2027. However, demand could slow, regulations could kick in, and open source could catch up.",
+            "summary_en": "If revenue continues growing ~10% monthly, Anthropic and OpenAI's combined annualized revenue will reach roughly $500 billion by December 2027. A few months of faster adoption could double that. There's no obvious compute constraint that would prevent this growth rate through 2027. However, demand could slow, regulations could kick in, and open source could catch up."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "在Agent API中引入浏览器",
+            "title_en": "Introducing the browser in the Agent API",
+            "read_time": "9 MIN READ",
+            "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api?utm_source=tldrai",
+            "domain": "perplexity.ai",
+            "highlight_kw": "Introducing",
+            "summary_zh": "Perplexity 在其代理 API 中添加了一个浏览器工具，允许代理在 Chromium 沙箱中执行表单提交等操作。该工具支持网页的结构化文本视图，减少了对屏幕截图的需求，并允许脚本有效地交互和提取数据。新的浏览器工具在各种基准测试中均优于供应商工具，以略微增加的每项任务成本提供更高的分数。",
+            "summary_en": "Perplexity has added a browser tool to its Agent API, allowing agents to perform actions like form submissions within a Chromium sandbox. This tool enables a structured text view of web pages, reducing the need for screenshots and allowing scripts to interact and extract data efficiently. The new browser tool outperformed vendor tools in various benchmarks, providing higher scores at a slightly increased cost per task."
+          },
+          {
+            "title_zh": "问题检测2.0",
+            "title_en": "Issue Detection 2.0",
+            "read_time": "WEBSITE",
+            "url": "https://www.raindrop.ai/issue-detection/?utm_source=tldrai",
+            "domain": "raindrop.ai",
+            "highlight_kw": "Issue Detection",
+            "summary_zh": "Raindrop 的问题检测是一个实时、无监督的代理监控系统。它揭示了人工智能产品中更广泛的分布变化，以便企业可以调查、解决或忽略它们。问题检测监视事件分布以发现值得调查的更广泛的变化。然后，它将问题以及有关严重性、趋势和证明这些问题的事件的信息发布到“问题”页面。",
+            "summary_en": "Raindrop's Issue Detection is a real-time, unsupervised agent monitoring system. It surfaces broader distribution changes in AI products so businesses can investigate, resolve, or ignore them. Issue Detection monitors event distribution for broader changes worth investigating. It then posts issues to the Issue page along with information about severity, trend, and the events that prove them."
+          },
+          {
+            "title_zh": "Qwen-SVG",
+            "title_en": "Qwen-SVG",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/QwenLM/Qwen-SVG?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Qwen-SVG",
+            "summary_zh": "Qwen-SVG 使用完全用代码编写的共享表示来生成视觉、语言和音频。它将多模式世界从隐式的、连续的信号转换为可以读取、编辑、编写和执行的结构化代码。该模型构建了可以理解、修改和执行的世界描述。存储库中提供了使用模型生成的视频示例。",
+            "summary_en": "Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code. It transforms the multimodal world from implicit, continuous signals into structured code that can be read, edited, composed, and executed. The model builds descriptions of the world that can be understood, modified, and executed. Examples of videos generated with the model are available in the repository."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "关于 Dwarkesh 的部署滞后提案",
+            "title_en": "On Dwarkesh's deployment lag proposal",
+            "read_time": "35 MIN READ",
+            "url": "https://blog.aifutures.org/p/on-dwarkeshs-deployment-lag-proposal?utm_source=tldrai",
+            "domain": "blog.aifutures.org",
+            "highlight_kw": "On Dwarkesh",
+            "summary_zh": "Dwarkesh 的部署延迟提案结合了两种策略：内部部署的时间延迟和公共部署时开始的时间延迟时钟。然而，他的 90 天滞后时间可能太短了，特别是当该政策在法律上有效发挥作用时，几个非常重要的实施细节仍需要明确。这篇文章概述了对部署滞后提案的一些修改。",
+            "summary_en": "Dwarkesh's deployment lag proposal combines two policies: a time lag on internal deployment, and the clock for the time lag starts at public deployment. However, his 90-day lag will probably be too little, especially by the time the policy is working effectively in law, and several implementation details that matter a lot still need to be specified. This post outlines some amendments to the deployment lag proposal."
+          },
+          {
+            "title_zh": "Instinct 将其 AI 代理引入 Google Messages，并提供 RCS 支持",
+            "title_en": "Instinct brings its AI agent to Google Messages with RCS support",
+            "read_time": "2 MIN READ",
+            "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/?utm_source=tldrai",
+            "domain": "techcrunch.com",
+            "highlight_kw": "Instinct",
+            "summary_zh": "在之前与 iMessage 等兼容之后，Instinct 已将其 AI 代理集成到 Google Messages 中，支持 RCS。这种合作关系允许无缝使用 RCS 功能，例如高分辨率照片和已读收据。",
+            "summary_en": "Instinct has integrated its AI agent into Google Messages, supporting RCS, after previous compatibility with iMessage and others. This partnership allows seamless use of RCS features like high-res photos and read receipts."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "关于试图超越人工智能......",
+            "title_en": "On Trying to Outrun AI...",
+            "read_time": "19 MIN READ",
+            "url": "https://yehudacohen.substack.com/p/on-trying-to-outrun-ai?utm_source=tldrai",
+            "domain": "yehudacohen.substack.com",
+            "highlight_kw": "On Trying",
+            "summary_zh": "随着人工智能能力的进步，软件工程的本质也在不断发展，影响着个体工程师和组织流程。",
+            "summary_en": "The nature of software engineering is evolving as AI capabilities advance, affecting both individual engineers and organizational processes."
+          },
+          {
+            "title_zh": "由于 Nvidia 的紧缩政策，Nscale 的 Anthropic 数据中心被搁置",
+            "title_en": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+            "read_time": "3 MIN READ",
+            "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/?utm_source=tldrai",
+            "domain": "techcrunch.com",
+            "highlight_kw": "Nscale",
+            "summary_zh": "由于融资困难，Nscale 暂停了其 8 吉瓦西弗吉尼亚数据中心项目。",
+            "summary_en": "Nscale paused its 8-gigawatt West Virginia data center project due to financing challenges."
+          },
+          {
+            "title_zh": "预训练数据在错位中发挥着重要作用",
+            "title_en": "Pretraining Data Can Play Large Role in Misalignment",
+            "read_time": "23 MIN READ",
+            "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/?utm_source=tldrai",
+            "domain": "alignment.anthropic.com",
+            "highlight_kw": "Pretraining Data",
+            "summary_zh": "Anthropic 发现 Claude 模型可以从预训练数据中学习一些不一致的行为，而标准的后训练并不能可靠地消除它们。",
+            "summary_en": "Anthropic found that Claude models can learn some misaligned behaviors from pretraining data, and standard post-training does not reliably remove them."
+          },
+          {
+            "title_zh": "AlphaFold 激酶组：绘制细胞内部线路图",
+            "title_en": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+            "read_time": "12 MIN READ",
+            "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/?utm_source=tldrai",
+            "domain": "deepmind.google",
+            "highlight_kw": "AlphaFold Kinome",
+            "summary_zh": "AlphaFold Kinome 预测激酶如何打开和关闭蛋白质以协调细胞决策。",
+            "summary_en": "AlphaFold Kinome predicts how kinases switch proteins on and off to coordinate cellular decisions."
+          },
+          {
+            "title_zh": "Nemotron 模型背后的开放数据",
+            "title_en": "The Open Data Behind Nemotron Models",
+            "read_time": "5 MIN READ",
+            "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "The Open",
+            "summary_zh": "Nvidia 在 Hugging Face 上公开了 72 个训练数据集，涵盖七个 Nemotron 3 和 3.5 模型。",
+            "summary_en": "Nvidia has made 72 training datasets public on Hugging Face, covering seven Nemotron 3 and 3.5 models."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-10': {
     "date": "2026-12-10",
     "weekday": "THU · 周四",
