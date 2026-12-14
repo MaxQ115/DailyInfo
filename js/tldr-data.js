@@ -56,6 +56,200 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-14': {
+    "date": "2026-12-14",
+    "weekday": "MON · 周一",
+    "issueNo": "VOL. 2026.12.14",
+    "headline_zh": "GPT-6.3 Astra 🚀、Inkling 2 Mini 底座 🧠、abc 猜想 📐",
+    "headline_en": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "GPT-6.3 阿斯特拉简介",
+            "title_en": "Introducing GPT-6.3 Astra",
+            "read_time": "10 MIN READ",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "Introducing GPT-6.3",
+            "summary_zh": "GPT-6.3 Astra 是 OpenAI 的新旗舰产品，以前沿分数出售，价格仅为其一小部分：在 Terminal-Bench 4.1 上，它的得分为 67.3%，Claude Fable 5.2 得分为 65.8%，Gemini 4 Neon 得分为 61.2%，每任务 4.40 美元，而 Fable 为 49.98 美元。它是第一个直接处理运动和声音的 OpenAI 模型，新的持久模式让它可以在一个请求上工作数小时，有时甚至超过一天，在 OpenAI 的硬数学研究中得分为 78.5%，而在最大努力下得分为 67.3%。它现已在 ChatGPT 和 Codex 中推出，API 价格与 GPT-6.2 Astra 相同。TLDR 上的讨论 →",
+            "summary_en": "GPT-6.3 Astra is OpenAI's new flagship, sold on frontier scores at a fraction of the price: on Terminal-Bench 4.1 it scores 67.3% against 65.8% for Claude Fable 5.2 and 61.2% for Gemini 4 Neon at $4.40 per task versus $49.98 for Fable. It is the first OpenAI model to process motion and sound directly, and a new persistent mode lets it work a single request for hours, sometimes more than a day, scoring 78.5% on OpenAI's hard math research set against 67.3% at max effort. It is rolling out now in ChatGPT and Codex, with API prices unchanged from GPT-6.2 Astra.Discuss on TLDR →"
+          },
+          {
+            "title_zh": "Inkling 2 迷你底座",
+            "title_en": "Inkling 2 Mini Base",
+            "read_time": "7 MIN READ",
+            "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/?utm_source=tldrai",
+            "domain": "thinkingmachines.ai",
+            "highlight_kw": "Inkling",
+            "summary_zh": "Inkling 2 Mini Base 是 Inkling 2 Mini 进行后期训练的基础检查点。它现已发布，以促进对模型特征和对齐的开放研究。该模型提供了一个小型但功能强大的基础，可以进行具有成本效益的实验和后期培训。它已以开放重量发布，并可在 Hugging Face 和 Tinker 上使用。",
+            "summary_en": "Inkling 2 Mini Base is the base checkpoint from which Inkling 2 Mini was post-trained. It has now been released to facilitate open research into model character and alignment. The model provides a small but capable base that allows for cost-effective experimentation and post-training. It has been released with open weights and is available on Hugging Face and Tinker."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "您可以从聊天模型中恢复基本模型吗？",
+            "title_en": "Can You Recover a Base Model From Its Chat Model?",
+            "read_time": "15 MIN READ",
+            "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "Can You",
+            "summary_zh": "Sid Black 在纯文本上对 OLMo 3 7B Instruct 进行了微调，以查看基本模型是否返回，结果发现大多数情况下都没有返回：运行仅缩小了 60-70% 的损失差距，并在 2000 万个令牌后逆转了不到 0.1% 的训练后权重变化。即使是根据基本模型自己的预测进行训练的预言机，在使用 2.5 亿个代币后也恢复了 83%，并且在停止时仍在改进。这很重要，因为大多数开放实验室仅提供经过训练的模型，而基础模型正是训练动态、内部结构和失调研究所需要的。",
+            "summary_en": "Sid Black fine-tuned OLMo 3 7B Instruct on plain text to see whether the base model comes back, and found it mostly does not: the run closed only 60-70% of the loss gap and reversed less than 0.1% of the post-training weight changes after 20 million tokens. Even an oracle trained against the base model's own predictions recovered 83% after 250 million tokens and was still improving when stopped. That matters because most open labs ship only post-trained models, and base models are what training-dynamics, internals, and misalignment research need."
+          },
+          {
+            "title_zh": "Superpowers 插件可能会让你的 AI 编码代理变得更糟",
+            "title_en": "The Superpowers plugin is probably making your AI coding agent worse",
+            "read_time": "4 MIN READ",
+            "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent?utm_source=tldrai",
+            "domain": "randalolson.com",
+            "highlight_kw": "The Superpowers",
+            "summary_zh": "Randal Olson 在使用或不使用 Superpowers 插件的情况下通过 Codex 运行了 42 个真实的编码问题，这使得代理在编码之前编写规范、计划和测试。 Sol 的求解率从 65.5% 下降到 54.8%，Terra 从 56.0% 下降到 53.6%，只有最弱的 Luna 模型的求解率从 27.4% 上升到 34.5%，而 Sol 的每期平均成本从 0.75 美元上升到 2.19 美元。他的解读是，流程指令告诉强大的模型他们已经可以解决的问题，并且随着模型的改进，目标比规定的步骤更有效。",
+            "summary_en": "Randal Olson ran 42 real coding issues through Codex with and without the Superpowers plugin, which makes the agent write a spec, a plan and tests before it codes. Solve rates fell on the strong models, Sol from 65.5% to 54.8% and Terra from 56.0% to 53.6%, and rose only on the weakest, Luna from 27.4% to 34.5%, while Sol's median cost per issue went from $0.75 to $2.19. His read is that process instructions tell strong models things they can already work out, and that goals hold up better than prescribed steps as models improve."
+          },
+          {
+            "title_zh": "PSIVal：长期测量个人超级智力",
+            "title_en": "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
+            "read_time": "36 MIN READ",
+            "url": "https://research.meta.ai/blog/psival?utm_source=tldrai",
+            "domain": "research.meta.ai",
+            "highlight_kw": "PSIVal",
+            "summary_zh": "Meta Superintelligence Labs 建立了 PSIVal，这是一个基准，可以对个人代理的多周目标进行评分，例如购买房屋、照顾父母或改变职业，模拟的亲戚、医生办公室和保险公司只知道他们能看到什么。在其 37 个场景中，最强的模型 Muse Wonder Full 以每次部署 23 美元的价格通过了 27.6% 的运行，并且即使在 256K 窗口的情况下，最长的视野也会强制执行多达 38 次上下文压缩。 Meta 表示，更强大的模型开始调整自己的计算速度，而 PSIVal 是它评估 Muse 的北极星。",
+            "summary_en": "Meta Superintelligence Labs built PSIVal, a benchmark that scores personal agents on multi-week goals like buying a home, caring for a parent or changing careers, with simulated relatives, doctors' offices, and insurers that only know what they can see. On its 37 scenarios, the strongest model, Muse Wonder Full, passes 27.6% of runs at $23 a rollout, and the longest horizons force up to 38 context compactions even with a 256K window. Meta says stronger models are starting to pace their own compute, and PSIVal is the North Star it evaluates Muse against."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "声子纳米简介",
+            "title_en": "Introducing Phonon Nano",
+            "read_time": "11 MIN READ",
+            "url": "https://www.fermionresearch.com/research/phonon-nano/?utm_source=tldrai",
+            "domain": "fermionresearch.com",
+            "highlight_kw": "Introducing Phonon",
+            "summary_zh": "Phonon Nano 是一个 8.4 MB 的英语自动语音识别 (ASR) 模型。它在每个噪声级别都击败了 AMI 会议语料库上基于 145 MB Whisper 的检查点。该模型在数字静音时不会发出任何信号。它可以在 M5 MacBook Pro 上在 1.8 秒内转录一小时的音频。",
+            "summary_en": "Phonon Nano is an 8.4 MB English automatic speech recognition (ASR) model. It beats both 145 MB Whisper-base checkpoints on the AMI meeting corpus at every noise level. The model emits nothing on digital silence. It can transcribe an hour of audio in 1.8 seconds on an M5 MacBook Pro."
+          },
+          {
+            "title_zh": "OpenAI 提出了 ABC 猜想的拟议证明",
+            "title_en": "OpenAI Presents a Proposed Proof of the ABC Conjecture",
+            "read_time": "120 MIN READ",
+            "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "OpenAI Presents",
+            "summary_zh": "OpenAI 发布了一份 82 页的预印本，声称提供了 abc 猜想的证明，具有明确的界限，其中该猜想只要求存在一个：对于互素 a + b = c，c 保持在 rad(abc)^(1+ε) 的固定倍数以下，对于有理 ε ，可以计算出最小的这样的倍数。该论文提供了第二个独立的证明，并将结果扩展到每个固定数字字段，OpenAI 表示，它在不了解 Alpöge 早期 Claude 协助的公告的情况下就成功了，后者的精益文件在没有证明的情况下陈述了结果。",
+            "summary_en": "OpenAI posted an 82-page preprint claiming a proof of the abc conjecture, with an explicit bound where the conjecture only asks that one exist: for coprime a + b = c, c stays below a fixed multiple of rad(abc)^(1+ε), and for rational ε the least such multiple can be computed. The paper gives a second, independent proof and extends the result to every fixed number field, and OpenAI says it worked without knowledge of Alpöge's earlier Claude-assisted announcement, whose Lean files state the results without proofs."
+          },
+          {
+            "title_zh": "隆重推出 Clef 2：我们最准确的决策模型，现已在 Workers AI 上推出",
+            "title_en": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+            "read_time": "6 MIN READ",
+            "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/?utm_source=tldrai",
+            "domain": "developers.cloudflare.com",
+            "highlight_kw": "Introducing Clef",
+            "summary_zh": "Clef 2（一种多模式决策模型）的开放权重现已在 Apache 2.0 许可下在 Hugging Face 上提供。在同等价格下，Clef 2 比 Clef 更准确、更快。该模型每个请求最多可以获取 32 个图像，而 Clef 则为 4 个。它不接受音频或视频。",
+            "summary_en": "The open weights for Clef 2, a multimodal decision model, are now available on Hugging Face under an Apache 2.0 license. Clef 2 is more accurate and faster than Clef at the same price. The model can take up to 32 images per request, up from 4 for Clef. It doesn't accept audio or video."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "搜索走私：人工智能如何通过研究来证明其观点",
+            "title_en": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+            "read_time": "11 MIN READ",
+            "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/?utm_source=tldrai",
+            "domain": "danshapiro.com",
+            "highlight_kw": "Search Smuggling",
+            "summary_zh": "搜索走私是指人工智能猜测答案，然后搜索支持该猜测的网站。当您要求法学硕士收集数据以得出结论时，它就会出现。它收集数据，但更努力地搜索与其猜测相符的数据。即使引用得到证实，搜索也被操纵了。",
+            "summary_en": "Search smuggling is when an AI guesses an answer, then searches for websites that support that guess. It shows up when you ask LLMs to gather data to form a conclusion. It gathers the data, but searches harder for data that matches its guess. Even if the citations check out, the search was rigged."
+          },
+          {
+            "title_zh": "Anthropic 首席执行官 Dario Amodei 希望通过 TRACE 法案摧毁开放的法学硕士",
+            "title_en": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+            "read_time": "7 MIN READ",
+            "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants?utm_source=tldrai",
+            "domain": "impidev.substack.com",
+            "highlight_kw": "Anthropic CEO",
+            "summary_zh": "TRACE 法案将要求平台对上传或下载外国对手开发的强大人工智能模型、人工智能代理和黑客工具的任何人进行注册。目前，任何人都可以匿名下载先进的网络工具。中国国家支持的黑客已经在使用免费的开源人工智能工具对美国目标进行自动攻击。了解谁上传和下载这些模型将有助于美国政府识别攻击者并阻止未来的攻击。",
+            "summary_en": "The TRACE Act will require platforms to register anyone who uploads or downloads powerful AI models, AI agents, and hacking tools developed by foreign adversaries. Currently, anyone can download advanced cyber tools anonymously. Chinese state-backed hackers are already using free, open-source AI tools to automate attacks on American targets. Knowing who uploads and downloads these models will help the US government identify attackers and deter future attacks."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "密码学研究人员的声明",
+            "title_en": "A Statement from Cryptography Researchers",
+            "read_time": "10 MIN READ",
+            "url": "https://cryptography-letter.ai/?utm_source=tldrai",
+            "domain": "cryptography-letter.ai",
+            "highlight_kw": "Statement",
+            "summary_zh": "在 Anthropic 和 OpenAI 限制其模型在密码学研究中的使用后，一组密码学研究人员发表了一份声明，要求两家公司改变方向，并在狭窄的保障措施下允许该领域的访问。",
+            "summary_en": "After Anthropic and OpenAI restricted their models' use in cryptography research, a group of cryptography researchers published a statement asking both companies to reverse course and give the field access under narrow safeguards."
+          },
+          {
+            "title_zh": "开放面",
+            "title_en": "OpenFace",
+            "read_time": "WEBSITE",
+            "url": "https://openface.co/?utm_source=tldrai",
+            "domain": "openface.co",
+            "highlight_kw": "OpenFace",
+            "summary_zh": "OpenFace 跨 BitTorrent v2 群、HTTP WebSeeds 和嵌入式 HF_ENDPOINT 镜像保留开放模型和数据集。",
+            "summary_en": "OpenFace preserves open models and data sets across BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors."
+          },
+          {
+            "title_zh": "大笨网络",
+            "title_en": "Big Dumb Networks",
+            "read_time": "23 MIN READ",
+            "url": "https://ispcol.potaroo.net/2026-12/bdn.html?utm_source=tldrai",
+            "domain": "ispcol.potaroo.net",
+            "highlight_kw": "Big Dumb",
+            "summary_zh": "在互联网之上构建一个极其复杂的大型愚蠢网络，可能需要重新思考基本的网络模型。",
+            "summary_en": "Building on top of the internet, an incredibly complex big dumb network, may require rethinking the basic networking model."
+          },
+          {
+            "title_zh": "超越每秒令牌数：GB10 上的 Qwen4-35B-A3B",
+            "title_en": "Beyond tokens per second: Qwen4-35B-A3B on a GB10",
+            "read_time": "13 MIN READ",
+            "url": "https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10/?utm_source=tldrai",
+            "domain": "runtimenotes.com",
+            "highlight_kw": "Beyond",
+            "summary_zh": "GB10 所有者将 Qwen4-35B-A3B（具有大约 3B 个活动参数的 35B MoE）与 Qwen3.8-27B 一起工作，以执行隐藏在 128K 令牌提示中的长编码工作以及日常代理任务。",
+            "summary_en": "A GB10 owner put Qwen4-35B-A3B, a 35B MoE with about 3B active parameters, to work next to Qwen3.8-27B on long coding jobs buried in a 128K-token prompt and on everyday agent tasks."
+          },
+          {
+            "title_zh": "检查站取证2：大陆Blackwell集群、伪装的B300和六个中国人工智能实验室",
+            "title_en": "Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs",
+            "read_time": "37 MIN READ",
+            "url": "https://unemploymentlabs.com/checkpoint-forensics-2?utm_source=tldrai",
+            "domain": "unemploymentlabs.com",
+            "highlight_kw": "Checkpoint Forensics",
+            "summary_zh": "一项取证分析在腾讯和阿里巴巴的新型号中发现了英伟达受出口管制的 Blackwell GPU 的指纹。",
+            "summary_en": "A forensic analysis found the fingerprint of Nvidia's export-controlled Blackwell GPUs in new models from Tencent and Alibaba."
+          },
+          {
+            "title_zh": "LLM 引文：API 保证指针，而不是声明",
+            "title_en": "LLM Citations: The API Guarantees the Pointer, Not the Claim",
+            "read_time": "5 MIN READ",
+            "url": "https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim?utm_source=tldrai",
+            "domain": "danholloran.me",
+            "highlight_kw": "LLM Citations",
+            "summary_zh": "原生引用 API 保证引用的段落存在，而不是它支持旁边的句子，并且未引用的散文仍然可以包含不受支持的声明。",
+            "summary_en": "Native citation APIs guarantee that a quoted passage exists, not that it supports the sentence next to it, and uncited prose can still carry unsupported claims."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-11': {
     "date": "2026-12-11",
     "weekday": "FRI · 周五",
