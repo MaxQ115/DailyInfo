@@ -56,6 +56,170 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-15': {
+    "date": "2026-12-15",
+    "weekday": "TUE · 周二",
+    "issueNo": "VOL. 2026.12.15",
+    "headline_zh": "OpenAI 的 Skydive 🪂、Gemini 代理 📅、DeepSeek Flash ⚡",
+    "headline_en": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "新双子座特工",
+            "title_en": "The New Gemini Agent",
+            "read_time": "6 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "The New",
+            "summary_zh": "Google 推出了一款新的 Gemini 代理，可以通过连续对话处理 Gmail、日历和网络上的日常任务。它可以标记紧急电子邮件和日程冲突，可以给企业打电话，并且在美国、加拿大、澳大利亚和韩国免费。",
+            "summary_en": "Google launched a new Gemini agent that handles everyday tasks across Gmail, Calendar, and the web in one continuous conversation. It flags urgent emails and schedule clashes, can call businesses, and is free in the US, Canada, Australia, and South Korea."
+          },
+          {
+            "title_zh": "OpenAI 的跳伞",
+            "title_en": "OpenAI's Skydive",
+            "read_time": "6 MIN READ",
+            "url": "https://openai.com/index/meet-skydive/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "OpenAI",
+            "summary_zh": "OpenAI 推出了 Skydive，这是一项 ChatGPT 功能，可以查看 Mac 屏幕并根据口头或键入的请求实时操作其应用程序。它的运行速度比 ChatGPT 现有的计算机使用功能快 10 倍以上，并且正在向 Pro 和 Business Premium 用户推出。",
+            "summary_en": "OpenAI launched Skydive, a ChatGPT feature that sees a Mac's screen and operates its apps in real time from spoken or typed requests. It works over 10 times faster than ChatGPT's existing computer use feature and is rolling out to Pro and Business Premium users."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "GPT-6.3 Astra的系统卡",
+            "title_en": "GPT-6.3 Astra's System Card",
+            "read_time": "12 MIN READ",
+            "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/?utm_source=tldrai",
+            "domain": "thezvi.wordpress.com",
+            "highlight_kw": "GPT-6.3 Astra",
+            "summary_zh": "GPT-6.3 Astra表现出更强的越狱抵抗力和遇到障碍时更强的毅力。这篇文章探讨了思想链可监控性的下降、困难数学任务的推理可控性的增强以及 OpenAI 安全披露中的差距，包括缺少外部评估结果和阿谀奉承测量。",
+            "summary_en": "GPT-6.3 Astra demonstrates stronger jailbreak resistance and greater persistence when encountering obstacles. This post examines declining chain-of-thought monitorability, increased reasoning controllability on difficult math tasks, and gaps in OpenAI's safety disclosures, including missing external evaluation results and sycophancy measurements."
+          },
+          {
+            "title_zh": "协作胜过路由",
+            "title_en": "Collaboration beats routing",
+            "read_time": "23 MIN READ",
+            "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing?utm_source=tldrai",
+            "domain": "perplexity.ai",
+            "highlight_kw": "Collaboration",
+            "summary_zh": "协作多代理系统通过将子任务委托给适当的模型，优于传统的整体任务路由，为复杂任务提供经济高效的解决方案。使用 Gemini 4 Neon 和 DeepSeek-V4.1-Flash 进行的实验表明，与托管路由器相比，成功率高达 53.1%，且成本更低。成功协作的关键因素包括让更强大的模型主导、定制切换指令以及维护温暖提示缓存，以在不牺牲性能的情况下最大限度地降低成本。",
+            "summary_en": "Collaborative multi-agent systems outperform traditional whole-task routing by delegating subtasks to appropriate models, providing a cost-effective solution for complex tasks. Experiments with Gemini 4 Neon and DeepSeek-V4.1-Flash demonstrate a 53.1% success rate at a reduced cost compared to hosted routers. Key factors for successful collaboration include letting the stronger model lead, tailoring hand-off instructions, and maintaining a warm prompt cache to minimize costs without sacrificing performance."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "Sakana Code 和 Fugu Max v2：关闭不断进化的智能体的循环",
+            "title_en": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+            "read_time": "57 MIN READ",
+            "url": "https://sakana.ai/sakana-code-release/?utm_source=tldrai",
+            "domain": "sakana.ai",
+            "highlight_kw": "Sakana Code",
+            "summary_zh": "Sakana Code 是一种高性能、可扩展的编码代理，专为透明性和深度定制而构建。 Fugu Max v2 是一个编排模型。他们共同推动了成本效率和代理绩效的帕累托前沿。 Sakana Code 现在可通过 macOS 的桌面应用程序或适用于 macOS 和 Linux 的 CLI 获得，并将 Fugu Max v2 配置为默认模型。 Fugu Max v2 也可以直接通过 Sakana 的 API 访问。",
+            "summary_en": "Sakana Code is a high-performance, extensible coding agent built for transparency and deep customization. Fugu Max v2 is an orchestration model. Together, they push the Pareto frontier for cost-efficiency and agentic performance. Sakana Code is now available via a desktop application for macOS or a CLI for macOS and Linux, with Fugu Max v2 configured as the default model. Fugu Max v2 is also accessible directly through Sakana's API."
+          },
+          {
+            "title_zh": "DeepSeek-V4.1-Flash-1214",
+            "title_en": "DeepSeek-V4.1-Flash-1214",
+            "read_time": "HUGGING FACE REPO",
+            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "DeepSeek-V4.1-Flash-1214",
+            "summary_zh": "DeepSeek-V4.1-Flash-1214 更新系统地解决了早期版本的关键限制。该模型的整体性能与开源模型相当，大小是其几倍。它仍然落后于领先的专有模型。",
+            "summary_en": "The DeepSeek-V4.1-Flash-1214 update systematically addresses key limitations from earlier versions. The model achieves overall performance on par with open-source models several times its size. It still trails leading proprietary models."
+          },
+          {
+            "title_zh": "适合所有人的代码证明",
+            "title_en": "Code Proof For Everybody",
+            "read_time": "13 MIN READ",
+            "url": "https://research.meta.ai/blog/code-proof-for-everybody?utm_source=tldrai",
+            "domain": "research.meta.ai",
+            "highlight_kw": "Code Proof",
+            "summary_zh": "Meta 发布了代码证明，这是一种代理技能，可以帮助 AI 模型证明一段代码满足每个可能输入的安全规则。校样在精益校样助手中进行检查。",
+            "summary_en": "Meta released code-proof, an agent skill that helps AI models prove a piece of code meets a safety rule for every possible input. The proofs are checked in the Lean proof assistant."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "GPT-6.3 Astra 是视频创作领域的野兽",
+            "title_en": "GPT-6.3 Astra Is a Beast at Video Creation",
+            "read_time": "6 MIN READ",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/?utm_source=tldrai",
+            "domain": "simonwillison.net",
+            "highlight_kw": "GPT-6.3 Astra",
+            "summary_zh": "GPT-6.3 Astra 通过围绕一些生成的图像编写代码，无需视频模型即可制作动画视频。对于一个 30 秒的剪辑，它用 C++ 编写了一个自定义动画引擎，以及用于旁白、音乐和字幕的代码。在 Blender 中，它的 3D 鹦鹉看起来很棒，但移动起来很笨拙。",
+            "summary_en": "GPT-6.3 Astra makes animated videos without a video model by writing code around a few generated images. For one 30-second clip, it wrote a custom animation engine in C++, plus code for narration, music, and captions. In Blender, its 3D parrot looked great but moved awkwardly."
+          },
+          {
+            "title_zh": "推理优势半衰期的缩短",
+            "title_en": "The Shrinking Half-Life of an Inference Advantage",
+            "read_time": "9 MIN READ",
+            "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage?utm_source=tldrai",
+            "domain": "edwingao.com",
+            "highlight_kw": "The Shrinking",
+            "summary_zh": "人工智能代理正在将推理性能商品化，以大幅降低追赶已知性能目标的成本。使优化成本降低的代理也让其他人追赶的成本降低。优化越普遍，商品化的速度就越快。该行业历来愿意牺牲一些硬件灵活性来节省昂贵的软件工程费用，但随着专业化成本的下降，它可能会越来越愿意做出相反的交易。",
+            "summary_en": "AI agents are commoditizing inference performance by making it dramatically cheaper to catch up to a known performance target. The agents that make it cheaper to optimize make it cheaper for everyone else to catch up. The more general an optimization, the faster it gets commoditized. The industry has historically been willing to sacrifice some hardware flexibility to save on expensive software engineering, but as the cost of specialization falls, it will likely become increasingly willing to make the opposite trade."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "压缩世界",
+            "title_en": "Compressing the World",
+            "read_time": "17 MIN READ",
+            "url": "https://xinmingtu.cn/blog/2026/compressing-the-world/?utm_source=tldrai",
+            "domain": "xinmingtu.cn",
+            "highlight_kw": "Compressing",
+            "summary_zh": "模型能学到的东西远不止语言。",
+            "summary_en": "Models can learn far more than language."
+          },
+          {
+            "title_zh": "Claude Enterprise 的模型路由器",
+            "title_en": "A Model Router for Claude Enterprise",
+            "read_time": "3 MIN READ",
+            "url": "https://claude.com/resources/articles/auto-model-router?utm_source=tldrai",
+            "domain": "claude.com",
+            "highlight_kw": "Model Router",
+            "summary_zh": "Claude Enterprise 管理员现在可以打开 Auto，这是一个测试版模型路由器，可以从每个聊天的第一条消息中选择 Haiku、Sonnet 或 Opus 以及工作量级别。",
+            "summary_en": "Claude Enterprise admins can now turn on Auto, a model router in beta that picks Haiku, Sonnet, or Opus and an effort level from each chat's first message."
+          },
+          {
+            "title_zh": "Muse 获得会议机器人、游戏和视频编辑功能",
+            "title_en": "Muse to get Meeting bot, Games, and video editing features",
+            "read_time": "3 MIN READ",
+            "url": "https://www.testingcatalog.com/muse-to-get-meeting-bot-games-and-video-editing-features/?utm_source=tldrai",
+            "domain": "testingcatalog.com",
+            "highlight_kw": "Muse",
+            "summary_zh": "Meta 计划通过会议机器人、多人游戏和视频编辑功能更新 Muse。",
+            "summary_en": "Meta plans to update Muse with a meeting bot, multiplayer games, and video editing capabilities."
+          },
+          {
+            "title_zh": "克劳德现在可以制作手机小部件",
+            "title_en": "Claude Can Now Make Phone Widgets",
+            "read_time": "2 MIN READ",
+            "url": "https://claude.com/resources/articles/make-widgets?utm_source=tldrai",
+            "domain": "claude.com",
+            "highlight_kw": "Claude Can",
+            "summary_zh": "Claude 现在可以通过简单的描述为 iPhone、iPad 和 Android 构建自定义主屏幕小部件，从连接的应用程序中提取数据。",
+            "summary_en": "Claude can now build custom Home Screen widgets for iPhone, iPad, and Android from a plain description, pulling in data from a connected app."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-14': {
     "date": "2026-12-14",
     "weekday": "MON · 周一",
