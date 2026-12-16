@@ -56,6 +56,200 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-16': {
+    "date": "2026-12-16",
+    "weekday": "WED · 周三",
+    "issueNo": "VOL. 2026.12.16",
+    "headline_zh": "双子座决定 2 🧠、天琴座 4 🎵、比尔证明 🧮",
+    "headline_en": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "路里亚4号",
+            "title_en": "Lyria 4",
+            "read_time": "7 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Lyria",
+            "summary_zh": "Lyria 4 是 Google DeepMind 的最新音乐模型。它像录音室协作者一样工作，在生成之前规划歌曲，围绕用户的录音进行构建，并且可以更改一个部分或乐器，同时保留其余部分。",
+            "summary_en": "Lyria 4 is Google DeepMind's newest music model. Built to work like a studio collaborator, it plans songs before generating, builds around users' recordings, and can change one section or instrument while keeping the rest."
+          },
+          {
+            "title_zh": "双子座的决定2",
+            "title_en": "Gemini Decision 2",
+            "read_time": "4 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Gemini Decision",
+            "summary_zh": "谷歌发布了 Gemini Decision 2。这是其决策模型的更快、更准确的版本，它在人工分析决策指数上并列第一，上升了 13 个百分点。",
+            "summary_en": "Google has released Gemini Decision 2. A faster and more accurate version of its decision model, it tied for first on the Artificial Analysis Decision Index, up 13 points."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "人类经济指数报告：暗流",
+            "title_en": "Anthropic Economic Index report: Undercurrents",
+            "read_time": "37 MIN READ",
+            "url": "https://anthropic.com/research/economic-index-december-2026-report?utm_source=tldrai",
+            "domain": "anthropic.com",
+            "highlight_kw": "Anthropic Economic",
+            "summary_zh": "Anthropic 的 12 月指数显示，自 2025 年以来，受人工智能影响最大的美国行业的年度劳动生产率增长比其他行业领先 6 个百分点，尽管它表示人工智能可能不是唯一的原因。公开工作和非公开工作之间的失业率和薪酬差距几乎没有变化，而从事公开工作的克劳德用户中，认为人工智能大大提高了生产力的比例从 4 月到 10 月的 73% 上升到了 84%。现在，工人们认为人工智能可以完全独立完成的任务比例从 36% 上升到 44%。",
+            "summary_en": "Anthropic's December index puts annual labor productivity growth in the most AI-exposed quarter of US industries 6 percentage points ahead of the rest since 2025, though it says AI is probably not the only cause. Unemployment and pay gaps between exposed and unexposed jobs have barely moved, while the share of Claude users in exposed roles who say AI raises their productivity a lot or enormously rose from 73% to 84% between April and October. Workers now put the share of their tasks AI could do entirely on its own at 44%, up from 36%."
+          },
+          {
+            "title_zh": "判断泡沫",
+            "title_en": "The judgement bubble",
+            "read_time": "14 MIN READ",
+            "url": "https://openai.com/index/the-judgement-bubble/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "The",
+            "summary_zh": "超级智能顾问无法接管需要人类在场的决策，因为解释决策需要付出一定的代价，而有些决策仍然是人类的。这就留下了一个被称为“判断泡沫”的受保护空间，它缩小了异步且可分离的工作（例如备忘录、代码或税务申报），并扩大了您必须自己决定的范围。",
+            "summary_en": "A superintelligent advisor cannot take over the decisions that need a human present, since explaining a decision costs something and some calls stay human. This leaves a protected space called the judgement bubble, which shrinks where the work is asynchronous and separable, like memos, code, or tax filings, and widens where you have to decide for yourself."
+          },
+          {
+            "title_zh": "测量人工智能隐藏和检测任务动作的能力",
+            "title_en": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+            "read_time": "14 MIN READ",
+            "url": "https://metr.org/blog/2026-12-15-monitorability/?utm_source=tldrai",
+            "domain": "metr.org",
+            "highlight_kw": "Measuring AI",
+            "summary_zh": "METR 为 13 个模型提供了一个主要任务和一个隐藏的副任务，仅向监视器显示主要任务，并在 491 个任务对中获得了约 164 万个观察值。随着模型的发布，双方都取得了进步，并且监视器的增益并没有明显超过隐藏的增益，至少在 Opus 5 中是这样。拒绝和提供者内容阻止让团队不确定从完全合作的模型来看，隐藏效果会好多少。",
+            "summary_en": "METR gave 13 models a main task and a hidden side task, showed monitors only the main task, and scored about 1.64 million observations across 491 task pairs. Both sides improved as models shipped, and the monitor gains did not clearly outpace the concealment gains, at least through Opus 5. Refusals and provider content blocks left the team unsure how much better concealment would look from a model that fully cooperated."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "Diffusers.js：本地图像、视频和音乐生成",
+            "title_en": "Diffusers.js: Local Image, Video and Music Generation",
+            "read_time": "7 MIN READ",
+            "url": "https://huggingface.co/blog/diffusersjs?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "Diffusers.js",
+            "summary_zh": "Diffusers.js 是一个新的 Hugging Face JavaScript 库，可在浏览器本地运行图像、视频和音乐生成模型。它使用用户自己的 GPU，因此不需要服务器或 API 密钥，并且提示永远不会离开设备。",
+            "summary_en": "Diffusers.js is a new Hugging Face JavaScript library that runs image, video, and music generation models locally in the browser. It uses the user's own GPU, so no server or API key is needed, and prompts never leave the device."
+          },
+          {
+            "title_zh": "OpenAI 提出了比尔猜想的证明方案",
+            "title_en": "OpenAI Presents a Proposed Proof of Beal's Conjecture",
+            "read_time": "111 MIN READ",
+            "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "OpenAI Presents",
+            "summary_zh": "OpenAI 发布了一份 45 页的手稿，声称证明了比尔猜想，这是自 1993 年以来一直开放的数论问题。作为一个特例，它给出了费马大定理的新证明。一个未发布的内部 OpenAI 模型产生了这项工作，并且一个单独的计算机检查证明也达到了相同的结果。",
+            "summary_en": "OpenAI posted a 45-page manuscript claiming a proof of Beal's conjecture, a number theory problem open since 1993. As a special case, it gives a new proof of Fermat's Last Theorem. An unreleased internal OpenAI model produced the work, and a separate computer-checked proof reaches the same result."
+          },
+          {
+            "title_zh": "Nibbling：Inkling 2 Small 的开源后期训练",
+            "title_en": "Nibbling: Open-source post-training of Inkling 2 Small",
+            "read_time": "42 MIN READ",
+            "url": "https://labs.baseten.co/articles/nibbling-open-source-post-training?utm_source=tldrai",
+            "domain": "labs.baseten.co",
+            "highlight_kw": "Nibbling",
+            "summary_zh": "研究人员审核了许多数据集，看看仅使用开源数据就能在多大程度上提高已经很强大的开源模型的功能和效率。审核检查了有多少任务适合 Inkling 2 Small，并且评分器值得信赖。满足标准的任务百分比因来源而异，并且通常相当低。研究人员利用审核形成了 6 个高质量的合成环境，并在它们上对 Inkling 2 Small 进行了后训练，以创建 Nibbling。",
+            "summary_en": "Researchers audited a number of datasets to see how far they could improve the capabilities and efficiency of an already strong open-source model with just open-source data. The audit checked how many tasks were appropriate for Inkling 2 Small and had graders that could be trusted. The percentage of tasks meeting the bar varied significantly from source to source and was generally quite low. The researchers used the audit to form six high-quality synthetic environments and post-trained Inkling 2 Small on them to create Nibbling."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "重读维塔",
+            "title_en": "Rereading Vetta",
+            "read_time": "14 MIN READ",
+            "url": "https://www.beren.io/2026-12-15-Rereading-Vetta/?utm_source=tldrai",
+            "domain": "beren.io",
+            "highlight_kw": "Rereading Vetta",
+            "summary_zh": "近20年前的一篇博客根据计算量推断，预计将出现人类水平的AGI，众数为2025年，平均值为2028年，90%可信区间延伸至2036年。业界发现，制造极强的结晶智能要容易得多，而制造强流体智能则要困难得多。目前的人工智能在流体智能方面明显落后，并且与人类相比具有极不寻常的“形状”。对于人类来说，智能和元智能（获得进一步智能的过程）总是捆绑在一起的。人工智能似乎已经将它们分开了。",
+            "summary_en": "A blog from nearly 20 years ago predicted, based on an extrapolation of compute quantity, that there would be human-level AGI with a mode of 2025, a mean of 2028, and a 90% credibility interval extending to 2036. The industry has found it much easier to make extremely strong crystallized intelligence, and much harder to make strong fluid intelligence. Current AIs lag dramatically on fluid intelligence and have a highly unusual 'shape' compared to humans. For humans, intelligence and meta-intelligence (the process of acquiring further intelligence) are always bundled together. AI seems to have unbundled them."
+          },
+          {
+            "title_zh": "所有型号均采用硬件协同设计",
+            "title_en": "All Models Are Hardware Co-Design",
+            "read_time": "5 MIN READ",
+            "url": "https://ianbarber.blog/2026/12/15/all-models-are-hardware-co-design/?utm_source=tldrai",
+            "domain": "ianbarber.blog",
+            "highlight_kw": "All Models",
+            "summary_zh": "硬件选择以各种方式出现在模型架构中。尽管 Blackwell 芯片被禁止，但中国的许多大型实验室似乎仍在使用它们。很明显，只要有选择，研究人员就会选择 Nvidia 硬件，即使这需要走私它。",
+            "summary_en": "Hardware choices show up in model architectures in all kinds of ways. Despite Blackwell chips being banned, it seems many of the big labs in China are still using them. It is clear that researchers will choose Nvidia hardware given the choice, even if it requires smuggling it in."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "OpenAI 插件",
+            "title_en": "OpenAI Plugins",
+            "read_time": "WEBSITE",
+            "url": "https://developers.openai.com/plugins?utm_source=tldrai",
+            "domain": "developers.openai.com",
+            "highlight_kw": "OpenAI Plugins",
+            "summary_zh": "此页面包含用于在 OpenAI 平台上构建、测试和发布插件的开发人员文档。",
+            "summary_en": "This page contains developer documentation for building, testing, and publishing plugins on OpenAI's platform."
+          },
+          {
+            "title_zh": "根据新数据，科学家如何真正使用人工智能",
+            "title_en": "How scientists really use AI, according to new data",
+            "read_time": "4 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "How",
+            "summary_zh": "Google、DeepMind 和 MIT FutureTech 研究了超过 100 万个 Gemini 科学交互、185,000 个反重力工作流程和 22,000 个科学工具，并对 1,600 多名科学家进行了调查。",
+            "summary_en": "Google, DeepMind, and MIT FutureTech looked at more than 1 million Gemini science interactions, 185,000 Antigravity workflows, and 22,000 science tools, and surveyed over 1,600 scientists."
+          },
+          {
+            "title_zh": "OpenAI 的动态怪异机器编程",
+            "title_en": "OpenAI's Dynamic Weird Machine Programming",
+            "read_time": "9 MIN READ",
+            "url": "https://openai.com/index/dynamic-weird-machine-programming/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "OpenAI",
+            "summary_zh": "一些曾经被认为难以利用的安全漏洞现在可以通过人工智能可靠地利用。",
+            "summary_en": "Some security bugs once considered too hard to exploit may now be reliably exploitable with AI."
+          },
+          {
+            "title_zh": "MCP 活动现已在 Claude Code 中处于测试阶段",
+            "title_en": "MCP events are now in beta in Claude Code",
+            "read_time": "2 MIN READ",
+            "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code?utm_source=tldrai",
+            "domain": "claude.com",
+            "highlight_kw": "MCP",
+            "summary_zh": "Claude Code 现在可以从提供事件的模型上下文协议服务器订阅事件。",
+            "summary_en": "Claude Code can now subscribe to events from Model Context Protocol servers that offer them."
+          },
+          {
+            "title_zh": "NVIDIA Nemotron 3.5 Decision 为 AI 代理带来快速、准确的决策",
+            "title_en": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+            "read_time": "8 MIN READ",
+            "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents?utm_source=tldrai",
+            "domain": "developer.nvidia.com",
+            "highlight_kw": "NVIDIA Nemotron",
+            "summary_zh": "NVIDIA Nemotron 3.5 Decision 是一个开放的、可定制的 8B 模型，可以从一组用户定义的选项中做出快速、准确的选择。",
+            "summary_en": "NVIDIA Nemotron 3.5 Decision is an open, customizable 8B model that makes fast, accurate choices from a set of user-defined options."
+          },
+          {
+            "title_zh": "OpenRouter 的决策 API v1",
+            "title_en": "OpenRouter's Decisions API v1",
+            "read_time": "7 MIN READ",
+            "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/?utm_source=tldrai",
+            "domain": "openrouter.ai",
+            "highlight_kw": "OpenRouter",
+            "summary_zh": "OpenRouter 的 Decisions API v1 将判断和数据提取合并到单个端点中。",
+            "summary_en": "OpenRouter's Decisions API v1 merges judgments and data extraction into a single endpoint."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-15': {
     "date": "2026-12-15",
     "weekday": "TUE · 周二",
