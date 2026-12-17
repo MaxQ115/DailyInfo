@@ -56,6 +56,200 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-17': {
+    "date": "2026-12-17",
+    "weekday": "THU · 周四",
+    "issueNo": "VOL. 2026.12.17",
+    "headline_zh": "双子座钛合金🔐、Muse 视频 2 🎬、Jev 1.16 💡",
+    "headline_en": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "双子座钛金",
+            "title_en": "Gemini Titanium",
+            "read_time": "9 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Gemini Titanium",
+            "summary_zh": "谷歌推出了 Gemini Titanium，这是一种为网络防御而构建的前沿网络安全模型。在对 Chrome 代码的测试中，它发现的经过验证的漏洞比同类竞争型号多 5 倍。",
+            "summary_en": "Google introduced Gemini Titanium, a frontier cybersecurity model built for cyber defense. In tests on Chrome's code, it found 5x more verified vulnerabilities than competing models in its class."
+          },
+          {
+            "title_zh": "Meta 的 Muse 视频 2 和 Muse 图片 2",
+            "title_en": "Meta's Muse Video 2 and Muse Image 2",
+            "read_time": "2 MIN READ",
+            "url": "https://research.meta.ai/blog/muse-video2-and-image2?utm_source=tldrai",
+            "domain": "research.meta.ai",
+            "highlight_kw": "Meta",
+            "summary_zh": "Meta 发布了 Muse Video 2 和 Muse Image 2，这是用于制作和编辑视频和图像的新模型。视频剪辑长达 30 秒，可以使用图像、视频或音频作为参考。",
+            "summary_en": "Meta released Muse Video 2 and Muse Image 2, new models for making and editing video and images. Video clips run up to 30 seconds and can use images, video, or audio as references."
+          },
+          {
+            "title_zh": "杰夫1.16",
+            "title_en": "Jev 1.16",
+            "read_time": "6 MIN READ",
+            "url": "https://typesafe.ai/blog/jev-1-16?utm_source=tldrai",
+            "domain": "typesafe.ai",
+            "highlight_kw": "Jev 1.16",
+            "summary_zh": "Jev 1.16 将提供长期支持。它将有 12 个月的弃用通知，并保证 24 个月的使用寿命。该模型将对所有用例进行严格的改进。 1.13 和 1.14 的弃用通知将于下个月发布。 Jev 明年将扩展到美国以外的地区。",
+            "summary_en": "Jev 1.16 will feature long-term support. It will have a 12-month deprecation notice, with a guaranteed lifespan of 24 months. The model will be a strict improvement for all use cases. Deprecation notices for 1.13 and 1.14 will be issued next month. Jev will expand to regions beyond the US next year."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "谎言、该死的谎言和人工智能基准",
+            "title_en": "Lies, Damned Lies, and AI Benchmarks",
+            "read_time": "32 MIN READ",
+            "url": "https://hamel.dev/blog/posts/benchmarks/index.html?utm_source=tldrai",
+            "domain": "hamel.dev",
+            "highlight_kw": "Lies",
+            "summary_zh": "公共人工智能基准对人工智能支出以及公众对谁在人工智能竞赛中领先的看法有着巨大的影响。然而，研究人员不断发现流行基准中的严重缺陷。基准总会有缺陷，但有几个因素会促使人工智能基准故意误导。切勿依赖单一第三方基准分数进行决策，尤其是在比较性能接近的模型时。查看数据仍然是人工智能领域投资回报率最高的活动。",
+            "summary_en": "Public AI benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. However, researchers keep finding serious flaws in popular benchmarks. Benchmarks will always have flaws, but there are several factors incentivizing AI benchmarks to be intentionally misleading. Never rely on a single third-party benchmark score for decision-making, especially when comparing models that are close in performance. Looking at the data continues to be the highest ROI activity in AI."
+          },
+          {
+            "title_zh": "测试数学推理扩展的极限",
+            "title_en": "Testing the Limits of Inference Scaling for Mathematics",
+            "read_time": "17 MIN READ",
+            "url": "https://epoch.ai/publications/inference-scaling-research-mathematics?utm_source=tldrai",
+            "domain": "epoch.ai",
+            "highlight_kw": "Testing",
+            "summary_zh": "Giving AI models bigger budgets kept paying off on hard, unsolved math problems in Epoch AI's experiment, which cost about $4.5 million. The gains held as runs got longer and more agents worked together. The models solved six problems with no previously published solution.",
+            "summary_en": "Giving AI models bigger budgets kept paying off on hard, unsolved math problems in Epoch AI's experiment, which cost about $4.5 million. The gains held as runs got longer and more agents worked together. The models solved six problems with no previously published solution."
+          },
+          {
+            "title_zh": "如何适应端到端扩展法则",
+            "title_en": "How to Fit End-to-End Scaling Laws",
+            "read_time": "26 MIN READ",
+            "url": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling/?utm_source=tldrai",
+            "domain": "sadhikamalladi.github.io",
+            "highlight_kw": "How",
+            "summary_zh": "代码和数学上的预训练、SFT 和可验证 RL 遵循与单独预训练相同的 IsoFLOP 缩放法则。一旦包含后训练，单独调整预训练交叉熵的基本模型的大小并不是最理想的。训练前和训练后需要共同确定规模。",
+            "summary_en": "Pretraining, SFT, and verifiable RL on code and math obey the same IsoFLOP scaling laws as pretraining alone. Sizing a base model for pretraining cross-entropy alone is suboptimal once post-training is included. Pretraining and post-training need to be sized jointly."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "Gemini Live 1 和 Gemini Live Duplex 1",
+            "title_en": "Gemini Live 1 and Gemini Live Duplex 1",
+            "read_time": "7 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Gemini Live",
+            "summary_zh": "Google released Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video conversations. Duplex 1 can see, listen, and talk at the same time, and it debuts at #1 on the Artificial Analysis Speech-to-Speech Index.",
+            "summary_en": "Google released Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video conversations. Duplex 1 can see, listen, and talk at the same time, and it debuts at #1 on the Artificial Analysis Speech-to-Speech Index."
+          },
+          {
+            "title_zh": "SGLang-Omni",
+            "title_en": "SGLang-Omni",
+            "read_time": "WEBSITE",
+            "url": "https://sgl-project.github.io/sglang-omni/?utm_source=tldrai",
+            "domain": "sgl-project.github.io",
+            "highlight_kw": "SGLang-Omni",
+            "summary_zh": "SGLang-Omni is a model server that can transcribe audio, generate speech, and serve models that accept audio, images, and video through OpenAI-compatible APIs. It can stream transcripts and speech as they are generated. SGLang-Omni supports CUDA, Apple Silicon, Ascend NPU, Intel XPU, Intel CPU, and MUSA. Model support varies by platform.",
+            "summary_en": "SGLang-Omni is a model server that can transcribe audio, generate speech, and serve models that accept audio, images, and video through OpenAI-compatible APIs. It can stream transcripts and speech as they are generated. SGLang-Omni supports CUDA, Apple Silicon, Ascend NPU, Intel XPU, Intel CPU, and MUSA. Model support varies by platform."
+          },
+          {
+            "title_zh": "分词器 v1.0.0：更快。正确的。到处",
+            "title_en": "tokenizers v1.0.0: Faster. Correct. Everywhere",
+            "read_time": "20 MIN READ",
+            "url": "https://huggingface.co/blog/tokenizers-v1-release?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "Faster. Correct.",
+            "summary_zh": "Hugging Face 的 tokenizers 库已达到 1.0 版，运行速度比上一个稳定版本快 50 倍。在 99.99% 的情况下，它会生成与以前相同的令牌 ID。它可以在 Python、Rust 和 JavaScript 中运行，并且新的 WebAssembly 版本可以在浏览器中运行。",
+            "summary_en": "Hugging Face's tokenizers library reached version 1.0, running up to 50x faster than its last stable release. It produces the same token IDs as before in 99.99% of cases. It works in Python, Rust, and JavaScript, and a new WebAssembly version runs in browsers."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "这么多的爬行都被浪费了。我们研究了如何让它变得更聪明。",
+            "title_en": "So much crawling goes to waste. We looked at how to make it smarter.",
+            "read_time": "13 MIN READ",
+            "url": "https://blog.cloudflare.com/crawler-waste-freshness?utm_source=tldrai",
+            "domain": "blog.cloudflare.com",
+            "highlight_kw": "So",
+            "summary_zh": "Cloudflare 的研究强调，32% 的爬虫请求是多余的，通常会获取未更改的内容，从而导致不必要的服务器压力和资源浪费。搜索爬虫尤其会导致此问题，因为它经常重新访问页面以更新索引，但缺乏对内容更改的事先了解。建议的补救措施包括利用 Cloudflare 的网络洞察力来通知爬虫内容更改，从而减少冗余请求并确保更新的结果。",
+            "summary_en": "Cloudflare's research highlights that 32% of crawler requests are redundant, often fetching unchanged content, causing unnecessary server strain and wasted resources. Search crawlers particularly contribute to this issue by frequently revisiting pages to update indexes but lack prior knowledge of content changes. Proposed remedies include utilizing Cloudflare's network insights to inform crawlers of content changes, thereby reducing redundant requests and ensuring fresher results."
+          },
+          {
+            "title_zh": "Cognition 正在收购 Zellic 和 V12",
+            "title_en": "Cognition is acquiring Zellic and V12",
+            "read_time": "2 MIN READ",
+            "url": "https://cognition.com/blog/zellic-joining-cognition?utm_source=tldrai",
+            "domain": "cognition.com",
+            "highlight_kw": "Cognition",
+            "summary_zh": "Cognition 收购了 Zellic 和 V12，以增强公司的网络安全解决方案。 Zellic 以其顶级黑客团队而闻名，带来了加密安全方面的专业知识，并取得了重大发现，例如 Telegram 和 Signal 中的远程代码执行错误。 V12 由 Zellic 的 DARPA 研究开发而来，提供强大的自主漏洞研究能力，为 Devin Security 和 Red Teaming 等未来的安全服务提供支持。",
+            "summary_en": "Cognition acquires Zellic and V12 to enhance cybersecurity solutions for companies. Zellic, known for its team of top competitive hackers, brings expertise in crypto security and has made significant discoveries, like remote code execution bugs in Telegram and Signal. V12, developed from Zellic's DARPA research, offers strong autonomous vulnerability research capabilities, powering future security services like Devin Security and Red Teaming."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "让用户使用他们的 Claude 帐户注册并连接到您的插件",
+            "title_en": "Let users sign up and connect to your plugin with their Claude account",
+            "read_time": "3 MIN READ",
+            "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account?utm_source=tldrai",
+            "domain": "claude.com",
+            "highlight_kw": "Let",
+            "summary_zh": "Claude 用户现在可以使用其 Claude 帐户注册或登录支持的插件。",
+            "summary_en": "Claude users can now sign up or sign in to supported plugins with their Claude accounts."
+          },
+          {
+            "title_zh": "与 Angie Jones 一起构建 AI 代理",
+            "title_en": "Building AI agents with Angie Jones",
+            "read_time": "10 MIN READ",
+            "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones?utm_source=tldrai",
+            "domain": "newsletter.pragmaticengineer.com",
+            "highlight_kw": "Building AI",
+            "summary_zh": "Agentic AI 副总裁 Angie Jones 讨论了为什么 Block 的 AI 采用几乎不会影响运输速度，并提供了提高 AI 代理效用的策略。",
+            "summary_en": "Angie Jones, VP at Agentic AI, discusses why AI adoption at Block barely impacted shipping speed and offers strategies for improving AI agent utility."
+          },
+          {
+            "title_zh": "Figma 的 AI Agent 现已在 Slack 中可用",
+            "title_en": "Figma's AI Agent Is Now Available in Slack",
+            "read_time": "1 MIN READ",
+            "url": "https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack&amp;utm_source=tldrai",
+            "domain": "figma.com",
+            "highlight_kw": "Figma",
+            "summary_zh": "团队可以在 Slack 频道或线程中提及 @Figma，以将反馈应用于现有设计，从讨论中生成交互式原型，并将对话转化为 FigJam 板，使用消息和附件作为上下文来总结决策和后续步骤。",
+            "summary_en": "Teams can mention @Figma in Slack channels or threads to apply feedback to existing designs, generate interactive prototypes from discussions, and turn conversations into FigJam boards summarizing decisions and next steps using messages and attachments as context."
+          },
+          {
+            "title_zh": "重新思考克劳德代码最佳实践",
+            "title_en": "Rethinking Claude Code best practices",
+            "read_time": "36 MIN READ",
+            "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/?utm_source=tldrai",
+            "domain": "claude.dev",
+            "highlight_kw": "Rethinking Claude",
+            "summary_zh": "克劳德代码最佳实践已从提示转移到设置。",
+            "summary_en": "Claude Code best practices have moved from the prompt to the setup."
+          },
+          {
+            "title_zh": "推进 Claude 的 Microsoft 365",
+            "title_en": "Advancing Claude for Microsoft 365",
+            "read_time": "3 MIN READ",
+            "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise?utm_source=tldrai",
+            "domain": "claude.com",
+            "highlight_kw": "Advancing Claude",
+            "summary_zh": "Claude for Microsoft 365 现在与 Outlook、Excel、PowerPoint 和 Word 集成，改进了电子邮件草稿、会议管理和文档修订。",
+            "summary_en": "Claude for Microsoft 365 now integrates with Outlook, alongside Excel, PowerPoint, and Word, improving email drafts, meeting management, and document redlining."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-16': {
     "date": "2026-12-16",
     "weekday": "WED · 周三",
