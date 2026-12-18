@@ -56,6 +56,190 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-18': {
+    "date": "2026-12-18",
+    "weekday": "FRI · 周五",
+    "issueNo": "VOL. 2026.12.18",
+    "headline_zh": "Mistral 5 🚀、Inkling Interaction 👀、工程困惑🧑‍💻",
+    "headline_en": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "Mistral 5. 纳米和闪存",
+            "title_en": "Mistral 5. Nano and Flash",
+            "read_time": "8 MIN READ",
+            "url": "https://mistral.ai/news/mistral-5/?utm_source=tldrai",
+            "domain": "mistral.ai",
+            "highlight_kw": "Mistral 5.",
+            "summary_zh": "Mistral 发布了 Mistral 5 Nano 和 Mistral 5 Flash 的预览版，这是与 Nvidia 开发的两款开放重量模型。 Flash 在人工智能分析指数上的得分为 40.4，每百万个输入代币的成本为 0.21 美元，每百万个输出代币的成本为 0.60 美元。",
+            "summary_en": "Mistral has released previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models developed with Nvidia. Flash scores 40.4 on the Artificial Analysis Intelligence Index and costs $0.21 per million input tokens and $0.60 per million output tokens."
+          },
+          {
+            "title_zh": "暗示互动",
+            "title_en": "Inkling Interaction",
+            "read_time": "12 MIN READ",
+            "url": "https://thinkingmachines.ai/news/inkling-interaction/?utm_source=tldrai",
+            "domain": "thinkingmachines.ai",
+            "highlight_kw": "Inkling Interaction",
+            "summary_zh": "Thinking Machines 的 Inkling Interaction 是一个实时模型，可以跟踪用户所看到、所说和所做的事情。它可以插话或保持安静，并且在继续听和说的同时运行后台任务。",
+            "summary_en": "Thinking Machines' Inkling Interaction is a real-time model that follows what a user is seeing, saying, and doing. It can interject or stay quiet, and it runs background tasks while it keeps listening and speaking."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "Neon 与 Opus：我们测量了基准无法告诉您的内容",
+            "title_en": "Neon vs Opus: we measured what benchmarks can't tell you",
+            "read_time": "10 MIN READ",
+            "url": "https://devin.ai/blog/neon-vs-opus?utm_source=tldrai",
+            "domain": "devin.ai",
+            "highlight_kw": "Neon",
+            "summary_zh": "Devin 将 Google 的 Gemini 4 Neon 集成到其工具中，尽管编码基准分数相似，但与 Opus 5.5 相比，显示出更好的用户体验。 Neon 会议通过强调保持在范围内并克服阻碍，提高了任务完成率，减少了用户的挫败感，并减少了范围超出范围的投诉。尽管 Opus 在验证和 UI 工作方面表现出色，但 Neon 的通信和进度跟踪使其更适合异步工作流程，指出未来优先考虑 UX 的多模型架构。",
+            "summary_en": "Devin integrated Google's Gemini 4 Neon into its harness, showing better user experience compared to Opus 5.5 despite similar coding benchmark scores. Neon sessions showed improved task completion, reduced user frustration, and fewer scope overreach complaints by emphasizing staying in scope and working through blockers. Though Opus excels in verification and UI work, Neon's communication and progress tracking make it a better fit for asynchronous workflows, pointing to future multi-model architectures prioritizing UX."
+          },
+          {
+            "title_zh": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
+            "title_en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+            "read_time": "15 MIN READ",
+            "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "Mapping",
+            "summary_zh": "交互式 Rolodex 列出了参与人工智能评估的 72 个组织，详细介绍了他们的专业知识、评估历史和模型的访问权限。嵌入式访问仍然集中在 Anthropic 和 OpenAI 等开发商身上，主要使美国和英国的公司受益。开放权重模型和公共基准有助于更广泛的第三方评估，加强对各种风险和背景的审查和安全评估。",
+            "summary_en": "An interactive Rolodex lists 72 organizations involved in AI evaluation, detailing their expertise, evaluation history, and access to models. Embedded access remains concentrated among developers like Anthropic and OpenAI, primarily benefiting firms in the US and UK. Open-weight models and public benchmarks facilitate broader third-party assessments, enhancing scrutiny and safety evaluations across various risks and contexts."
+          },
+          {
+            "title_zh": "代理拉取请求合并后会发生什么",
+            "title_en": "What happens after an agent pull request merges",
+            "read_time": "22 MIN READ",
+            "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges?utm_source=tldrai",
+            "domain": "siddhantkhare.com",
+            "highlight_kw": "What",
+            "summary_zh": "代理拉取请求的修复频率比人工拉取请求更频繁，代理拉取请求中有 13.7% 是错误合并，而人工拉取请求为 7%。这种差异主要是由于大小造成的，因为 29% 的代理拉取请求涉及超过 500 行，而人类的这一比例为 15%。尽管只有三分之一的代理拉取请求经过了人工审查，这对减少缺陷没有显着影响，但通过 CI 检查确实略微降低了修复更改的频率。",
+            "summary_en": "Agent pull requests were fixed more frequently than human ones, with 13.7% of agent pull requests being bad merges versus 7% for human pull requests. This disparity is largely due to size, as 29% of agent pull requests involved over 500 lines compared to 15% for humans. Despite only a third of agent pull requests undergoing human review, it had no significant impact on reducing defects, but passing CI checks did slightly reduce the frequency of fixing changes."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "工程困惑",
+            "title_en": "Perplexity for Engineering",
+            "read_time": "6 MIN READ",
+            "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering?utm_source=tldrai",
+            "domain": "perplexity.ai",
+            "highlight_kw": "Perplexity",
+            "summary_zh": "Perplexity 推出了 Perplexity for Engineering，这是一种跨本地计算机、远程服务器和云工作的编码代理。",
+            "summary_en": "Perplexity launched Perplexity for Engineering, a coding agent that works across local machines, remote servers, and the cloud."
+          },
+          {
+            "title_zh": "Meta 的 Muse 实时语音",
+            "title_en": "Meta's Muse Realtime Voice",
+            "read_time": "2 MIN READ",
+            "url": "https://research.meta.ai/blog/muse-realtime-voice?utm_source=tldrai",
+            "domain": "research.meta.ai",
+            "highlight_kw": "Meta",
+            "summary_zh": "Meta 发布了 Muse Realtime Voice，这是一种用于构建语音代理的语音到语音模型。当 Muse 文本模型或开发人员自己的代理在后台处理工作时，它可以让对话继续进行。",
+            "summary_en": "Meta released Muse Realtime Voice, a speech-to-speech model for building voice agents. It keeps the conversation going while a Muse text model or the developer's own agent handles work in the background."
+          },
+          {
+            "title_zh": "SmolSwarm：通过自我蒸馏学习协作",
+            "title_en": "SmolSwarm: learning to collaborate through self-distillation",
+            "read_time": "12 MIN READ",
+            "url": "https://huggingface.co/blog/smolswarm?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "SmolSwarm",
+            "summary_zh": "SmolSwarm 是 Hugging Face 的一个开放配方，用于训练 AI 代理通过共享留言板进行协作。它根据自己成功的团队合作成绩单对 Qwen3.5-9B 进行了微调。",
+            "summary_en": "SmolSwarm is an open recipe from Hugging Face for training AI agents to collaborate through a shared message board. It fine-tunes Qwen3.5-9B on transcripts of its own successful teamwork."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "Grok 1.7T 处于 RL 状态",
+            "title_en": "Grok 1.7T is in RL",
+            "read_time": "1 MIN READ",
+            "url": "https://x.com/elonmusk/status/2133743338071212488?utm_source=tldrai",
+            "domain": "x.com",
+            "highlight_kw": "Grok 1.7T",
+            "summary_zh": "Grok 4.8 将于下周发布，与 Grok 4.7 相比有重大改进。 Grok 4.9 将在三四个星期后发布，所有迹象都表明它会很强大。下一个模型将在平安夜开始训练。将从一开始就使用 Grok 4.9 的上下文长度的两倍进行训练。",
+            "summary_en": "Grok 4.8 will be released next week with major improvements over Grok 4.7. Grok 4.9 will be released in three or four weeks, and all signs suggest it will be strong. The next model will start training on Christmas Eve. It will be trained from the beginning with double the context length of Grok 4.9."
+          },
+          {
+            "title_zh": "克劳德猜想",
+            "title_en": "Claude Conjectures",
+            "read_time": "10 MIN READ",
+            "url": "https://www.anthropic.com/conjectures?utm_source=tldrai",
+            "domain": "anthropic.com",
+            "highlight_kw": "Claude Conjectures",
+            "summary_zh": "Anthropic 出版了《克劳德猜想》，这是克劳德特工团队在公共基因组数据中发现的数百个生物学想法的开放目录。每个想法都有强有力的证据支持，仍有待实验证实。",
+            "summary_en": "Anthropic published Claude Conjectures, an open catalog of several hundred biology ideas that teams of Claude agents found in public genomics data. Each idea has strong supporting evidence and still awaits confirmation by experiment."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "打造属于您的音频模型：Signature 模型简介",
+            "title_en": "Make an audio model yours: Introducing Signature Models",
+            "read_time": "7 MIN READ",
+            "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models?utm_source=tldrai",
+            "domain": "stability.ai",
+            "highlight_kw": "Make",
+            "summary_zh": "可以使用音乐剪辑或声音效果作为参考来训练不同风格的签名模型。",
+            "summary_en": "Signature models can be trained on distinct styles using music clips or sound effects as reference."
+          },
+          {
+            "title_zh": "谷歌准备了双子座氦气和反重力剂菜单",
+            "title_en": "Google prepares Gemini Helium and Antigravity Agents menu",
+            "read_time": "3 MIN READ",
+            "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/?utm_source=tldrai",
+            "domain": "testingcatalog.com",
+            "highlight_kw": "Google",
+            "summary_zh": "谷歌的反重力构建揭示了一种具有“中等”推理能力的新氦模型，但其发布仍不确定。",
+            "summary_en": "Google's Antigravity build reveals a new Helium model with a \"Medium\" reasoning effort, but its release remains uncertain."
+          },
+          {
+            "title_zh": "Salesforce 首次在人工分析决策指数 v2.1 上排名第一，Koa Decisions（预览版）得分 81",
+            "title_en": "Salesforce has debuted at #1 on the Artificial Analysis Decision Index v2.1, with Koa Decisions (Preview) scoring 81",
+            "read_time": "3 MIN READ",
+            "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview?utm_source=tldrai",
+            "domain": "artificialanalysis.ai",
+            "highlight_kw": "Salesforce",
+            "summary_zh": "Koa Decisions 是一种专有决策模型，可通过 Salesforce 的 Agentforce Labs API 在预览版上访问。",
+            "summary_en": "Koa Decisions is a proprietary decision model accessible through Salesforce's Agentforce Labs API on a preview basis."
+          },
+          {
+            "title_zh": "Claude 为更多应用和语言带来语音功能",
+            "title_en": "Claude Brings Voice to More Apps and Languages",
+            "read_time": "3 MIN READ",
+            "url": "https://claude.com/resources/articles/talk-instead-of-type?utm_source=tldrai",
+            "domain": "claude.com",
+            "highlight_kw": "Claude Brings",
+            "summary_zh": "克劳德的桌面应用程序现在具有快速写入功能，这是一项测试版功能，可以对几乎任何应用程序或网站进行口述。",
+            "summary_en": "Claude's desktop app now has quick write, a beta feature for dictating into almost any app or website."
+          },
+          {
+            "title_zh": "Hermes Mobile 让您可以通过手机控制您的 Hermes 代理，无论它是在您的 PC、笔记本电脑还是在 Hermes 云中运行",
+            "title_en": "Hermes Mobile lets you control your Hermes agent from your phone, whether it runs on your PC, laptop, or in Hermes Cloud",
+            "read_time": "2 MIN READ",
+            "url": "https://hermesagent.com/mobile?utm_source=tldrai",
+            "domain": "hermesagent.com",
+            "highlight_kw": "Hermes Mobile",
+            "summary_zh": "Hermes Mobile 允许用户通过手机与开源 Hermes 代理聊天，以进行研究、编写、编码和自动化。",
+            "summary_en": "Hermes Mobile lets users chat with their open-source Hermes agent from a phone to research, write, code, and automate."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-17': {
     "date": "2026-12-17",
     "weekday": "THU · 周四",
