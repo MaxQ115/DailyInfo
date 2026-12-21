@@ -56,6 +56,200 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-21': {
+    "date": "2026-12-21",
+    "weekday": "MON · 周一",
+    "issueNo": "VOL. 2026.12.21",
+    "headline_zh": "Gemini Helium ⚡、Muse Glimmer 1.5 💻、GPT-Live-1.2 🎥",
+    "headline_en": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "双子座氦气",
+            "title_en": "Gemini Helium",
+            "read_time": "7 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Gemini Helium",
+            "summary_zh": "谷歌发布了 Gemini Helium，这是一种快速、低成本的模型，专为大容量工作负载、编码和多步骤任务而构建。它在最高思维设置的人工智能分析智能指数上得分为 55，与 Opus 5.5 持平。",
+            "summary_en": "Google has released Gemini Helium, a fast, low-cost model built for high-volume workloads, coding, and multi-step tasks. It scored 55 on the Artificial Analysis Intelligence Index at its highest thinking setting, tying Opus 5.5."
+          },
+          {
+            "title_zh": "Meta 的缪斯微光 1.5",
+            "title_en": "Meta's Muse Glimmer 1.5",
+            "read_time": "4 MIN READ",
+            "url": "https://research.meta.ai/blog/muse-glimmer-1-5?utm_source=tldrai",
+            "domain": "research.meta.ai",
+            "highlight_kw": "Meta",
+            "summary_zh": "Muse Glimmer 1.5 是一个开放的 300 亿参数模型，用于在单个消费级 GPU 上运行的编码和代理任务。 Meta 称其为同类规模中可本地运行的最佳模型。该公司还开源了 muse-inference，这是一种在 Mac 或 PC 上运行模型的引擎。",
+            "summary_en": "Muse Glimmer 1.5 is an open 30-billion-parameter model for coding and agent tasks that runs on a single consumer GPU. Meta calls it the best model of its size that can run locally. The company has also open-sourced muse-inference, an engine for running the model on a Mac or PC."
+          },
+          {
+            "title_zh": "带全双工视频的 GPT-Live-1.2",
+            "title_en": "GPT-Live-1.2 with Full-Duplex Video",
+            "read_time": "7 MIN READ",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "GPT-Live-1.2",
+            "summary_zh": "GPT-Live-1.2 是 OpenAI 的语音模型，可以通过摄像头或共享屏幕同时听、说和看。它在五个视频基准测试中的四个上匹配或击败了所有其他测试模型。",
+            "summary_en": "GPT-Live-1.2 is a voice model from OpenAI that can listen, speak, and see through a camera or shared screen at the same time. It matched or beat every other tested model on four of five video benchmarks."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "惨痛的教训依然在我们身上",
+            "title_en": "The bitter lesson is still upon us",
+            "read_time": "42 MIN READ",
+            "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/?utm_source=tldrai",
+            "domain": "plicara.ai",
+            "highlight_kw": "The",
+            "summary_zh": "目前的工程努力的保质期非常短，而惨痛的教训又使保质期不断缩短。通用性是有回报的，因为没有人知道技术的发展方向。大量投资于前沿的专业系统几乎毫无意义。稳定只有在发生之后才会显现，目前还没有迹象表明该技术已经稳定。",
+            "summary_en": "The shelf life of current engineering efforts is very short, and the bitter lesson keeps cutting it shorter. Generality pays off because nobody knows where the technology is heading. Investing heavily in specialized systems at the frontier is close to pointless. Stabilization only shows after it has happened, and there are no signs that the technology has stabilized yet."
+          },
+          {
+            "title_zh": "OpenAI 如何在 ChatGPT 内构建流式智能 UI",
+            "title_en": "How OpenAI built streamed Intelligent UI inside ChatGPT",
+            "read_time": "18 MIN READ",
+            "url": "https://openai.com/index/how-we-built-intelligent-ui/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "How OpenAI",
+            "summary_zh": "OpenAI 构建了智能 UI，以便 ChatGPT 可以通过专为该答案设计的界面进行回答，而 Markdown 被证明仅限于文本，而内联 HTML 被证明生成速度太慢，并且在移动应用程序中很尴尬。该模型由 JSX 中的低级组件组成每个接口，通过 JavaScript 进行交互，新的服务器端编译器、客户端运行时和平台本机渲染器将其转换为在编写时流式传输的答案。",
+            "summary_en": "OpenAI built Intelligent UI so ChatGPT can answer with an interface designed for that answer, after Markdown proved limited to text and inline HTML proved too slow to generate and awkward inside mobile apps. The model composes each interface from low-level components in JSX, with interactivity through JavaScript, and a new server-side compiler, client runtime, and platform-native renderers turn it into an answer that streams as it is written."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "Mistral 5 架构笔记",
+            "title_en": "Mistral 5 Architecture Notes",
+            "read_time": "8 MIN READ",
+            "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html?utm_source=tldrai",
+            "domain": "sebastianraschka.com",
+            "highlight_kw": "Mistral",
+            "summary_zh": "Mistral 在其新的 Mistral 5 系列中发布了两个型号：Mistral 5 Flash (422B-A24B) 和较小的 Mistral 5 Nano (95B-A7B)。这两种架构类似于 Nemotron 3.5 Super VL，但有一些有趣的调整，这是有意义的，因为 Mistral 和 Nvidia 的 Nemotron 团队一起预训练了模型。这篇文章探讨了模型架构并测试了它们的性能。",
+            "summary_en": "Mistral has released two models in its new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B). The two architectures are similar to Nemotron 3.5 Super VL, but with a few interesting tweaks, which makes sense as Mistral and Nvidia's Nemotron team pretrained the models together. This post explores the model architectures and tests their performance."
+          },
+          {
+            "title_zh": "Nemotron-Labs Cascade-3",
+            "title_en": "Nemotron-Labs Cascade-3",
+            "read_time": "1 MIN READ",
+            "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/?utm_source=tldrai",
+            "domain": "research.nvidia.com",
+            "highlight_kw": "Nemotron-Labs Cascade-3",
+            "summary_zh": "Nemotron-Labs Cascade-3 是 Nvidia 为增强编码代理而构建的开放式 300 亿参数模型。 Nvidia 对它进行了近 100 万个编码环境和任务的培训，从软件工程到网络安全。",
+            "summary_en": "Nemotron-Labs Cascade-3 is an open 30-billion-parameter model from Nvidia built to power coding agents. Nvidia trained it on nearly 1 million coding environments and tasks, from software engineering to cybersecurity."
+          },
+          {
+            "title_zh": "TinkerBench：测量微调任务上代理的性能",
+            "title_en": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+            "read_time": "4 MIN READ",
+            "url": "https://thinkingmachines.ai/news/tinkerbench/?utm_source=tldrai",
+            "domain": "thinkingmachines.ai",
+            "highlight_kw": "TinkerBench",
+            "summary_zh": "在 Thinking Machines 的新 TinkerBench 上，最好的人工智能代理对小型模型进行了微调，将任务性能平均提高了 30%。经过微调的模型只需前沿模型运行成本的 1% 即可完成任务。",
+            "summary_en": "On Thinking Machines' new TinkerBench, the best AI agents fine-tuned small models to improve task performance by 30% on average. The fine-tuned models complete the task at just 1% of a frontier model's running cost."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "扩大对人工智能研究的保障",
+            "title_en": "Expanding our safeguards on AI research",
+            "read_time": "11 MIN READ",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research?utm_source=tldrai",
+            "domain": "anthropic.com",
+            "highlight_kw": "Expanding",
+            "summary_zh": "Anthropic 计划扩大对使用 Claude 进行人工智能研究的保障措施。它将从下一个 Opus 模型开始阻止预训练研究。该措施旨在防止模型的发展大幅超出 Claude Opus 5.5 的能力。此次更改不会针对法学硕士以外的模型上的编码和机器学习工作，并且任何块都将对用户可见。应用阻止后，用户将能够继续对早期 Claude 模型进行阻止的工作。",
+            "summary_en": "Anthropic plans to expand safeguards on the use of Claude for AI research. It will block research on pretraining starting with its next Opus model. The measure is designed to keep models from advancing substantially beyond the capabilities of Claude Opus 5.5. The change will not target coding and machine-learning work on models other than LLMs, and any blocks will be visible to the user. Users will be able to continue blocked work on earlier Claude models when blocks are applied."
+          },
+          {
+            "title_zh": "发现传播的风险",
+            "title_en": "The Risk of Discoveries Spreading",
+            "read_time": "30 MIN READ",
+            "url": "https://urlahmed.com/2026/12/21/the-risk-of-discoveries-spreading/?utm_source=tldrai",
+            "domain": "urlahmed.com",
+            "highlight_kw": "The Risk",
+            "summary_zh": "Anthropic 声称，由于存在发现传播的风险，它正在限制使用 Claude 进行预训练研究。几代科学家付出了非凡的努力，才使得早上发表的结果能够在下午在半个地球上得到应用。世界上大部分数字基础设施都是由人们为他人建造的公共产品。克劳德本身的存在归功于发现的传播。",
+            "summary_en": "Anthropic claims it is restricting the use of Claude for pre-training research due to the risk of discoveries spreading. Generations of scientists have gone to extraordinary lengths to make it possible for a result published in the morning to be put to use halfway around the world by the afternoon. Much of the world's digital infrastructure consists of public goods built by people for other people. Claude itself owes its existence to discoveries spreading."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "Claude 代码的自托管代理代理",
+            "title_en": "Self-Hosted Agent Proxy for Claude Code",
+            "read_time": "1 MIN READ",
+            "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code?utm_source=tldrai",
+            "domain": "claude.com",
+            "highlight_kw": "Self-Hosted Agent",
+            "summary_zh": "Anthropic 的新代理代理允许自托管的 Claude Code 会话在不持有凭据的情况下访问内部服务，仅将它们添加到批准的请求中。",
+            "summary_en": "Anthropic's new Agent Proxy lets self-hosted Claude Code sessions reach internal services without holding credentials, adding them only to approved requests."
+          },
+          {
+            "title_zh": "Birch 和 Swinnerton-Dyer 对于 ℚ 上的椭圆曲线的秩猜想",
+            "title_en": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over ℚ",
+            "read_time": "1 MIN READ",
+            "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "The",
+            "summary_zh": "OpenAI 已经证明，对于每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E,s) 在 1 处消失的阶数。",
+            "summary_en": "OpenAI has proved that for every elliptic curve E/Q, the rank of E(Q) equals the order of vanishing of L(E,s) at 1."
+          },
+          {
+            "title_zh": "你认为奇点会是什么样子？",
+            "title_en": "What Did You Think the Singularity Would Look Like?",
+            "read_time": "32 MIN READ",
+            "url": "https://www.conspicuouscognition.com/p/what-did-you-think-the-singularity?utm_source=tldrai",
+            "domain": "conspicuouscognition.com",
+            "highlight_kw": "What Did",
+            "summary_zh": "当穿越一系列边界、障碍和限制时，奇点就会到来。",
+            "summary_en": "The singularity will arrive as the traversal of a series of frontiers, barriers, and limits."
+          },
+          {
+            "title_zh": "OpenAI 在研究人员发生冲突后扭转了夏季安全调整",
+            "title_en": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+            "read_time": "5 MIN READ",
+            "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=WFjcnA&amp;reflink=desktopwebshare_permalink&amp;utm_source=tldrai",
+            "domain": "wsj.com",
+            "highlight_kw": "OpenAI Reverses",
+            "summary_zh": "OpenAI 首席研究官 Mark Chen 将恢复对公司安全团队的直接监督，这与今年夏天早些时候做出的决定相反。",
+            "summary_en": "OpenAI's chief research officer, Mark Chen, will resume direct oversight of the company's safety teams, in a reversal of a decision made earlier in the summer."
+          },
+          {
+            "title_zh": "奇点指数",
+            "title_en": "Singularity Index",
+            "read_time": "WEBSITE",
+            "url": "https://singularity-index.org/?utm_source=tldrai",
+            "domain": "singularity-index.org",
+            "highlight_kw": "Singularity Index",
+            "summary_zh": "奇点指数是一个旨在捕获跟踪我们在奇点过程中的进展的统计数据的网站。",
+            "summary_en": "The Singularity Index is a website that aims to capture the statistics that track our progress in the singularity process."
+          },
+          {
+            "title_zh": "Neel Nanda 今天从 Google 辞职",
+            "title_en": "Neel Nanda resigned from Google today",
+            "read_time": "5 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2134011578966216936.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "Neel Nanda",
+            "summary_zh": "Nanda 运行了可解释性团队 3 年，他们认为该领域还没有走上及时解决人工智能安全或可解释性问题的轨道。",
+            "summary_en": "Nanda ran the interpretability team for 3 years, and they don't think that the field is on track to solve AI safety or interpretability in time."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-18': {
     "date": "2026-12-18",
     "weekday": "FRI · 周五",
