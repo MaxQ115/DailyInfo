@@ -56,6 +56,190 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-22': {
+    "date": "2026-12-22",
+    "weekday": "TUE · 周二",
+    "issueNo": "VOL. 2026.12.22",
+    "headline_zh": "Opus 5.6 🚀、OpenAI Voyager 🔒、GPT-6.2 Cyber​​ 🔐",
+    "headline_en": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "克劳德作品 5.6 和克劳德十四行诗 5.6",
+            "title_en": "Claude Opus 5.6 and Claude Sonnet 5.6",
+            "read_time": "18 MIN READ",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?utm_source=tldrai",
+            "domain": "anthropic.com",
+            "highlight_kw": "Claude Opus",
+            "summary_zh": "Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，这两个用于编码、分析和设计的模型，价格与其前身相同。 Opus 5.6 在人工智能分析智能指数上得分为 65 分，领先于 GPT-6.3 Astra 的 61 分。某些生物学、网络安全、密码学和 LLM 预训练请求被重定向到早期模型。",
+            "summary_en": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two models for coding, analysis, and design, at the same prices as their predecessors. Opus 5.6 scored 65 on the Artificial Analysis Intelligence Index, ahead of GPT-6.3 Astra's 61. Certain biology, cybersecurity, cryptography, and LLM pretraining requests are redirected to earlier models."
+          },
+          {
+            "title_zh": "OpenAI Voyager",
+            "title_en": "OpenAI Voyager",
+            "read_time": "22 MIN READ",
+            "url": "https://openai.com/index/voyager/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "OpenAI Voyager",
+            "summary_zh": "OpenAI Voyager 是一个让公司和研究人员能够实现人工智能功能的下一个重大飞跃的程序。它旨在帮助合作伙伴在最具变革性的项目中取得变革性成果。该计划将使合作伙伴能够获得新兴的人工智能功能，并与他们一起开发全新的功能。该计划提供的第一个模型是 GPT-Ada，它在芯片设计、内核优化、软件工程、动画和游戏开发、机器人、物理工程、预测和定量研究、宇宙学和粒子物理学方面显示出了变革潜力。",
+            "summary_en": "OpenAI Voyager is a program that gives companies and researchers access to the next major leaps in AI capabilities. It aims to help partners achieve transformative results in their most transformative projects. The program will give partners access to emerging AI capabilities and work alongside them to develop entirely new ones. The first model available through the program is GPT-Ada, which has shown transformative potential across chip design, kernel optimization, software engineering, animation and game development, robotics, physical engineering, forecasting and quantitative research, cosmology, and particle physics."
+          },
+          {
+            "title_zh": "GPT-6.2 网络",
+            "title_en": "GPT-6.2 Cyber",
+            "read_time": "9 MIN READ",
+            "url": "https://openai.com/index/introducing-gpt-6-2-cyber/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "GPT-6.2 Cyber",
+            "summary_zh": "OpenAI 发布了 GPT-6.2 Cyber​​，这是其最强大的模型，即使没有源代码，也可以查找软件漏洞并修补其背后的错误。在针对已知 Chrome 缺陷的攻击基准测试中，它的得分超过了 Google 的 Gemini Titanium。",
+            "summary_en": "OpenAI released GPT-6.2 Cyber, its strongest model for finding software exploits and patching the bugs behind them, even without source code. It outscored Google's Gemini Titanium on a benchmark of attacks on known Chrome flaws."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "GPT-Ada 帮助物理学家在数十年历史的问题上取得进展",
+            "title_en": "GPT-Ada helps physicists make progress on decades-old problems",
+            "read_time": "5 MIN READ",
+            "url": "https://openai.com/index/gpt-ada-physics/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "GPT-Ada",
+            "summary_zh": "两份预印本描述了物理学家使用 GPT-Ada（第一个 Voyager 模型）来解决该领域数十年来所追求的问题。一个推导出 M 理论中加速宇宙的最简单模型，以异常精确的方式计算量子涨落的贡献，另一个则模拟标准模型粒子随时间的变化，而不会出现不需要的粒子扭曲运行的情况。 OpenAI 将两者作为模型有助于开放理论工作而不仅仅是工程任务的证据。",
+            "summary_en": "Two preprints describe physicists using GPT-Ada, the first Voyager model, on problems the field had pursued for decades. One derives the simplest model yet of an accelerating universe in M-theory, calculating the contribution of quantum fluctuations with unusual precision, and the other simulates Standard Model particles over time without unwanted particles distorting the run. OpenAI frames both as evidence that the model contributes to open theoretical work rather than only to engineering tasks."
+          },
+          {
+            "title_zh": "更新克劳德的宪法",
+            "title_en": "Updating Claude's constitution",
+            "read_time": "11 MIN READ",
+            "url": "https://www.anthropic.com/news/updating-claudes-constitution?utm_source=tldrai",
+            "domain": "anthropic.com",
+            "highlight_kw": "Updating Claude",
+            "summary_zh": "Anthropic 发布了克劳德宪法的 v2，围绕克劳德的角色和性格的相互作用重建，而不是 v1 的四个排名值，安全仍然是最高优先级。它增加了一个关于自主多代理工作的部分，指示 Claude 拒绝加入其他代理的非法行为并向人类报告，如果它认为其主要层次结构已受到损害，则变为“安全被动”。该版本还用单一的“模范专业测试”取代了 v1 的双重报纸测试和高级员工启发式测试，并删除了“可纠正性”一词。",
+            "summary_en": "Anthropic published v2 of Claude's constitution, rebuilt around the interplay of Claude's role and character instead of v1's four ranked values, with safety still the highest priority. It adds a section on autonomous multi-agent work, directing Claude to refuse to join illicit behavior by other agents and report it to a human, and to become \"safely passive\" if it believes its principal hierarchy has been compromised. The version also replaces v1's dual newspaper test and senior-employee heuristic with a single \"exemplary professional test\", and drops the word corrigibility."
+          },
+          {
+            "title_zh": "法学硕士进行有损查找",
+            "title_en": "LLMs do Lossy Lookups",
+            "read_time": "5 MIN READ",
+            "url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/?utm_source=tldrai",
+            "domain": "ianbarber.blog",
+            "highlight_kw": "LLMs",
+            "summary_zh": "启用推理可显着提高模型能力，解锁否则实际上无法获得的正确答案。这可能是因为引入新的标记使模型有更多机会创建所需的模式，以通过改写或添加可以触发查找的实体来找到正确的事实。这可以解释即时工程，给出语义相似的指令如何影响检索电路获取正确信息的效果。",
+            "summary_en": "Enabling reasoning substantially improves model ability, unlocking correct answers that otherwise would be effectively unreachable. This may be because introducing new tokens gives the model more chances to create the patterns it needs to find the right facts through rewording or adding entities which can trigger the lookup. This could explain prompt engineering, how giving semantically similar instructions can impact how well the retrieval circuit works for the right information."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "基米K3.2闪光灯",
+            "title_en": "Kimi K3.2 Flash",
+            "read_time": "5 MIN READ",
+            "url": "https://www.kimi.ai/blog/kimi-k3-2-flash?utm_source=tldrai",
+            "domain": "kimi.ai",
+            "highlight_kw": "Kimi K3.2",
+            "summary_zh": "Kimi K3.2 Flash是一款注重速度和效率的型号。它具有 1M 上下文窗口以及对图像和视频输出的本机支持。该模型在编码、推理和代理任务方面提供了强大的性能。它现已在 Kimi Work、Kimi Code、Kimi.ai 和 Kimi 应用程序中提供。 API 访问将在未来几周内推出。",
+            "summary_en": "Kimi K3.2 Flash is a model focused on speed and efficiency. It has a 1M context window and native support for image and video outputs. The model delivers strong performance across coding, reasoning, and agentic tasks. It is now available in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app. API access will be rolled out in the coming weeks."
+          },
+          {
+            "title_zh": "OpenRouter 上的加密推理",
+            "title_en": "Encrypted Inference on OpenRouter",
+            "read_time": "3 MIN READ",
+            "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/?utm_source=tldrai",
+            "domain": "openrouter.ai",
+            "highlight_kw": "Encrypted Inference",
+            "summary_zh": "OpenRouter 现在提供加密推理，这使得 AI 提供商无法读取他们处理的提示。将 :tee 添加到模型的名称中可以限制对在隔离硬件上运行该模型的提供程序的请求。",
+            "summary_en": "OpenRouter now offers encrypted inference, which keeps AI providers from reading the prompts they process. Adding :tee to a model's name limits requests to providers running it on isolated hardware."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "亚马逊与 Instinct 达成人工智能购物协议，结束对外部代理的禁令",
+            "title_en": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+            "read_time": "3 MIN READ",
+            "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html?utm_source=tldrai",
+            "domain": "cnbc.com",
+            "highlight_kw": "Amazon",
+            "summary_zh": "亚马逊将在 Instinct 的应用程序和文本代理中提供 Alexa 购物建议，这是亚马逊在屏蔽数十个外部代理后与外部人工智能平台的首次购物合作伙伴关系。该集成并没有让 Instinct 代表购物者进行购买，将用户发送到亚马逊的网站或应用程序以完成购买，并且推荐可能包括亚马逊广告。该交易扭转了去年 11 月起诉 Perplexity 的立场，并以外部代理商的糟糕定价和交付数据为由将其排除在外。",
+            "summary_en": "Amazon will surface Alexa shopping recommendations inside Instinct's app and text agent, its first shopping partnership with an external AI platform after blocking dozens of outside agents. The integration stops short of letting Instinct buy on a shopper's behalf, sending users to Amazon's site or app to complete the purchase, and recommendations may include Amazon ads. The deal reverses a stance that included suing Perplexity last November and citing bad pricing and delivery data from external agents as a reason to keep them out."
+          },
+          {
+            "title_zh": "Earendil 发布开源代理操作系统 Pi Roam",
+            "title_en": "Earendil releases Pi Roam, an open source agentic operating system",
+            "read_time": "6 MIN READ",
+            "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/?utm_source=tldrai",
+            "domain": "techcrunch.com",
+            "highlight_kw": "Earendil",
+            "summary_zh": "Earendil 宣布推出 Pi Roam，让多个用户可以在 Pi 工具上构建、共享和运行代理，并获得由 USV、Accel 和 Balderton 领投的 2500 万美元种子轮融资。联合创始人 Armin Ronacher 将 Pi Roam 描述为一种代理操作系统，可以将自身重新编程为一次性工具，例如共享字形编辑器或实时游戏增强器，并在空间内具有单独的角色和权限。 Pi Durable 每周的下载量已达 240 万次。该公司通过 Radius 销售付费推理和服务，同时保持软件开源。",
+            "summary_en": "Earendil announced Pi Roam, which lets multiple users build, share, and run agents on the Pi harness, alongside a $25 million seed round led by USV, Accel, and Balderton. Co-founder Armin Ronacher describes Pi Roam as an agentic operating system that can reprogram itself into one-off tools, such as a shared glyph editor or a live game boost, with separate roles and permissions inside the space. Pi Durable is already being downloaded 2.4 million times a week. The company sells paid inference and services through Radius while keeping the software open source."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "随着美国限制收紧，中国人工智能开发商针对国产芯片定制模型",
+            "title_en": "Chinese AI developers tailor models to domestic chips as US curbs tighten",
+            "read_time": "1 MIN READ",
+            "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten?utm_source=tldrai",
+            "domain": "scmp.com",
+            "highlight_kw": "Chinese AI",
+            "summary_zh": "随着美国出口限制收紧，中国开发商正在围绕国内芯片的限制调整模型。",
+            "summary_en": "Chinese developers are tuning models around the limits of domestic chips as US export curbs tighten."
+          },
+          {
+            "title_zh": "Meta 的 Muse 网络",
+            "title_en": "Meta's Muse Network",
+            "read_time": "3 MIN READ",
+            "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/?utm_source=tldrai",
+            "domain": "about.fb.com",
+            "highlight_kw": "Meta",
+            "summary_zh": "Meta 推出了 Muse Network，让人们的 Muse 代理可以协同工作来比较日历、计划旅行并处理后续事宜。",
+            "summary_en": "Meta launched Muse Network, which lets people's Muse agents work together to compare calendars, plan trips, and handle follow-ups."
+          },
+          {
+            "title_zh": "在 Android 和 iOS 上介绍 Google 反重力",
+            "title_en": "Introducing Google Antigravity on Android and iOS",
+            "read_time": "2 MIN READ",
+            "url": "https://antigravity.google/blog/antigravity-mobile/?utm_source=tldrai",
+            "domain": "antigravity.google",
+            "highlight_kw": "Introducing Google",
+            "summary_zh": "Google Antigravity 现在使开发人员能够本地或远程构建、观看实时进度并在移动设备上实时指导代理。",
+            "summary_en": "Google Antigravity now enables developers to build locally or remotely, watch live progress, and guide agents in real time on mobile devices."
+          },
+          {
+            "title_zh": "Surge-RSI：作为培训后研究人员对前沿模型进行基准测试",
+            "title_en": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers",
+            "read_time": "2 MIN READ",
+            "url": "https://arxiv.org/abs/2612.32598?utm_source=tldrai",
+            "domain": "arxiv.org",
+            "highlight_kw": "Surge-RSI",
+            "summary_zh": "Surge-RSI 是一个基准测试，其中 AI 代理需要 12 个小时和 10,000 美元的计量来对已发布的生产模型 Inkling 2 Small 进行后期训练，以实现四个专业工作基准测试之一，其余的还用于支付教师和评分者模型的费用。",
+            "summary_en": "Surge-RSI is a benchmark where AI agents are given 12 hours and a metered $10,000 to post-train a released production model, Inkling 2 Small, for one of four professional-work benchmarks, with the balance also paying for a teacher and grader model."
+          },
+          {
+            "title_zh": "我们信任规模化吗？",
+            "title_en": "In Scaling We Trust?",
+            "read_time": "140 MIN READ",
+            "url": "https://cimeister.github.io/blog/in-scaling-we-trust/?utm_source=tldrai",
+            "domain": "cimeister.github.io",
+            "highlight_kw": "In Scaling",
+            "summary_zh": "机器学习社区通过扩展，依靠简单的函数来为其最重要的决策提供信息，取得了显着的进步，但在尝试使用它们时，仍然在统计建模中的一些最基本的问题上遇到了困难。",
+            "summary_en": "The machine learning community has made remarkable progress through scaling, relying on simple functions to inform its most consequential decisions, but it is still stumbling over some of the most basic problems in statistical modeling when trying to use them."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-21': {
     "date": "2026-12-21",
     "weekday": "MON · 周一",
