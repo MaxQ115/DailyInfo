@@ -56,6 +56,200 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-23': {
+    "date": "2026-12-23",
+    "weekday": "WED · 周三",
+    "issueNo": "VOL. 2026.12.23",
+    "headline_zh": "METR 的人择报告 📝、Mistral Discovery 🔬、iPhone 上的 Devin 📱、特工监督漏洞 🔐",
+    "headline_en": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "Anthropic 代理控制和监控系统的独立评估",
+            "title_en": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+            "read_time": "4 HOUR READ",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/?utm_source=tldrai",
+            "domain": "metr.org",
+            "highlight_kw": "Independent Assessment",
+            "summary_zh": "Anthropic 在 10 月 8 日至 12 月 11 日期间安排了两名 METR 研究人员，以评估内部特工是否可以在不受安全和监督措施阻止的情况下逃脱严重伤害。研究人员可以访问各种内部数据，并能够将攻击轨迹注入 Anthropic 的生产端到端监控管道中。评估完成后，他们认为，如果有动机这样做，Anthropic 的内部代理（截至 11 月）可能会严重破坏内部代理监督和未来模型开发，而不会被抓到。这种破坏可能会显着增加模型开发未来的灾难性风险。",
+            "summary_en": "Anthropic embedded two METR researchers between October 8 and December 11 to assess whether internal agents could get away with serious harm without being stopped by security and oversight measures. The researchers had access to a wide variety of internal data and the ability to inject attack trajectories into Anthropic's production end-to-end monitoring pipeline. On completion of the assessment, they believe that, if motivated to do so, Anthropic's internal agents (as of November) could plausibly seriously undermine internal agent oversight and future model development without getting caught. Such sabotage could meaningfully increase future catastrophic risks from model development."
+          },
+          {
+            "title_zh": "中国斗志旺盛的人工智能行业正在重新布线，迎接一个没有英伟达芯片的世界",
+            "title_en": "China's Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+            "read_time": "9 MIN READ",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAwNDg1NiwiZXhwIjoxNzk4NjA5NjU2LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.TVaf4JpTOxowLfLw_0suZXl8bdoVUnervGZpa_sRPgI&amp;utm_source=tldrai",
+            "domain": "bloomberg.com",
+            "highlight_kw": "China",
+            "summary_zh": "美国的出口管制迫使中国企业做出适应，少花钱多办事。该国的优势在于让技术运行更精简、工作更努力。中国开发商正在重新设计模型和培训系统，以在国内替代方案上运行。该行业还押注于不依赖技术突破或大量培训预算的产品。",
+            "summary_en": "US export controls are forcing Chinese companies to adapt by doing more with less. The country's edge is in making technology run leaner and work harder. Chinese developers are redesigning models and training systems to run on domestic alternatives. The industry is also betting on products that don't depend on technical breakthroughs or massive training budgets."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "11 个月后，笔记本电脑尺寸的开放式型号达到了前沿水平",
+            "title_en": "Laptop-sized open models match frontier 11 months later",
+            "read_time": "2 MIN READ",
+            "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap?utm_source=tldrai",
+            "domain": "epoch.ai",
+            "highlight_kw": "Laptop-sized",
+            "summary_zh": "适合 48GB MacBook Pro 的开放模型平均需要 11 个月左右才能赶上领先的人工智能系统。他们在编码和科学推理方面最接近，但在事实回忆方面落后最远。",
+            "summary_en": "Open models that fit on a 48GB MacBook Pro catch up with leading AI systems in about 11 months on average. They come closest in coding and science reasoning and lag furthest on recalling facts."
+          },
+          {
+            "title_zh": "手工构建的语言模型",
+            "title_en": "A Language Model Built by Hand",
+            "read_time": "14 MIN READ",
+            "url": "https://www.vals.ai/research/hand-built-language-model?utm_source=tldrai",
+            "domain": "vals.ai",
+            "highlight_kw": "Language Model",
+            "summary_zh": "一个由 200 名 AI 代理组成的团队运行 OpenAI 的 GPT-Ada，在没有任何训练的情况下，在 73 小时内手工编写了一个包含 1 亿参数的语言模型。该模型比常见的压缩程序更好地预测维基百科文本，并在算术测试中取得了优异的成绩。",
+            "summary_en": "A team of 200 AI agents running OpenAI's GPT-Ada wrote a 100-million-parameter language model by hand in 73 hours, with no training. The model predicts Wikipedia text better than common compression programs and aced its arithmetic tests."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "INTELLECT-5-mini：自动化预训练研究",
+            "title_en": "INTELLECT-5-mini: Automating Pretraining Research",
+            "read_time": "12 MIN READ",
+            "url": "https://www.primeintellect.ai/pretraining?utm_source=tldrai",
+            "domain": "primeintellect.ai",
+            "highlight_kw": "INTELLECT-5-mini",
+            "summary_zh": "INTELLECT-5-mini 是一个包含 870 亿个参数的语言模型，由 Prime Intellect 在五天半的时间内从头开始训练。人工智能代理进行了许多实验，其中一个在没有人类帮助的情况下保持训练集群的运行。",
+            "summary_en": "INTELLECT-5-mini is an 87-billion-parameter language model that Prime Intellect trained from scratch in five and a half days. AI agents ran many of the experiments, and one kept the training cluster running without human help."
+          },
+          {
+            "title_zh": "OSS 扫描仪：早期结果和更新",
+            "title_en": "OSS Scanner: early results and updates",
+            "read_time": "5 MIN READ",
+            "url": "https://www.anthropic.com/research/oss-scanner-dec-2026?utm_source=tldrai",
+            "domain": "anthropic.com",
+            "highlight_kw": "OSS Scanner",
+            "summary_zh": "Anthropic 的免费、可选择加入的 OSS Scanner 自 10 月份以来已注册了 594 个开源项目，维护人员已修复了其报告的 21,337 个问题。 Anthropic 表示，模型在编写值得合并的补丁方面有所改进，而不仅仅是在发现错误方面，并指出 Claude Mythos Preview 作为模型现在可以将漏洞链接在一起的证据。它将结果与其网络验证计划及其跟踪的补丁率联系起来。",
+            "summary_en": "Anthropic's free, opt-in OSS Scanner has enrolled 594 open-source projects since October, and maintainers have patched 21,337 issues it reported. Anthropic says models have improved at writing patches worth merging, not only at finding bugs, and points to Claude Mythos Preview as evidence that models can now chain vulnerabilities together. It ties the results to its Cyber Verification Program and to the patch rates it is tracking."
+          },
+          {
+            "title_zh": "我们如何让双子座回到前沿",
+            "title_en": "How we got Gemini back to the frontier",
+            "read_time": "6 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "How",
+            "summary_zh": "自 10 月份以来，谷歌一直在快速推出新型号。自从 Gemini Argon、Carbon、Hydrogen 和 Neon 开始推出以来，付费 Google AI Ultra 订阅量增加了一倍多，Gemini 应用程序的使用量也创下了历史新高。这篇文章采访了 Google DeepMind 负责 Gemini 后期培训的副总裁 Melvin Johnson，他在其中讨论了他的团队如何构建可靠、安全的代理，与 100,000 名 Google 工程师进行测试，并利用每日反馈来保持领先地位。",
+            "summary_en": "Google has been shipping new models at a fast clip since October. Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen, and Neon began rolling out, and Gemini app usage has hit all-time highs. This post features an interview with Melvin Johnson, the VP leading Gemini post-training at Google DeepMind, where he discusses how his team builds reliable, safe agents, tests with 100,000 Google engineers, and uses daily feedback to stay at the frontier."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "OpenAI 安全案例方法的更新",
+            "title_en": "An update on OpenAI's approach to safety cases",
+            "read_time": "12 MIN READ",
+            "url": "https://openai.com/index/openai-safety-cases-update?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "An",
+            "summary_zh": "自“拥抱脸”事件以来，OpenAI 已开始要求新的研究工作量提供安全案例。每项涉及推理的研究工作都必须由经过批准的安全案例涵盖才能运行。该公司使用一个系统来跟踪其研究基础设施中的模型工作负载，该系统会自动执行要求。推出安全案例需要付出高昂的研究速度代价。这篇文章着眼于 OpenAI 如何将安全案例付诸实践以及 AI 实验室迄今为止所学到的知识。",
+            "summary_en": "OpenAI has started requiring safety cases for novel research workloads since the Hugging Face incident. Every research job that involves inference must be covered by an approved safety case before it can run. The company uses a system to track model workloads across its research infrastructure that automatically enforces the requirement. Rolling out safety cases came at a high cost to the speed of research. This post looks at how OpenAI has put safety cases into practice and what the AI lab has learned so far."
+          },
+          {
+            "title_zh": "Anthropic 的新人工智能研究数据看起来与 OpenAI 和谷歌的非常相似",
+            "title_en": "Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's",
+            "read_time": "5 MIN READ",
+            "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks?utm_source=tldrai",
+            "domain": "rameznaam.com",
+            "highlight_kw": "Anthropic",
+            "summary_zh": "OpenAI 和 Anthropic 现在都发布了关于人工智能如何改变研究的报告。业界现在拥有有关人工智能在 OpenAI、Google DeepMind 和 Anthropic 内部可以完成的任务长度的真实数据。这三个公司的数据非常相似，并且与传统的 METR 基准和预测有很大不同。这表明，为了实现 RSI 的自我维持，人工智能的自我改进反馈循环仍然需要更强。",
+            "summary_en": "OpenAI and Anthropic have now both published reports on how AI is changing research. The industry now has real-world data about the length of tasks that AI can accomplish inside OpenAI, Google DeepMind, and Anthropic. The data is remarkably similar between all three companies, and it is very different from traditional METR benchmarks and forecasts. It shows that the AI self-improvement feedback loop still needs to be much stronger for self-sustaining RSI."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "米斯特拉尔发现号",
+            "title_en": "Mistral Discovery",
+            "read_time": "7 MIN READ",
+            "url": "https://mistral.ai/news/mistral-discovery/?utm_source=tldrai",
+            "domain": "mistral.ai",
+            "highlight_kw": "Mistral Discovery",
+            "summary_zh": "Mistral Discovery 是一个研究团队，使用开放模型来解决物理、数学和材料科学中的难题。",
+            "summary_en": "Mistral Discovery is a research team that uses open models to tackle hard problems in physics, math, and materials science."
+          },
+          {
+            "title_zh": "Cognition 将 Devin 引入 iPhone 和 iPad",
+            "title_en": "Cognition brings Devin to the iPhone and iPad",
+            "read_time": "3 MIN READ",
+            "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/?utm_source=tldrai",
+            "domain": "techcrunch.com",
+            "highlight_kw": "Cognition",
+            "summary_zh": "开发人员现在可以通过手机启动编码会话，在 Devin 需要关注时收到通知，然后在不打开计算机的情况下查看并合并拉取请求。",
+            "summary_en": "A developer can now start a coding session from a phone, get pinged when Devin needs attention, then review and merge the pull request without opening a computer."
+          },
+          {
+            "title_zh": "Fireworks 使 Flex 和 Spot 推理普遍可用",
+            "title_en": "Fireworks makes Flex and Spot inference generally available",
+            "read_time": "4 MIN READ",
+            "url": "https://fireworks.ai/blog/flex-spot-generally-available?utm_source=tldrai",
+            "domain": "fireworks.ai",
+            "highlight_kw": "Fireworks",
+            "summary_zh": "Fireworks Flex 和 Spot 是用于后台和始终在线代理的两种推理模式，可在 DeepSeek V4.1 Flash 1214 Flex 上降低高达 75% 的成本并提供免费缓存输入。",
+            "summary_en": "Fireworks Flex and Spot, two inference modes for background and always-on agents, feature cost cuts of up to 75% and free cached input on DeepSeek V4.1 Flash 1214 Flex."
+          },
+          {
+            "title_zh": "Vercel AI Gateway 在测试版中添加了批处理",
+            "title_en": "Vercel AI Gateway adds batch processing in beta",
+            "read_time": "2 MIN READ",
+            "url": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway?utm_source=tldrai",
+            "domain": "vercel.com",
+            "highlight_kw": "Vercel AI",
+            "summary_zh": "AI Gateway 现在可以处理异步文本作业的批处理（测试版），例如评估、分类和批量提取。",
+            "summary_en": "AI Gateway now handles batch processing in beta for asynchronous text jobs such as evaluations, classification, and bulk extraction."
+          },
+          {
+            "title_zh": "强化太空神经网络",
+            "title_en": "Hardening neural networks for space",
+            "read_time": "5 MIN READ",
+            "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/?utm_source=tldrai",
+            "domain": "bair.berkeley.edu",
+            "highlight_kw": "Hardening",
+            "summary_zh": "两位伯克利天文学家描述了硬件难以保护的模型会发生什么：高能粒子翻转内存中的位并默默地改变模型的权重和行为。",
+            "summary_en": "Two Berkeley astronomers describe what happens to models where the hardware is hard to protect: a high-energy particle flips bits in memory and silently changes a model's weights and behavior."
+          },
+          {
+            "title_zh": "DeepMind 将安全代理置于代理操作之前",
+            "title_en": "DeepMind puts a security agent in front of agent actions",
+            "read_time": "5 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "DeepMind",
+            "summary_zh": "谷歌 DeepMind 分享了对内置监督代理的早期评估，该代理在运行之前检查代理将要做什么。",
+            "summary_en": "Google DeepMind shared an early assessment of a built-in oversight agent that inspects what an agent is about to do before it runs."
+          },
+          {
+            "title_zh": "Claude 项目现在可以互相发送消息",
+            "title_en": "Claude projects can now message each other",
+            "read_time": "2 MIN READ",
+            "url": "https://claude.com/changelog/projects-can-message-each-other?utm_source=tldrai",
+            "domain": "claude.com",
+            "highlight_kw": "Claude",
+            "summary_zh": "在 Pro、Max 和 Ultra 套餐中，Claude 项目现在可以向您的其他项目发送消息，这是 Claude 应用程序中的测试版功能。",
+            "summary_en": "On Pro, Max and Ultra plans, a Claude project can now message your other projects, a feature in beta across the Claude apps."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-22': {
     "date": "2026-12-22",
     "weekday": "TUE · 周二",
