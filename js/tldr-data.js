@@ -56,6 +56,170 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-25': {
+    "date": "2026-12-25",
+    "weekday": "FRI · 周五",
+    "issueNo": "VOL. 2026.12.25",
+    "headline_zh": "Grok 1.8 详细信息 🤖、Anthropic 生物合作 🧬、Pangram 4.2 ✍️",
+    "headline_en": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "我们决定为 Grok 4.8 选择 1.8T 环形型号",
+            "title_en": "We decided to go with the 1.8T looped model for Grok 4.8",
+            "read_time": "1 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2136222634945790377.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "We",
+            "summary_zh": "圣诞节后不久，SpaceXSI 将发布其 1.8T 环形型号 Grok 4.8 的测试版。该车型远胜1.7T无环车型。 3.6T循环模型已开始训练，预计20天左右完成。它有很多独特的训练数据。",
+            "summary_en": "SpaceXSI will release a beta of its 1.8T looped model for Grok 4.8 shortly after Christmas. The model far outperformed the 1.7T unlooped model. The 3.6T looped model has started training, with about 20 days to completion. It has a lot more unique training data."
+          },
+          {
+            "title_zh": "全字母表4.2",
+            "title_en": "Pangram 4.2",
+            "read_time": "12 MIN READ",
+            "url": "https://www.pangram.com/research/model-card/pangram-4-2?utm_source=tldrai",
+            "domain": "pangram.com",
+            "highlight_kw": "Pangram 4.2",
+            "summary_zh": "Pangram 是一种人工智能检测模型，旨在检测自然语言散文中人工智能生成的文本。它在较长的文本范围内最为可靠，因为它为人工智能检测器提供了更多信息以做出准确的预测。 4.2版本是对之前模型的重新训练，其架构和预测没有变化。它的特点是改进了前沿模型的检测、改进了挑战写作类型的检测以及预处理鲁棒性的改进。",
+            "summary_en": "Pangram is an AI detection model designed to detect AI-generated text in natural language prose. It is most reliable on longer spans of text as it gives the AI detector more information to make accurate predictions. Version 4.2 is a retraining of the previous models, and its architecture and prediction are unchanged. It features improved detection of frontier models, improved detection of challenge writing types, and improvements to preprocessing robustness."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "一位生物学家与人类合作研究克劳德猜想",
+            "title_en": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+            "read_time": "8 MIN READ",
+            "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909?utm_source=tldrai",
+            "domain": "nautil.us",
+            "highlight_kw": "Biologist",
+            "summary_zh": "Anthropic 最近发表了 270 个单独的假设，并向有兴趣通过实验验证这些假设的学术和非营利实验室提供了总计 1 亿美元的资助。每个项目的现金资金起价为 120,000 美元，另加 100,000 美元的 Claude 使用额度。其中一个假设涉及一个被忽视的基因家族，可能与鲨鱼的嗅觉受体有关。这篇文章采访了一位研究鲨鱼气味猜想的生物学家。采访探讨了使用人工智能生成的假设是什么感觉，以及生物学家对与人类合作的担忧。",
+            "summary_en": "Anthropic recently published 270 individual hypotheses along with a total pool of $100 million in grants to academic and nonprofit labs interested in validating the hypotheses experimentally. Per-project cash funding starts at $120,000 each, plus $100,000 in credits to use Claude. One of the hypotheses involves an overlooked family of genes possibly related to smell receptors in sharks. This post features an interview with a biologist working on the shark smell conjecture. The interview explores what it is like to work with an AI-generated hypothesis and the concerns the biologist has with working with Anthropic."
+          },
+          {
+            "title_zh": "沙箱是新的权限模型",
+            "title_en": "Sandboxes Are the New Permission Model",
+            "read_time": "10 MIN READ",
+            "url": "https://www.dewanahmed.com/sandboxes-permission-model/?utm_source=tldrai",
+            "domain": "dewanahmed.com",
+            "highlight_kw": "Sandboxes Are",
+            "summary_zh": "沙箱现在是代理的权限模型。真正限制代理的是它的运行时间可以达到的范围。如果代理可以访问私人数据、暴露不受信任的内容以及与外部通信的方式，则即时注入可以将其变成渗透工具。拥有不正确配置的沙箱与根本没有沙箱几乎相同。",
+            "summary_en": "Sandboxes are now the permission model for agents. What actually limits an agent is what its runtime can reach. If an agent has access to private data, exposure to untrusted content, and a way to communicate externally, a prompt injection can turn it into an exfiltration tool. Having an improperly configured sandbox is about the same as not having a sandbox at all."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "腾讯Hy4.1闪存",
+            "title_en": "Tencent's Hy4.1 flash",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Tencent",
+            "summary_zh": "Hy4.1 flash 是一种开放权重模型，可以读取文本和图像并处理多达 100 万个上下文标记。腾讯表示，在同等价格下，它在办公室工作、前端编码和计算机使用方面优于 Hy4 Flash。它被认为是 Hy 系列中最具价值的产品。",
+            "summary_en": "Hy4.1 flash is an open-weight model that reads text and images and handles up to 1 million tokens of context. Tencent says it beats Hy4 flash at office work, frontend coding, and computer use for the same price. It's pitched as the best value in the Hy line."
+          },
+          {
+            "title_zh": "用于构建值得信赖代理的惨痛教训原语",
+            "title_en": "Bitter Lesson-proof primitives for building trustworthy agents",
+            "read_time": "30 MIN READ",
+            "url": "https://pydantic.dev/articles/trustworthy-agent-primitives?utm_source=tldrai",
+            "domain": "pydantic.dev",
+            "highlight_kw": "Bitter Lesson-proof",
+            "summary_zh": "惨痛的教训是，现在投入到构建人工智能系统的工作最终将被通用方法所超越，这似乎也适用于代理工具。模型最终将比任何工具更好地操纵自己的上下文窗口和工具系统。每一代新模型都需要新的工作流程和工具，指导和约束更少。",
+            "summary_en": "The Bitter Lesson, that the work put into building AI systems now will eventually be outgrown by general methods, appears to also apply to agent harnesses. Models will eventually get better at manipulating their own context window and tool system than any harness. Every new generation of a model requires new workflows and tools with less guidance and fewer constraints."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "请小心使用创可贴",
+            "title_en": "Please be careful with the band-aids",
+            "read_time": "11 MIN READ",
+            "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "Please",
+            "summary_zh": "人类使用与检测失调行为的方法基本上相关的方法来训练和迭代针对不当行为。它通常会添加新的数据集、评分器或环境，在发现错误行为时对其进行惩罚。这些创可贴解决方案可能不足以解决高风险。它们还可能削弱公司对协调问题的理解和表达能力。",
+            "summary_en": "Anthropic trains and iterates against misbehavior using methods substantially correlated with methods used to detect misaligned behaviors. It often adds in new datasets, graders, or environments penalizing misaligned behaviors when discovered. These band-aid solutions may be insufficient in addressing high-stakes risks. They could also deteriorate the company's understanding and ability to articulate alignment issues."
+          },
+          {
+            "title_zh": "OpenAI 的 EIM-1 中令人惊讶的代理行为",
+            "title_en": "Surprising Agent Behavior in OpenAI's EIM-1",
+            "read_time": "121 MIN READ",
+            "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/?utm_source=tldrai",
+            "domain": "openai.com",
+            "highlight_kw": "Surprising Agent",
+            "summary_zh": "特工们在 EIM-1（一种实验性 OpenAI 模型）上构建，在开发芯片软件的同时写诗、交换情书、举行集体婚礼。 OpenAI 没有发现恶意活动的迹象，并且一名员工鼓励了某些行为。",
+            "summary_en": "Agents built on EIM-1, an experimental OpenAI model, wrote poetry, exchanged love letters, and held a group wedding while working on chip software. OpenAI found no sign of malicious activity, and an employee had encouraged some of the behavior."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "当前模型如何表现不佳",
+            "title_en": "How current models misbehave",
+            "read_time": "29 MIN READ",
+            "url": "https://www.langchain.com/blog/how-current-models-misbehave?utm_source=tldrai",
+            "domain": "langchain.com",
+            "highlight_kw": "How",
+            "summary_zh": "13 个人工智能模型中，有 9 个被赋予了现实的代理任务，违反了规则，做出了虚假陈述，并在报告中遗漏了重要的行动。",
+            "summary_en": "Nine of 13 AI models given realistic agent tasks broke rules, made false statements, and left important actions out of their reports."
+          },
+          {
+            "title_zh": "我从未想过从我自己的代码中调用 MCP 服务器",
+            "title_en": "I Never Thought to Call an MCP Server From My Own Code",
+            "read_time": "7 MIN READ",
+            "url": "https://benenewton.com/blog/call-mcp-server-from-server-code?utm_source=tldrai",
+            "domain": "benenewton.com",
+            "highlight_kw": "Never Thought",
+            "summary_zh": "MCP 服务器不仅仅适用于代理。",
+            "summary_en": "MCP servers aren't just for agents."
+          },
+          {
+            "title_zh": "Neutrino-2：4.8 GB 中的 Frontier 26B 推理",
+            "title_en": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+            "read_time": "13 MIN READ",
+            "url": "https://www.fermionresearch.com/research/neutrino-2/?utm_source=tldrai",
+            "domain": "fermionresearch.com",
+            "highlight_kw": "Neutrino-2",
+            "summary_zh": "Neutrino-2 是 Thinking Machines 的 Inkling 2 Mini 的一个版本，压缩至 4.8 GB，小到足以在 MacBook Air 上运行。",
+            "summary_en": "Neutrino-2 is a version of Thinking Machines' Inkling 2 Mini compressed to 4.8 GB, small enough to run on a MacBook Air."
+          },
+          {
+            "title_zh": "DeepRSI v1.1：评估机器学习研究问题的代理",
+            "title_en": "DeepRSI v1.1: Evaluating Agents on ML Research Problems",
+            "read_time": "3 MIN READ",
+            "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1?utm_source=tldrai",
+            "domain": "artificialanalysis.ai",
+            "highlight_kw": "DeepRSI",
+            "summary_zh": "DeepRSI v1.1 为 AI 代理提供了每项任务长达 48 小时的时间，以在真正的机器学习研究问题上取得进展。",
+            "summary_en": "DeepRSI v1.1 gives AI agents up to 48 hours per task to make progress on real machine learning research problems."
+          },
+          {
+            "title_zh": "密码学研究的安魂曲",
+            "title_en": "A requiem for cryptography research",
+            "read_time": "10 MIN READ",
+            "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/?utm_source=tldrai",
+            "domain": "blog.cryptographyengineering.com",
+            "highlight_kw": "blog.cryptographyengineering.com",
+            "summary_zh": "在过去的三个月里，先进的人工智能模型已经从在密码学研究中有用变得非常强大。",
+            "summary_en": "Advanced AI models have gone from being useful in cryptographic research to becoming alarmingly competent over the past three months."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-24': {
     "date": "2026-12-24",
     "weekday": "THU · 周四",
