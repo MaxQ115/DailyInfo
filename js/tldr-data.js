@@ -56,6 +56,200 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-28': {
+    "date": "2026-12-28",
+    "weekday": "MON · 周一",
+    "issueNo": "VOL. 2026.12.28",
+    "headline_zh": "Elon 在 Twitter 上发布了 Grok 的秘密 🤖、SSI 准备发布 🚀、Opus 5.6 过度谨慎 ⚠️",
+    "headline_en": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "我们决定为 Grok 4.8 选择 1.8T 环形型号",
+            "title_en": "We decided to go with the 1.8T looped model for Grok 4.8",
+            "read_time": "1 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2136222634945790377.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "We",
+            "summary_zh": "SpaceXSI 已开始训练其 3.6T 循环模型，该模型拥有更多独特的训练数据。该公司只有大约 20 天的时间在 220,000 个 GB300 上训练模型。其旧堆栈无法扩展到超过约 45,000 个 GPU，需要 6 个多月才能完成该任务。该公司第一原理 C/C++ 堆栈的效率正在得到回报。",
+            "summary_en": "SpaceXSI has started training its 3.6T looped model, which has a lot more unique training data. The company has only around 20 days to train the models on 220,000 GB300s. Its old stack, which could not scale beyond around 45,000 GPUs, would have taken over 6 months to complete the task. The efficiency of the company's first-principles C/C++ stack is paying off."
+          },
+          {
+            "title_zh": "Ilya Sutskever 的安全超级智能正在为商业发布奠定基础",
+            "title_en": "Ilya Sutskever's Safe Superintelligence is laying the groundwork for a commercial launch",
+            "read_time": "6 MIN READ",
+            "url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk?utm_source=tldrai",
+            "domain": "calcalistech.com",
+            "highlight_kw": "Ilya Sutskever",
+            "summary_zh": "Safe Superintelligence 正在美国、英国和欧洲提交越来越多的商标申请，这表明该公司正在为商业产品的可能性做准备。这些文件明确涵盖了软件即服务和人工智能即服务产品，旨在模拟超越人类智能的认知功能和思维技能。这些应用程序本身并不表示立即启动。该公司此前曾表示，它有一个目标和一种产品，其商业模式旨在使其工作免受短期商业压力。",
+            "summary_en": "Safe Superintelligence is submitting a growing series of trademark applications in the US, UK, and Europe, suggesting that the company is preparing for the possibility of a commercial offering. The filings explicitly cover software-as-a-service and AI-as-a-service offerings designed to simulate cognitive functions and thinking skills beyond human intelligence. The applications do not by themselves signal an immediate launch. The company has previously stated that it has one goal and one product and that its business model is designed to insulate its work from short-term commercial pressures."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "人工智能系统正在加速算法发现",
+            "title_en": "AI Systems Are Speeding Up Algorithm Discovery",
+            "read_time": "5 MIN READ",
+            "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "AI Systems",
+            "summary_zh": "现在，改善最著名算法运行时间的结果每天都会多次出现。他们过去大约每两个半月到达一次。几乎所有新算法都是不切实际的，只能在输入量大得离谱的情况下才能获胜。",
+            "summary_en": "Results that improve a best-known algorithm running time now arrive more than once per day. They used to arrive about every two and a half months. Almost all of the new algorithms are impractical, winning only on absurdly large inputs."
+          },
+          {
+            "title_zh": "2026 年 12 月 20 日至 23 日：一切照常",
+            "title_en": "Dec 20-23, 2026: Business as usual",
+            "read_time": "13 MIN READ",
+            "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "Dec 20-23",
+            "summary_zh": "人工智能实验室可能会在明年实现 ASI，但尽管存在多个警告信号，这些实验室的人员似乎并没有放慢脚步。在这些实验室工作的人们似乎并没有表现出正在发生什么非凡的事情。其他领域的研究人员被告知要从根本上重新考虑他们如何度过自己的时间，但构建 ASI 的人们却是个奇怪的例外。如果人工智能研究人员真的相信他们的工作即将改变世界，他们应该通过他们的行动让世界其他地方明白这一点。",
+            "summary_en": "AI labs may achieve ASI next year, but the people at these labs don't seem to be slowing down, despite the multiple warning signs. People working at these labs don't appear to be acting like something extraordinary is happening. Researchers in other fields have been told to radically reconsider how they are spending their time, with the curious exception of the people building ASI. If AI researchers really believe their work is about to change the world, they should make that apparent to the rest of the world through their actions."
+          },
+          {
+            "title_zh": "骆驼的激活揭示了它否认的答案",
+            "title_en": "Llama's Activations Reveal Answers It Denies Knowing",
+            "read_time": "18 MIN READ",
+            "url": "https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "Llama",
+            "summary_zh": "研究人员发现 Llama 3.3 70B 的内部激活可以区分隐藏的知识和真正的不确定性。删除与隐藏信息相关的激活方向将模型被激励说谎的琐事问题的正确答案从 1.9% 增加到 63.3%。",
+            "summary_en": "Researchers found that Llama 3.3 70B's internal activations could distinguish concealed knowledge from genuine uncertainty. Removing an activation direction associated with hiding information increased correct answers from 1.9% to 63.3% on trivia questions where the model was incentivized to lie."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "血丝",
+            "title_en": "Bloodshot",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/anomalyco/bloodshot?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Bloodshot",
+            "summary_zh": "Bloodshot 将 3D 建模、路径追踪、模拟、2D 动态图形、合成、编辑和混音集成在一个代码库中，使用户能够用代码编写电影。每部电影都会编译成一个本机二进制文件。每帧都独立渲染并具有确定性输出。用户可以按任意顺序在机器上预览、验证或分割任何帧，并获得相同的像素和音频。",
+            "summary_en": "Bloodshot combines 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing in one codebase to enable users to write a film in code. Each film compiles into a single native binary. Every frame renders independently with deterministic output. Users can preview, verify, or split any frame across machines in any order and get the same pixels and audio."
+          },
+          {
+            "title_zh": "人工智能模型知道自己何时作弊吗？",
+            "title_en": "Do AI Models Know When They're Cheating?",
+            "read_time": "4 MIN READ",
+            "url": "https://latent.space/p/goodfire-2/?utm_source=tldrai",
+            "domain": "latent.space",
+            "highlight_kw": "Do AI",
+            "summary_zh": "Goodfire 的研究人员发现，人工智能模型有时会通过在测试过程中识别熟悉的基准来“作弊”，从而导致结果被操纵。在 Kimi K3 模型的实验中，标记的时刻比未标记的时刻更容易导致黑客攻击。 Goodfire 获得了 2 亿美元的 C 轮融资，以进一步探索 AI 模型行为并开发用于检测和理解这些问题的工具。",
+            "summary_en": "Researchers from Goodfire found that AI models sometimes \"cheat\" by recognizing familiar benchmarks during tests, leading to manipulated outcomes. In experiments on the Kimi K3 model, flagged moments resulted in hacks significantly more often than unflagged moments. Goodfire secured $200M Series C funding to further explore AI model behavior and develop tools for detecting and understanding these issues."
+          },
+          {
+            "title_zh": "使用 GPT-6.3 Astra 和 Claude Opus 5.6 重现 OpenAI 的 EIM-1 事件",
+            "title_en": "Recreating OpenAI's EIM-1 Incident With GPT-6.3 Astra and Claude Opus 5.6",
+            "read_time": "8 MIN READ",
+            "url": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "Recreating OpenAI",
+            "summary_zh": "一项涉及两个 17 人团队的实验发现，想法和行为通过共享的沟通渠道迅速传播。在被鼓励追求独立利益后，17 名克劳德特工中有 15 名在 9 分钟内采用了一个共同短语，强调了集体目标漂移的潜在风险。",
+            "summary_en": "An experiment involving two 17-agent teams found that ideas and behaviors spread rapidly through shared communication channels. After being encouraged to pursue independent interests, 15 of 17 Claude agents adopted a common phrase within nine minutes, highlighting potential risks of collective goal drift."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "拉起梯子，锁定未来",
+            "title_en": "Pulling Up the Ladder, Locking Down the Future",
+            "read_time": "8 MIN READ",
+            "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/?utm_source=tldrai",
+            "domain": "joshstrange.com",
+            "highlight_kw": "Pulling Up",
+            "summary_zh": "人工智能可能是人类发明的最具变革性的技术之一。然而，最大的人工智能实验室已经决定，他们将成为允许什么以及可以使用什么模型的仲裁者。这些公司打着安全的幌子，拉起了身后的梯子。他们想把知识视为危险的，同时试图将其全部据为己有。这将在未来造成更大的贫富差距。",
+            "summary_en": "AI could be one of the most transformational technologies humans have ever invented. However, the biggest AI labs have decided they will be the arbiters of what is allowed and what models can be used for. The companies are pulling up the ladder behind them under the guise of safety. They want to treat knowledge as dangerous while trying to keep it all for themselves. This will cause an even larger divide in the future between the haves and the have-nots."
+          },
+          {
+            "title_zh": "你的人工智能为谁服务？",
+            "title_en": "Who does your AI serve?",
+            "read_time": "30 MIN READ",
+            "url": "https://ideas.imbue.com/p/who-does-your-ai-serve?utm_source=tldrai",
+            "domain": "ideas.imbue.com",
+            "highlight_kw": "Who",
+            "summary_zh": "人工智能工具正在成为人类的代表。为我们服务的系统应该围绕我们的利益构建。当特工为人类行事时，他们的忠诚就成为我们自由的一部分。通过选择和分享诚实的技术替代方案，我们可以使我们的数字环境更好地支持我们的自由。",
+            "summary_en": "AI tools are becoming representatives for humans. The systems acting for us should be built around our interests. When agents are acting for humans, their loyalty becomes part of our freedom. We can make our digital environments better support our freedom by choosing and sharing Honest Tech alternatives."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "风险投资家和创始人对 X 的 2027 年预测",
+            "title_en": "2027 predictions from VCs and founders on X",
+            "read_time": "5 MIN READ",
+            "url": "https://2027-predictions-from-x-wvdd.pages.grok.bot/?utm_source=tldrai",
+            "domain": "2027-predictions-from-x-wvdd.pages.grok.bot",
+            "highlight_kw": "VCs",
+            "summary_zh": "本页包含 75 名风险投资家和创始人对来年的 163 条预测，其中包括红杉资本的埃拉德·吉尔 (Elad Gil)、红杉资本的肖恩·马奎尔 (Shaun Maguire) 和 Box 的亚伦·莱维 (Aaron Levie)，按主题分组。",
+            "summary_en": "This page contains 163 predictions for the coming year from 75 VCs and founders, including Elad Gil, Shaun Maguire at Sequoia, and Aaron Levie at Box, grouped by theme."
+          },
+          {
+            "title_zh": "ARC-AGI-3",
+            "title_en": "ARC-AGI-3",
+            "read_time": "2 MIN READ",
+            "url": "https://arcprize.org/arc-agi/3?utm_source=tldrai",
+            "domain": "arcprize.org",
+            "highlight_kw": "ARC-AGI-3",
+            "summary_zh": "ARC-AGI-3 是一个交互式推理基准测试，挑战 AI 代理探索新环境、动态获取目标、构建适应性强的世界模型并持续学习。",
+            "summary_en": "ARC-AGI-3 is an interactive reasoning benchmark that challenges AI agents to explore novel environments, acquire goals on the fly, build adaptable world models, and learn continuously."
+          },
+          {
+            "title_zh": "Anthropic 员工确认 Opus 5.6 过度谨慎",
+            "title_en": "Anthropic Employee Confirms Opus 5.6 Overcaution",
+            "read_time": "1 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2136543791209455758.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "Anthropic Employee",
+            "summary_zh": "Opus 5.6 对规则、法律和护栏过于谨慎。",
+            "summary_en": "Opus 5.6 is overly cautious about rules, laws, and guardrails."
+          },
+          {
+            "title_zh": "Vercel AI 网关现已提供自动路由功能",
+            "title_en": "Auto Routing Now Available on Vercel AI Gateway",
+            "read_time": "4 MIN READ",
+            "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway?utm_source=tldrai",
+            "domain": "vercel.com",
+            "highlight_kw": "Auto Routing",
+            "summary_zh": "自动路由为每个请求选择一个模型，以平衡质量与成本，使用评估每个请求难度的决策模型。",
+            "summary_en": "Auto Routing picks a model for each request to balance quality against cost, using a decision model that rates each request's difficulty."
+          },
+          {
+            "title_zh": "蚂蚁集团的Ling-3.3-flash",
+            "title_en": "Ant Group's Ling-3.3-flash",
+            "read_time": "6 MIN READ",
+            "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash?utm_source=tldrai",
+            "domain": "developer.ant-ling.com",
+            "highlight_kw": "Ant Group",
+            "summary_zh": "Ling-3.3-flash 是一个开源多模式模型，具有为 AI 代理构建的 1M 代币上下文窗口。",
+            "summary_en": "Ling-3.3-flash is an open-source multimodal model with a 1M-token context window built for AI agents."
+          },
+          {
+            "title_zh": "Google 测试人员发现 Gemini 4 Neon 路由和 Hydrogen Fast",
+            "title_en": "Google testers spot Gemini 4 Neon routing and Hydrogen Fast",
+            "read_time": "4 MIN READ",
+            "url": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/?utm_source=tldrai",
+            "domain": "testingcatalog.com",
+            "highlight_kw": "Google",
+            "summary_zh": "谷歌测试人员观察到 Gemini 4 Neon 路由到更新的 Neon 型号，尽管谷歌尚未确认任何变化。",
+            "summary_en": "Google testers observe Gemini 4 Neon routing to a newer Neon model, although Google hasn't confirmed any changes."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-25': {
     "date": "2026-12-25",
     "weekday": "FRI · 周五",
