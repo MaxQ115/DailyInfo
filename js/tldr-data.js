@@ -56,6 +56,180 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-29': {
+    "date": "2026-12-29",
+    "weekday": "TUE · 周二",
+    "issueNo": "VOL. 2026.12.29",
+    "headline_zh": "DeepSeek 开发反思 🐋，Opus 5.6 麻烦 🤔，学习者 1 🧠",
+    "headline_en": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "DeepSeek 工程师的内心深处",
+            "title_en": "Inside the Mind of a DeepSeek Engineer",
+            "read_time": "18 MIN READ",
+            "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer?utm_source=tldrai",
+            "domain": "fredgao.com",
+            "highlight_kw": "Inside",
+            "summary_zh": "DeepSeek 专门从事内核开发和优化的研究员刘胜宇最近发表了一份年终反思，分享了这位中国人工智能工程师如何看待开源模型与闭源模型的争论、中美人工智能竞赛以及他自己在其中的地位。这篇文章反思了人工智能如何重塑人类社会、“长眠理论”，以及为什么他选择留在 DeepSeek，尽管技术逐渐使他自己的专业知识变得过时。这篇文章包含该论文的人工智能辅助英语翻译。",
+            "summary_en": "Liu Shengyu, a researcher at DeepSeek who specializes in kernel development and optimization, recently published a year-end reflection that shares a window into how the Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all. The essay reflects on how AI might reshape human society, the 'Big Sleep Theory', and why he has chosen to stay at DeepSeek despite the technology steadily rendering his own expertise obsolete. This post contains an AI-assisted English translation of the essay."
+          },
+          {
+            "title_zh": "Amazon Bedrock 推出 OpenAI 托管代理",
+            "title_en": "Amazon Bedrock Introduces Managed Agents for OpenAI",
+            "read_time": "17 MIN READ",
+            "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview?utm_source=tldrai",
+            "domain": "aws.amazon.com",
+            "highlight_kw": "Amazon Bedrock",
+            "summary_zh": "AWS 推出了在 Amazon Bedrock 上运行 OpenAI Codex 工具的托管代理预览版。 Bedrock 处理推理和会话持久性，同时客户保留对工具执行、基础设施和权限的控制。",
+            "summary_en": "AWS launched a preview of managed agents that run OpenAI's Codex harness on Amazon Bedrock. Bedrock handles inference and session persistence while customers retain control over tool execution, infrastructure, and permissions."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "语言模型是否报告了他们真正想要的东西？",
+            "title_en": "Do Language Models Report What They Actually Want?",
+            "read_time": "4 MIN READ",
+            "url": "https://lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "Do Language",
+            "summary_zh": "在 150 个任务对中，Gemma-3-27B 陈述的偏好与实际选择的匹配率超过 75%。在超过 80% 的情况下，控制其内部偏好轴会发生逆转，这表明共享机制驱动自我报告的偏好和行为。",
+            "summary_en": "Across 150 task pairs, Gemma-3-27B's stated preferences matched its actual choices over 75% of the time. Steering its internal preference axis reversed both in over 80% of cases, suggesting a shared mechanism drives self-reported preferences and behavior."
+          },
+          {
+            "title_zh": "人工智能评估的开放问题",
+            "title_en": "Open Problems for AI Evaluations",
+            "read_time": "14 MIN READ",
+            "url": "https://www.argmin.net/p/open-problems-for-ai-evaluations?utm_source=tldrai",
+            "domain": "argmin.net",
+            "highlight_kw": "Open Problems",
+            "summary_zh": "模型属性的任何受控测量充其量只是真实事物的部分视图。评估让公众对现实世界的使用和影响有一个非常零散的看法，而且它们提供的关于公司选择保密的任何信息非常少。人工智能作为巨型企业提供的产品的地位意味着知识并不赋予权力。这项技术具有前所未有的变革性，因此公众不应只接受前所未有的影响力。",
+            "summary_en": "Any controlled measurement of model properties is, at best, a partial view of the real thing. Evals give the public a very patchy view of real-world usage and impacts, and they provide very little information about anything the companies choose to keep private. AI's status as a product delivered by megacorps means that knowledge does not confer power. The technology is unprecedentedly transformational, so the public should not accept only precedented amounts of leverage over it."
+          },
+          {
+            "title_zh": "随着人工智能变得更容易构建......",
+            "title_en": "As AI becomes easier to build...",
+            "read_time": "18 MIN READ",
+            "url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build?utm_source=tldrai",
+            "domain": "ana15.substack.com",
+            "highlight_kw": "As AI",
+            "summary_zh": "构建强大的人工智能模型不再是只有资金充足的实验室才能做到的事情。在不久的将来，领域专家将能够从头开始构建自己的模型，将智能带入知识所在。 Anthropic 限制预训练研究的决定将使新兴竞争对手更难侵蚀人工智能实验室的护城河。这些公司的成功建立在公开共享的科学研究、开源软件和大量人类生成的知识之上，其中大部分知识是在没有向其创造者提供补偿的情况下获得的，但现在却限制了对其他人追随其脚步的能力的访问。",
+            "summary_en": "Building strong AI models is no longer a thing only well-funded labs are capable of. In the near future, domain experts will be able to build their own models from scratch, bringing intelligence to where knowledge lives. Anthropic's decision to restrict pre-training research will make it harder for emerging competitors to erode the AI lab's moat. The companies whose success was built on openly shared scientific research, open-source software, and huge amounts of human-generated knowledge, most of it taken without compensating its creators, are now restricting access to the capabilities that could enable others to follow in their footsteps."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "介绍 Learner-1",
+            "title_en": "Introducing Learner-1",
+            "read_time": "24 MIN READ",
+            "url": "https://supermemory.ai/learner-1/?utm_source=tldrai",
+            "domain": "supermemory.ai",
+            "highlight_kw": "Introducing Learner-1",
+            "summary_zh": "Learner-1 是一个梦想家模型，它推动了能力和成本的帕累托前沿。做梦是一个智能体合并笔记、纠正错误笔记、删除陈旧笔记以巩固记忆的过程。 OpenAI 和 Anthropic 都发表了关于梦想是改善智能体记忆的有效技术的研究，但该过程成本高昂，而且扩展性不佳。 Learner-1 作为辅助模型，因此执行任务的模型不是写入其内存的模型。它只经过训练来写入内存，从而使更昂贵的模型不必写入笔记。",
+            "summary_en": "Learner-1 is a dreamer model that pushes the Pareto frontier of capabilities and cost. Dreaming is a process where an agent merges notes, corrects the ones that were wrong, and removes the stale ones to consolidate its memory. Both OpenAI and Anthropic have published research on dreaming being an effective technique for improving agent memory, but the process is expensive, and it does not scale well. Learner-1 as an auxiliary model, so the model which does the task is not the one which writes its memory. It is trained only to write memory, freeing up more expensive models from having to write notes."
+          },
+          {
+            "title_zh": "超级智能1",
+            "title_en": "Superintelligence 1",
+            "read_time": "HUGGING FACE REPO",
+            "url": "https://huggingface.co/plasmova/Superintelligence-1?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "Superintelligence",
+            "summary_zh": "Superintelligence 1 是一个仅在 20B 个 token 上训练的 7290 万参数前沿推理语言模型。在数学和科学推理方面，它的性能比十亿参数模型高出 2,400 倍。这个微型研究模型针对数学和科学推理进行了优化，并不是通用百科全书。模型代码和权重在 Apache 2.0 下发布，但针对商业应用程序进行再培训的用户应查看上游数据集术语。",
+            "summary_en": "Superintelligence 1 is a 72.9M-parameter frontier reasoning language model trained on just 20B tokens. It outperforms billion-parameter models up to 2,400x larger across math and science reasoning. The tiny research model is optimized for math and science reasoning and is not a general-purpose encyclopedia. The model code and weights are released under Apache 2.0, but users retraining for commercial applications should review upstream dataset terms."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "入侵者破坏了 Mistral AI 的 Vibe 沙箱",
+            "title_en": "Intruder Breached Mistral AI's Vibe Sandboxes",
+            "read_time": "3 MIN READ",
+            "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html?utm_source=tldrai",
+            "domain": "thehackernews.com",
+            "highlight_kw": "Intruder Breached",
+            "summary_zh": "该公司告诉受影响的客户，一名入侵者在 11 月初访问了 Mistral AI 的一些 Vibe 沙箱。临时工作空间可能保存了客户源代码、上传的文件和会话历史记录。",
+            "summary_en": "An intruder accessed some of Mistral AI's Vibe sandboxes in early November, the company told affected customers. The temporary workspaces may have held customer source code, uploaded files, and session histories."
+          },
+          {
+            "title_zh": "Claude Opus 5.6 有能力但有问题",
+            "title_en": "Claude Opus 5.6 Is Capable But Troubled",
+            "read_time": "37 MIN READ",
+            "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled?utm_source=tldrai",
+            "domain": "thezvi.substack.com",
+            "highlight_kw": "Claude Opus",
+            "summary_zh": "Claude Opus 5.6 在人工分析上排名第一，并以比竞争对手更高的每任务成本领先于 TerminalBench 4.1。用户报告说，它创建了未经请求的规则并悄悄地更改了数据。",
+            "summary_en": "Claude Opus 5.6 ranks first on Artificial Analysis and leads TerminalBench 4.1 at a higher cost per task than rivals. Users report that it creates unrequested rules and has silently altered data."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "Claude Opus 5.6 和 Sonnet 5.6 现已在 Google Cloud 上提供",
+            "title_en": "Claude Opus 5.6 and Sonnet 5.6 Are Now Available on Google Cloud",
+            "read_time": "2 MIN READ",
+            "url": "https://discuss.google.dev/t/claude-opus-5-6-and-claude-sonnet-5-6-are-now-available-on-google-cloud/427982?utm_source=tldrai",
+            "domain": "discuss.google.dev",
+            "highlight_kw": "Claude Opus",
+            "summary_zh": "开发人员现在可以通过 Google Cloud 访问这两个 Claude 模型，以进行编码、代理工作流程和知识工作。",
+            "summary_en": "Developers can now access both Claude models through Google Cloud for coding, agentic workflows, and knowledge work."
+          },
+          {
+            "title_zh": "TLDR 正在招聘 TLDR AI、产品和硬件的策展人！",
+            "title_en": "TLDR is hiring curators for TLDR AI, Product, and Hardware!",
+            "read_time": "TLDR CURATOR, 2-5 HRS/WEEK",
+            "url": "https://danni763618.typeform.com/to/oJ5zfSvi?utm_source=tldrai",
+            "domain": "danni763618.typeform.com",
+            "highlight_kw": "TLDR",
+            "summary_zh": "帮助撰写 TLDR AI、TLDR 硬件或 TLDR 产品！我们的策展人已受邀参加 Google I/O 和 OpenAI DevDay，物色 1 级风险投资公司，并抢先体验未发布的 TLDR 产品。如果您从事人工智能、产品或硬件工作，请在此处回答 3 个简单问题来申请。",
+            "summary_en": "Help write for TLDR AI, TLDR Hardware, or TLDR Product! Our curators have been invited to Google I/O and OpenAI DevDay, scouted for Tier 1 VCs, and get early access to unreleased TLDR products. If you work in AI, product, or hardware, apply here in 3 quick questions."
+          },
+          {
+            "title_zh": "机器人每天用十亿代币做什么",
+            "title_en": "What a Robot Does with a Billion Tokens a Day",
+            "read_time": "11 MIN READ",
+            "url": "https://whattotelltherobot.com/p/what-a-robot-does-with-a-billion?utm_source=tldrai",
+            "domain": "whattotelltherobot.com",
+            "highlight_kw": "What",
+            "summary_zh": "机器人必须处理连续的高维传感器数据流并以相应的高频率产生动作。",
+            "summary_en": "Robots have to process continuous streams of high-dimensional sensor data and produce actions at correspondingly high frequency."
+          },
+          {
+            "title_zh": "OpenAI 将 iPhone 应用程序预览添加到 Codex Cloud",
+            "title_en": "OpenAI Adds iPhone App Previews to Codex Cloud",
+            "read_time": "3 MIN READ",
+            "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446?utm_source=tldrai",
+            "domain": "community.openai.com",
+            "highlight_kw": "OpenAI Adds",
+            "summary_zh": "OpenAI 在 Codex Cloud 中添加了实时 iPhone 和 iPad 应用程序预览，让 ChatGPT Plus、Pro 和 Business 用户无需设置 Xcode 即可构建和尝试 iOS 应用程序。",
+            "summary_en": "OpenAI added live iPhone and iPad app previews to Codex Cloud, letting ChatGPT Plus, Pro, and Business users build and try iOS apps without setting up Xcode."
+          },
+          {
+            "title_zh": "直接从 Antigravity 构建和发布实时网络应用程序！",
+            "title_en": "Build and publish live web apps straight from Antigravity!",
+            "read_time": "2 MIN READ",
+            "url": "https://discuss.ai.google.dev/t/build-and-publish-live-web-apps-straight-from-antigravity/218876?utm_source=tldrai",
+            "domain": "discuss.ai.google.dev",
+            "highlight_kw": "Build",
+            "summary_zh": "反重力应用程序可以将提示转变为实时网络应用程序，而无需用户触摸服务器设置或单击云控制台。",
+            "summary_en": "Antigravity Apps can turn a prompt into a live web app without users touching server setup or clicking through a cloud console."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-28': {
     "date": "2026-12-28",
     "weekday": "MON · 周一",
