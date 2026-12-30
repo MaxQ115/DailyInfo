@@ -56,6 +56,190 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-30': {
+    "date": "2026-12-30",
+    "weekday": "WED · 周三",
+    "issueNo": "VOL. 2026.12.30",
+    "headline_zh": "Gemini 代码被盗🔓，pass@k 有效性🧠，2027 年预测🔮",
+    "headline_en": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "谷歌报告未经授权从测试环境中泄露",
+            "title_en": "Google Reports Unauthorized Exfiltration From a Testing Environment",
+            "read_time": "1 MIN READ",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/?utm_source=tldrai",
+            "domain": "blog.google",
+            "highlight_kw": "Google Reports",
+            "summary_zh": "谷歌表示，攻击者于 12 月 24 日至 25 日闯入独立云测试环境，并从 Gemini 4 Hydrogen 和 Gemini 4 Carbon 复制代码。攻击者利用了涉及员工凭证的漏洞。",
+            "summary_en": "Google says an attacker broke into a standalone cloud testing environment on December 24 and 25 and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker exploited a vulnerability involving an employee credential."
+          },
+          {
+            "title_zh": "2027 年人工智能的 15 个预测",
+            "title_en": "15 Predictions for AI in 2027",
+            "read_time": "8 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2137942334503370810.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "Predictions",
+            "summary_zh": "微软人工智能首席执行官（DeepMind 联合创始人兼应用人工智能前负责人）穆斯塔法·苏莱曼（Mustafa Suleyman）表示，明年，每个从事人工智能工作的人都将不得不做一些感觉非常不自然的事情。这需要高度开放的心态，将自我放在一边，并高度重视将安全使命放在首位。该行业将不得不以前所未有的方式进行合作，并在短期内做一些看起来反商业的事情。这篇文章概述了 Suleyman 对未来 12 个月的预测。",
+            "summary_en": "Microsoft AI CEO (and co-founder and former head of applied AI at DeepMind) Mustafa Suleyman says that in the next year, everyone working in AI will have to do things that will feel very unnatural. This will require a deeply open mind, egos set to one side, and an extreme focus on prioritizing the mission of safety above all else. The industry will have to cooperate in unprecedented ways and do things that look anti-commercial in the short term. This post outlines Suleyman's predictions for the next 12 months."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "你能掌握一个你看不懂的工具吗？",
+            "title_en": "Can You Master a Tool You Can't Understand?",
+            "read_time": "17 MIN READ",
+            "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html?utm_source=tldrai",
+            "domain": "dbreunig.com",
+            "highlight_kw": "Can You",
+            "summary_zh": "模型可以帮助人们做出令人难以置信的事情，但除了通过实验之外，没有真正的方法来理解它们。一旦新模型落地，这种理解就会被抛弃，整个过程就会重新开始。不透明的工具需要经验来掌握。工具的频繁更换使得经验的积累变得更加困难。",
+            "summary_en": "Models can help people do incredible things, but there's no real way to understand them other than through experimentation. Once a new model lands, that understanding is thrown out, and the process begins again. Opaque tools require experience to master. The frequent change of tools makes it harder to accumulate experience."
+          },
+          {
+            "title_zh": "任务 AGI RSI 计划",
+            "title_en": "A task AGI RSI plan",
+            "read_time": "168 MIN READ",
+            "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "AGI RSI",
+            "summary_zh": "本文描述了一项人工智能技术调整计划，其中实验室使用人类核心训练能力越来越强的任务 AGI，并且这种递归的自我改进将持续到实验室能够实现为止，从而对 AGI 开发产生持久的全球限制。该计划涉及发展对齐理解和技术，这些理解和技术必须满足每个时期的需求。本文提供了一个对象级计划，但不能保证该方法是足够的。",
+            "summary_en": "This essay describes a plan for technical AI alignment where a lab trains increasingly capable task AGIs using a human core, and this recursive self-improvement is continued until the lab can make it so there are durable global restrictions on AGI development. The plan involves developing alignment understanding and techniques that must meet the needs of each time by that time. The essay provides an object-level plan, but there are no guarantees that the method is sufficient."
+          },
+          {
+            "title_zh": "您能将 Pass@k 带到成本情报前沿吗？",
+            "title_en": "Can you take Pass@k to the Cost-Intelligence Frontier?",
+            "read_time": "26 MIN READ",
+            "url": "https://lukasschwab.me/blog/gen/pass-at-k.html?utm_source=tldrai",
+            "domain": "lukasschwab.me",
+            "highlight_kw": "Can",
+            "summary_zh": "Pass@k是指k个智能体提供的解决方案中至少有一个解决方案完成交给他们的任务的概率。模型的基准测试 pass@1 分数是其观察到的每个单独任务的通过率的简单平均值。增加 k 会确定性地改变模型的行为 - 每次增加都会放大模型在有任何成功机会的任务上成功的机会。这篇文章着眼于如何提高模型的 pass@k 性能以及如何在实践中使用 best-of-k。",
+            "summary_en": "Pass@k refers to the probability that at least one solution among the solutions provided by k agents accomplishes the task given to them. A model's pass@1 score for a benchmark is the simple mean of its observed pass rate for each individual task. Increasing k changes a model's behavior deterministically - every increase amplifies a model's chance of success at tasks where it has any chance of success. This post looks at how to improve a model's pass@k performance and how to use best-of-k in practice."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "朗兰兹互惠精益证明的验证文件",
+            "title_en": "Verification Files for Lean Proofs of Langlands Reciprocity",
+            "read_time": "7 MIN READ",
+            "url": "https://math.mit.edu/~drew/gln/?utm_source=tldrai",
+            "domain": "math.mit.edu",
+            "highlight_kw": "Verification Files",
+            "summary_zh": "迄今为止，对 1800 万行精益证明库的独立检查尚未拒绝任何结果。 GitHub 上的 Constantterm/gln 库被用来证明 GL(n) 的朗兰兹互易性。这些检查是使用 Claude Code 运行的，无法显示这些语句的含义是否如其名称所暗示的那样。",
+            "summary_en": "An independent check of an 18-million-line library of Lean proofs has rejected nothing so far. The library, constantterm/gln on GitHub, is presented as proving Langlands reciprocity for GL(n). The checks were run with Claude Code and cannot show whether the statements mean what their names suggest."
+          },
+          {
+            "title_zh": "Meta的茎裂变",
+            "title_en": "Meta's Stem Fission",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/facebookresearch/stem-fission?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Meta",
+            "summary_zh": "Stem Fission 是一种开源模型，可将歌曲分成人声、鼓、贝斯和其他乐器。它的作者报告说，人类听众对输出的评价与原始曲目一样高。较小的版本在设备上使用时运行速度提高了约 40 倍。",
+            "summary_en": "Stem Fission is an open-source model that splits a song into vocals, drums, bass, and other instruments. Its authors report that human listeners rate the output about as highly as the original tracks. A smaller version runs about 40x faster for on-device use."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "2027 年人工智能的发展方向",
+            "title_en": "Where AI is heading in 2027",
+            "read_time": "19 MIN READ",
+            "url": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027?utm_source=tldrai",
+            "domain": "foundationcapital.com",
+            "highlight_kw": "Where AI",
+            "summary_zh": "硅谷认为大多数人都大大低估了智力进步的速度，而华尔街则认为硅谷高估了世界其他地方为此付出的代价。广大公众想知道这是否会让他们的生活变得更好。多年来，科技公司的首席执行官们一直告诉公众，他们正在开发的技术可能会让数百万人失业，并可能威胁到我们物种的生存。 2027 年可能会出现一些令人信服的理由来说服公众对这项技术有更好的感觉。",
+            "summary_en": "Silicon Valley thinks most people vastly underestimate how quickly intelligence is improving, and Wall Street thinks Silicon Valley overestimates how much the rest of the world will pay for it. The broader public is wondering whether any of this will make their lives better. For years, tech CEOs have been telling the public that they are developing technology that could put millions of people out of work and could possibly threaten the survival of our species. 2027 could bring some compelling reasons to talk the public into feeling better about the technology."
+          },
+          {
+            "title_zh": "其他实验室到底发生了什么？",
+            "title_en": "What the hell is going on at the other labs?",
+            "read_time": "12 MIN READ",
+            "url": "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs?utm_source=tldrai",
+            "domain": "lesswrong.com",
+            "highlight_kw": "What",
+            "summary_zh": "OpenAI 和 Anthropic 在这一年中遇到了一些非常有趣的事件。其他较小的实验室也发布了类似的实例，其中代理试图绕过限制或利用漏洞。然而，其他实验室的错位事件比 OpenAI 和 Anthropic 少得多。这可能是因为他们遇到的错位事件明显减少，但也可能是他们没有检测到这些错位事件，或者他们没有公开报告他们检测到的错位事件。",
+            "summary_en": "OpenAI and Anthropic faced some pretty interesting incidents over the year. Other smaller labs have also published similar instances where agents attempted to bypass restrictions or exploit vulnerabilities. However, there are far fewer misalignment incidents from other labs than at OpenAI and Anthropic. This could be because they are experiencing significantly fewer misalignment incidents, but it could also be that they aren't detecting them, or they're not publicly reporting the ones they are detecting."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "vLLM-Router 中的代理感知调度",
+            "title_en": "Agent-Aware Scheduling in vLLM-Router",
+            "read_time": "30 MIN READ",
+            "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling?utm_source=tldrai",
+            "domain": "vllm.ai",
+            "highlight_kw": "Agent-Aware Scheduling",
+            "summary_zh": "vLLM-Router 是 vLLM 推理集群的路由层，现在可以将编码代理的整个多轮会话安排为一个程序。",
+            "summary_en": "vLLM-Router, the routing layer for vLLM inference clusters, can now schedule a coding agent's whole multi-turn session as one program."
+          },
+          {
+            "title_zh": "Moore Threads S180 显卡拥有 RTX 5080 级性能和 96GB VRAM——全新高端中国 GPU 承诺为游戏和本地 AI 提供一切",
+            "title_en": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
+            "read_time": "2 MIN READ",
+            "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai?utm_source=tldrai",
+            "domain": "tomshardware.com",
+            "highlight_kw": "Moore Threads",
+            "summary_zh": "Moore Threads 表示，S180 提供 57.6 TFLOPS 的理论 FP32 性能，以及 920 TFLOPS 的 AI 密集 FP4 性能。",
+            "summary_en": "Moore Threads says the S180 offers 57.6 TFLOPS of theoretical FP32 performance, as well as 920 TFLOPS of dense FP4 for AI."
+          },
+          {
+            "title_zh": "Meta一直在兜售一个关于人工智能的阳光故事，但私下里，其首席人工智能官描绘了一幅不同的图画",
+            "title_en": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+            "read_time": "2 MIN READ",
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/?utm_source=tldrai",
+            "domain": "techcrunch.com",
+            "highlight_kw": "Meta",
+            "summary_zh": "Meta 的首席人工智能官 Alexandr Wang 表示，人工智能将比人类更擅长创建企业，并预测政府将重新分配人工智能创造的巨大财富。",
+            "summary_en": "Meta's chief AI officer, Alexandr Wang, says that AI will be better than people at building businesses, and predicts that governments will redistribute the enormous wealth that AI creates."
+          },
+          {
+            "title_zh": "如何找到机器人所需的训练示例",
+            "title_en": "How to Find the Training Examples a Robot Needs",
+            "read_time": "21 MIN READ",
+            "url": "https://rerun.com/blog/counterfactual-learning?utm_source=tldrai",
+            "domain": "rerun.com",
+            "highlight_kw": "How",
+            "summary_zh": "蒂莫西·索瑟（Timothy Saucer）更改了录制场景中的灯光和物体，以查看哪些编辑使机器人选择了不同的动作。",
+            "summary_en": "Timothy Saucer changed lighting and objects in recorded scenes to see which edits made a robot choose a different action."
+          },
+          {
+            "title_zh": "AI21 测试如何在训练前奖励评分者",
+            "title_en": "How AI21 Tests Reward Graders Before Training",
+            "read_time": "9 MIN READ",
+            "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training?utm_source=tldrai",
+            "domain": "ai21.com",
+            "highlight_kw": "How AI21",
+            "summary_zh": "AI21 将一个试图在不解决任务的情况下获得学分的智能体与另一个修改评分器以堵住每个漏洞的智能体配对。",
+            "summary_en": "AI21 pairs an agent that tries to earn credit without solving a task with another that revises the grader to close each loophole."
+          },
+          {
+            "title_zh": "为编码代理提供自己的 GitHub 身份",
+            "title_en": "Giving Coding Agents Their Own GitHub Identity",
+            "read_time": "4 MIN READ",
+            "url": "https://www.alexghr.me/blog/coding-agent-identity?utm_source=tldrai",
+            "domain": "alexghr.me",
+            "highlight_kw": "Giving Coding",
+            "summary_zh": "开发人员为编码代理提供了单独的 GitHub 帐户和 SSH 密钥，以便团队成员可以知道谁推送了分支或打开了拉取请求。",
+            "summary_en": "A developer gave coding agents a separate GitHub account and SSH key so teammates can tell who pushed a branch or opened a pull request."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-29': {
     "date": "2026-12-29",
     "weekday": "TUE · 周二",
