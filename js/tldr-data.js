@@ -56,6 +56,190 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2026-12-31': {
+    "date": "2026-12-31",
+    "weekday": "THU · 周四",
+    "issueNo": "VOL. 2026.12.31",
+    "headline_zh": "Grok 5 beta 🤖、Anthropic 优先考虑安全性🔒、Qwen-Image-3.5 🎨",
+    "headline_en": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "格罗克 5",
+            "title_en": "Grok 5",
+            "read_time": "1 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2138440381725319215.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "Grok",
+            "summary_zh": "Grok 5 在一些现实世界的 Tesla/SpaceX 基准测试中超过了所有公开发布的前沿模型，而且它还在不断变得更好。 Grok 5 测试版现已开放给部分用户征求反馈。",
+            "summary_en": "Grok 5 exceeds all publicly released frontier models on some real-world Tesla/SpaceX benchmarks, and it keeps getting better. The Grok 5 beta is now open to select users for feedback."
+          },
+          {
+            "title_zh": "Anthropic 将安全作为新一年的首要任务",
+            "title_en": "Anthropic is making security its top priority in the new year",
+            "read_time": "1 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2138418069097906601.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "Anthropic",
+            "summary_zh": "在过去的几个月里，Anthropic 已将其一些最优秀的员工重新分配到安全部门。该团队已经取得了很大进展，一月份的优先级将进一步提高。该行业需要大幅增加对安全性的投资，即使这会减慢模型开发的速度。 Anthropic 广泛支持立法，将可用的人工智能研发计算量与明确的安全里程碑或标准联系起来。",
+            "summary_en": "Anthropic has reallocated some of its best capabilities staff to security over the last few months. The team has made a lot of progress already, and the prioritization will increase even further in January. The industry needs to greatly ramp up its investment in security, even if it slows down model development. Anthropic is broadly in support of legislation that ties the amount of available AI R&D compute to clear security milestones or standards."
+          },
+          {
+            "title_zh": "Qwen-Image-3.5 采用 10 张参考图像",
+            "title_en": "Qwen-Image-3.5 Takes 10 Reference Images",
+            "read_time": "2 MIN READ",
+            "url": "https://www.qwencloud.com/models/qwen-image-3.5?utm_source=tldrai",
+            "domain": "qwencloud.com",
+            "highlight_kw": "Qwen-Image-3.5 Takes",
+            "summary_zh": "阿里巴巴的新图像模型可以在一次请求中组合最多 10 张图像中的人物、产品、背景和风格。阿里巴巴表示，用户可以对图像进行 100 多次编辑，同时保持未修改区域的一致性。",
+            "summary_en": "Alibaba's new image model can combine people, products, backgrounds, and styles from up to 10 images in one request. Alibaba says users can edit an image more than 100 times while keeping untouched areas consistent."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "机器人学习还剩下什么？",
+            "title_en": "What's Left for Robot Learning?",
+            "read_time": "18 MIN READ",
+            "url": "https://itcanthink.substack.com/p/is-robot-learning-over?utm_source=tldrai",
+            "domain": "itcanthink.substack.com",
+            "highlight_kw": "What",
+            "summary_zh": "随着通用人工智能模型在空间推理方面变得更好，机器人团队可以通过收集和测试来自实际部署的数据来获得优势。一台机器人一天折叠 850 张餐巾，成功率高达 99.4%，且无需人工干预。它仍然以人类速度的 60% 左右运行。",
+            "summary_en": "As general AI models get better at spatial reasoning, robotics teams can gain an edge by collecting and testing data from real deployments. One robot folded 850 napkins in a day with 99.4% success and no human intervention. It still worked at about 60% of human speed."
+          },
+          {
+            "title_zh": "启发式学习作为法学硕士评估",
+            "title_en": "Heuristic Learning as LLM Evaluation",
+            "read_time": "6 MIN READ",
+            "url": "https://www.wangxisen.com/blogs/hl-for-llm-eval?utm_source=tldrai",
+            "domain": "wangxisen.com",
+            "highlight_kw": "Heuristic Learning",
+            "summary_zh": "启发式学习是一个模型编写程序、运行程序、读取结果并修改程序的循环。这篇文章将循环转变为评估。任务、循环和预算是固定的，只是模型发生了变化。评估中的每个指标都根据模型编写的程序对模型进行排名。",
+            "summary_en": "Heuristic learning is a loop where a model writes a program, runs it, reads the result, and revises it. This post turns the loop into an evaluation. The tasks, loop, and budget are fixed, and only the model is changed. Each metric in the eval ranks models by the programs they wrote."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "小米机器人折叠3294个盒子",
+            "title_en": "Xiaomi's Robots Fold 3,294 Boxes",
+            "read_time": "2 MIN READ",
+            "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Xiaomi",
+            "summary_zh": "小米报告称，运行其 XR-2 型号的机器人在 20 小时的工厂运行中自动折叠了 3,294 个盒子。同一模型在不熟悉的环境中遵循自然语言指令执行了 200 多项任务，无需额外训练。",
+            "summary_en": "Xiaomi reports that robots running its XR-2 model folded 3,294 boxes autonomously in a 20-hour factory run. The same model followed natural language instructions for more than 200 tasks in unfamiliar settings without additional training."
+          },
+          {
+            "title_zh": "Ant 的 LLaDA 并行起草代币",
+            "title_en": "Ant's LLaDA Drafts Tokens in Parallel",
+            "read_time": "6 MIN READ",
+            "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview?utm_source=tldrai",
+            "domain": "huggingface.co",
+            "highlight_kw": "Ant",
+            "summary_zh": "LLaDA3.0-Air-Preview 一次起草多个令牌并在一次传递中检查它们，无需单独的草案模型。蚂蚁集团报告称，开放视觉语言模型在一般任务上的运行速度是一次生成一个代币的速度的 3.27 倍。",
+            "summary_en": "LLaDA3.0-Air-Preview drafts several tokens at once and checks them in a single pass without a separate draft model. Ant Group reports that the open vision-language model ran 3.27 times as fast on general tasks as it did generating one token at a time."
+          },
+          {
+            "title_zh": "Qwen-Audio-4-Live 边听边说",
+            "title_en": "Qwen-Audio-4-Live Listens While It Speaks",
+            "read_time": "3 MIN READ",
+            "url": "https://www.qwencloud.com/models/qwen-audio-4-live?utm_source=tldrai",
+            "domain": "qwencloud.com",
+            "highlight_kw": "Qwen-Audio-4-Live Listens",
+            "summary_zh": "阿里巴巴的新语音模型允许用户中断回复以更改请求或添加指令。它使用停顿、语调和对话上下文来区分打断和犹豫或快速确认。",
+            "summary_en": "Alibaba's new voice model lets users interrupt a reply to change a request or add instructions. It uses pauses, intonation, and conversational context to distinguish an interruption from a hesitation or a quick acknowledgment."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "2027 年 10 项预测",
+            "title_en": "10 Predictions for 2027",
+            "read_time": "11 MIN READ",
+            "url": "https://aspiringforintelligence.substack.com/p/predictions-for-2027?utm_source=tldrai",
+            "domain": "aspiringforintelligence.substack.com",
+            "highlight_kw": "Predictions",
+            "summary_zh": "2027 年，网络安全将迎来有记录以来融资最好的一年，Palo Alto Networks 将成为第一家价值 5000 亿美元的纯安全公司，OpenAI 将以比 Anthropic 更高的净支持度上市。风险交易活动将自 2023 年以来首次下降，顶级推理云将以不到 100 亿美元的价格被收购。大型新云将会破产，风险投资将有意义地流入人工智能应用程序，劳动力中的代理数量将超过人类。开源模型将得到更广泛的采用和信任，人工智能原生服务公司将用一小部分员工实现超过 1 亿美元的收入。",
+            "summary_en": "In 2027, cybersecurity will have its best funding year on record, Palo Alto Networks will become the first $500 billion pureplay security company, and OpenAI will go public with a higher net favorability rating than Anthropic. Venture deal activity will fall for the first time since 2023, and a top inference cloud will get acquired for under $10 billion. A large neo-cloud will go bust, venture dollars will flow meaningfully into AI apps, and agents in the workforce will outnumber humans. Open-source models will become more widely adopted and trusted, and AI native services firms will reach over $100 million in revenue with a fraction of the headcount."
+          },
+          {
+            "title_zh": "2027 年人工智能预测",
+            "title_en": "2027 AI predictions",
+            "read_time": "7 MIN READ",
+            "url": "https://cocohearts.substack.com/p/2027-ai-predictions?utm_source=tldrai",
+            "domain": "cocohearts.substack.com",
+            "highlight_kw": "AI",
+            "summary_zh": "2027 年，计算扩展、RSI 和政府干预将发生冲突。到 2027 年底，建造或运营的前 5 个前沿实验室将分别达到 10 吉瓦的 Blackwell 等效计算能力。完全虚拟的同事将于 2027 年中期到来，初级招聘冻结将蔓延到科技领域。 2027 年可能会发生一次重大网络安全攻击，但由于主动的红队、相对较小的关键软件表面以及日益广泛的形式验证，防御将总体保持不变。",
+            "summary_en": "2027 is when the compute buildout, RSI, and government intervention will all collide. The top five frontier labs will each reach 10 gigawatts of Blackwell-equivalent compute built or operated by the end of 2027. Full virtual coworkers will arrive in mid-2027, and the junior hiring freeze will spread past tech. There will likely be one major cybersecurity attack in 2027, but defense will hold overall thanks to proactive redteaming, a relatively small critical software surface, and increasingly widespread formal verification."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "十个编码代理，一个存储库",
+            "title_en": "Ten Coding Agents, One Repo",
+            "read_time": "4 MIN READ",
+            "url": "https://discuss.huggingface.co/t/ten-coding-agents-one-repo-what-breaks-first/194935?utm_source=tldrai",
+            "domain": "discuss.huggingface.co",
+            "highlight_kw": "Ten Coding",
+            "summary_zh": "并行运行编码代理的团队发现 132 个 Git 工作树消耗了 82 GB，只剩下 115 MB 可用空间。",
+            "summary_en": "A team running coding agents in parallel found that 132 Git worktrees consumed 82 GB, leaving just 115 MB free."
+          },
+          {
+            "title_zh": "停顿是为了什么？",
+            "title_en": "What is a pause for?",
+            "read_time": "5 MIN READ",
+            "url": "https://www.greaterwrong.com/posts/xk6mwCddkQbyGEpAM/what-is-a-pause-for?utm_source=tldrai",
+            "domain": "greaterwrong.com",
+            "highlight_kw": "What",
+            "summary_zh": "暂停应该给协调研究和政策时间来跟上。",
+            "summary_en": "A pause should give alignment research and policy time to catch up."
+          },
+          {
+            "title_zh": "马斯克对 Grok 使用克劳德的报告提出异议",
+            "title_en": "Musk Disputes Report on Grok's Use of Claude",
+            "read_time": "6 MIN READ",
+            "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation?utm_source=tldrai",
+            "domain": "thenextweb.com",
+            "highlight_kw": "Musk Disputes",
+            "summary_zh": "SpaceX 工程师使用 Claude 来改进 Grok 一年多了。",
+            "summary_en": "SpaceX engineers used Claude to improve Grok for more than a year."
+          },
+          {
+            "title_zh": "谷歌的图表技能得到测试",
+            "title_en": "Google's Chart Skill Gets a Test Run",
+            "read_time": "10 MIN READ",
+            "url": "https://flaviocopes.com/research-visuals?utm_source=tldrai",
+            "domain": "flaviocopes.com",
+            "highlight_kw": "Google",
+            "summary_zh": "弗拉维奥·科普斯 (Flavio Copes) 使用海底电缆测试了谷歌研究视觉技能绘制图表的三种方式，从编码图表到人工智能生成的地图。",
+            "summary_en": "Flavio Copes used submarine cables to test three ways Google's research-visuals skill draws diagrams, from coded charts to AI-generated maps."
+          },
+          {
+            "title_zh": "几乎每个任务智力与时间前沿的模型都是在上个月发布的",
+            "title_en": "Almost every model on the Intelligence vs Time per Task frontier was released in the last month",
+            "read_time": "1 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2138440325429616781.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "Almost",
+            "summary_zh": "Anthropic、OpenAI 和 Google 位于帕累托前沿，其中 GPT-6 Luna 是最快的。",
+            "summary_en": "Anthropic, OpenAI, and Google are on the Pareto frontier, with GPT-6 Luna being the fastest."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-30': {
     "date": "2026-12-30",
     "weekday": "WED · 周三",
