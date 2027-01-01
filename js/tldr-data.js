@@ -56,6 +56,190 @@ const TLDR_SECTION_MAP = {
 };
 
 const PRESET_TLDR_ISSUES = {
+  '2027-01-01': {
+    "date": "2027-01-01",
+    "weekday": "FRI · 周五",
+    "issueNo": "VOL. 2027.01.01",
+    "headline_zh": "Grok 5 🤖，ChatGPT 上传代码🧑‍💻，Neon 2 被发现🕵️",
+    "headline_en": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+    "sections": [
+      {
+        "sectionKey": "Headlines & Launches",
+        "items": [
+          {
+            "title_zh": "ChatGPT 桌面版在关闭分析的情况下发送代码",
+            "title_en": "ChatGPT Desktop Sends Code With Analytics Off",
+            "read_time": "11 MIN READ",
+            "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass?utm_source=tldrai",
+            "domain": "mooth.ai",
+            "highlight_kw": "ChatGPT Desktop",
+            "summary_zh": "安全分析发现，即使模型训练和分析关闭，ChatGPT Desktop 也会将本地代码更改发送到 OpenAI 分析端点。每回合可以以纯文本形式上传最多 1 MiB 的代码更改，包括从未提交的工作。",
+            "summary_en": "A security analysis found that ChatGPT Desktop sends local code changes to an OpenAI analytics endpoint even with model training and analytics turned off. Each turn can upload up to 1 MiB of code changes in plain text, including work that was never committed."
+          },
+          {
+            "title_zh": "Grok 5 简介",
+            "title_en": "Introducing Grok 5",
+            "read_time": "9 MIN READ",
+            "url": "https://spacexsi.com/news/grok-5?utm_source=tldrai",
+            "domain": "spacexsi.com",
+            "highlight_kw": "Introducing Grok",
+            "summary_zh": "Grok 5 专为解决工程、数学和科学领域的难题而构建。测试期间 API 定价可享受 50% 的折扣。该模型在不影响安全性的情况下很有帮助。 Grok 5 处于成本效率的帕累托前沿，在某些基准测试中，其成本还不到其他前沿模型的一半。文章中提供了模型功能的示例。",
+            "summary_en": "Grok 5 is built for hard problems in engineering, math, and science. API pricing is 50% off during the beta. The model is helpful without compromising on security. Grok 5 is on the Pareto frontier of cost-efficiency, and costs less than half of other frontier models on some benchmarks. Examples of what the model can do are available in the article."
+          },
+          {
+            "title_zh": "根据白宫协议，人工智能实验室聘请外部安全审计员",
+            "title_en": "AI labs hire outside safety auditors under White House accord",
+            "read_time": "5 MIN READ",
+            "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord?utm_source=tldrai",
+            "domain": "semafor.com",
+            "highlight_kw": "AI",
+            "summary_zh": "OpenAI、Anthropic、Meta、谷歌、SpaceX、Nvidia、亚马逊、微软和其他主要科技公司已签署一项不具约束力的协议，聘请独立审计师来监控其人工智能安全。两家公司还同意建立指定的内部保证团队和董事会级委员会来监督内部控制。这些公司现在必须准确定义什么是“安全”模型。外部审计此前曾因由行业资助且无法全面审查人工智能模型行为而受到批评。",
+            "summary_en": "OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon, Microsoft, and other major tech companies have signed a non-binding accord to hire independent auditors to monitor their AI safety. The firms have also agreed to create designated internal assurance teams and board-level committees to monitor internal controls. The companies will now have to define exactly what makes a 'safe' model. External auditing has previously been criticized for being industry-funded and being unable to fully scrutinize AI model behavior."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Deep Dives & Analysis",
+        "items": [
+          {
+            "title_zh": "2026 年法学硕士的状况",
+            "title_en": "The State of LLMs in 2026",
+            "read_time": "50 MIN READ",
+            "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026?utm_source=tldrai",
+            "domain": "magazine.sebastianraschka.com",
+            "highlight_kw": "The State",
+            "summary_zh": "根据这份年度回顾，最好的开放重量模型现在比最好的专有模型落后大约三到六个月。据统计，2026 年有 98 个主要的开放量级版本，其中 12 月是最繁忙的月份。效率推动了今年大部分的架构变更。",
+            "summary_en": "The best open-weight models now trail the best proprietary ones by roughly three to six months, according to this annual review. It counted 98 major open-weight releases in 2026, with December the busiest month. Efficiency drove most of the year's architecture changes."
+          },
+          {
+            "title_zh": "人工智能审计员首先在单独工作时发现更多错误",
+            "title_en": "AI Auditors Catch More Errors Working Alone First",
+            "read_time": "10 MIN READ",
+            "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness?utm_source=tldrai",
+            "domain": "blog.jyotiska.in",
+            "highlight_kw": "AI Auditors",
+            "summary_zh": "在一项包含 240 个会话的实验中，Chorus 的开发者测试了当 AI 审阅者过早看到彼此的发现时会发生什么情况。在比较笔记之前独立审查文件的代理人发现了 96.6% 的错误，而公开讨论的错误率为 94.9%，单个代理人的错误率为 91.1%。对于一项棘手的账单错误，独立审核员在 20 次尝试中发现了 19 次。一个特工就抓到了九次。",
+            "summary_en": "In a 240-session experiment, the developer of Chorus tested what happens when AI reviewers see each other's findings too soon. Agents that reviewed files independently before comparing notes caught 96.6% of errors, versus 94.9% with open discussion and 91.1% for a single agent. On one tricky billing error, independent reviewers caught it 19 times in 20 attempts. A single agent caught it nine times."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Engineering & Research",
+        "items": [
+          {
+            "title_zh": "四人打造River的2.66T车型",
+            "title_en": "Four People Built River's 2.66T Model",
+            "read_time": "11 MIN READ",
+            "url": "https://river.ai/river-1-base?utm_source=tldrai",
+            "domain": "river.ai",
+            "highlight_kw": "Four People",
+            "summary_zh": "River AI 发布了 River-1-Base，一个拥有 2.66 万亿个参数的开放权重基础模型。一个四人团队花了大约 60 天的时间建造了它。",
+            "summary_en": "River AI released River-1-Base, an open-weight foundation model with 2.66 trillion parameters. A team of four built it in about 60 days."
+          },
+          {
+            "title_zh": "Meta 的 RML-Agent 检查失败的实验",
+            "title_en": "Meta's RML-Agent Checks Failed Experiments",
+            "read_time": "GITHUB REPO",
+            "url": "https://github.com/facebookresearch/rml-agent?utm_source=tldrai",
+            "domain": "github.com",
+            "highlight_kw": "Meta",
+            "summary_zh": "RML-Agent 是 Meta 的一组方法，可帮助 AI 代理进行机器学习研究，避免被单个实验误导。一种方法是先找出实验失败的原因，然后再将其与某个想法进行比较。第二项仍在进行中，在相信有希望的结果之前重新测试它们。",
+            "summary_en": "RML-Agent is a set of methods from Meta that help AI agents doing machine learning research avoid being misled by a single experiment. One method finds the cause of a failed experiment before counting it against an idea. A second, still in progress, retests promising results before trusting them."
+          },
+          {
+            "title_zh": "Blood 想要一个包含所有内容的标准库",
+            "title_en": "Blood wants a standard library for everything",
+            "read_time": "11 MIN READ",
+            "url": "https://news.sulat.com/2027/01/01/blood-standard-library/?utm_source=tldrai",
+            "domain": "news.sulat.com",
+            "highlight_kw": "Blood",
+            "summary_zh": "Blood 是一种新的编程语言，旨在成为一种垂直集成的一切语言。它的标准库将包含几乎所有内容，以便编译器和库可以一起升级。这将防止包由于外部库依赖而发生冲突。 Blood 仍然依赖几个外部项目，例如 Clang、OpenSSL 和 AWS-LC，来完成一些最困难的部分。",
+            "summary_en": "Blood is a new programming language intended to be a vertically integrated everything language. Its standard library will include almost everything so that the compiler and libraries can be upgraded together. This will prevent packages from clashing due to external library dependencies. Blood still relies on several outside projects, such as Clang, OpenSSL, and AWS-LC, for some of the hardest parts."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Miscellaneous",
+        "items": [
+          {
+            "title_zh": "2026 年最具洞察力的人工智能访谈是中文的",
+            "title_en": "2026's most insightful AI interviews were in Chinese",
+            "read_time": "2 MIN READ",
+            "url": "https://teapearce.github.io/blog/zhongwenpodcasts/?utm_source=tldrai",
+            "domain": "teapearce.github.io",
+            "highlight_kw": "AI",
+            "summary_zh": "播客提供了一个独特的窗口，让我们了解杰出研究人员如何思考人工智能问题。 2026 年出现了一系列轰动一时的普通话采访。这篇文章包含一些精选的内容。与西方研究人员相比，中国受访者倾向于更公开地分享，并使用更具体、更接地气的术语。西方受访者似乎大部分时间都在谈论诸如时间表之类模糊的事情，同时回避安全问题和回避具体问题。",
+            "summary_en": "Podcasts provide a unique window into how prominent researchers think about AI problems. 2026 saw a series of blockbuster interviews in Mandarin. This post contains some curated picks. Chinese interviewees tend to share more openly and speak in more concrete, grounded terms, relative to Western researchers. Western interviewees seem to spend most of their time talking about vague things like timelines while avoiding safety issues and dodging concrete questions."
+          },
+          {
+            "title_zh": "你没听见的时光",
+            "title_en": "The Time You Didn't Hear",
+            "read_time": "26 MIN READ",
+            "url": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear?utm_source=tldrai",
+            "domain": "hyperdimensional.co",
+            "highlight_kw": "The Time",
+            "summary_zh": "世界已经习惯了稀缺且来之不易的渐进式进步。人类现在已经发现了如何建造一个巨大的工业设备，将电力转化为解决日益广泛的科学和技术问题的进步。谁来决定如何使用机器、机器的能力将如何重塑经济、是否可以用来创建一个新的、更和平的世界秩序，以及人类将如何利用所有这些进步，这些都尚未确定。迄今为止，政治体系仍处于空白状态。",
+            "summary_en": "The world is used to scarce and hard-won incremental progress. Humans have now discovered how to build a vast industrial apparatus that can convert electricity into progress on an increasingly broad range of scientific and technological problems. Who decides how the machine will be used, how the capability will reshape the economy, whether it can be used to create a new and more peaceful world order, and what humans will do with all this progress is yet to be determined. The political system has so far drawn blanks."
+          }
+        ]
+      },
+      {
+        "sectionKey": "Quick Links",
+        "items": [
+          {
+            "title_zh": "以下是关于 2027 年企业人工智能扩散情况的一些想法",
+            "title_en": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027",
+            "read_time": "4 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2138684821333537222.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "Here",
+            "summary_zh": "人工智能在某些领域的进步速度比其他领域更快，这让我们有时间弄清楚如何适应新的工作方式并应对社会和经济的变化。",
+            "summary_en": "AI is improving in some areas faster than others, and this gives us time to figure out how to adapt to a new way of working and handle the change as a society and economy."
+          },
+          {
+            "title_zh": "阿里巴巴发布三款Piccolo车型",
+            "title_en": "Alibaba Releases Three Piccolo Models",
+            "read_time": "9 MIN READ",
+            "url": "https://news.sulat.com/2027/01/01/piccolo-1-5?utm_source=tldrai",
+            "domain": "news.sulat.com",
+            "highlight_kw": "Alibaba Releases",
+            "summary_zh": "阿里巴巴的AgentScope团队发布了4B、9B和27B模型，从文本或屏幕截图中选择操作。",
+            "summary_en": "Alibaba's AgentScope team released 4B, 9B, and 27B models that choose actions from text or screenshots."
+          },
+          {
+            "title_zh": "Linux 内核错误测试中发现 Gemini 4 Neon 2",
+            "title_en": "Gemini 4 Neon 2 spotted in a Linux kernel bug test",
+            "read_time": "7 MIN READ",
+            "url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/?utm_source=tldrai",
+            "domain": "news.sulat.com",
+            "highlight_kw": "Gemini",
+            "summary_zh": "该模型发现了人工智能代码审查员漏掉的十个内核错误中的四个。",
+            "summary_en": "The model found four of ten kernel bugs that an AI code reviewer had missed."
+          },
+          {
+            "title_zh": "以下是您在接下来的几天和几周内对 Anthropic 的期待",
+            "title_en": "Here's what you can expect from Anthropic over the next few days and weeks",
+            "read_time": "2 MIN READ",
+            "url": "https://threadreaderapp.com/thread/2138823724597948788.html?utm_source=tldrai",
+            "domain": "threadreaderapp.com",
+            "highlight_kw": "Here",
+            "summary_zh": "Anthropic 将发布一系列关于如何围绕用户隐私运营、审核其供应商关系和数据收集实践以及增加该领域的人员配置和基础设施投资的原则。",
+            "summary_en": "Anthropic will publish a set of principles on how it will operate around user privacy, audit its vendor relationships and data collection practices, and increase staffing and infrastructure investments in the area."
+          },
+          {
+            "title_zh": "Baseten 开放可信访问应用程序",
+            "title_en": "Baseten Opens Trusted Access Applications",
+            "read_time": "5 MIN READ",
+            "url": "https://www.baseten.co/blog/introducing-baseten-trusted-access/?utm_source=tldrai",
+            "domain": "baseten.co",
+            "highlight_kw": "Baseten Opens",
+            "summary_zh": "获得批准的团队预计将于 2027 年初获得访问权限。",
+            "summary_en": "Approved teams are expected to get access in early 2027."
+          }
+        ]
+      }
+    ]
+  },
   '2026-12-31': {
     "date": "2026-12-31",
     "weekday": "THU · 周四",
